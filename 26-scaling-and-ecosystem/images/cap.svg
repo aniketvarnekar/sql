@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 168" width="860" height="168" role="img" aria-labelledby="t d">
+<title id="t">CAP during a network interruption</title>
+<desc id="d">A CP system refuses on the side without a majority. An AP system answers on both sides, possibly with different values.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="859" height="167" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="220" y="34" class="b" text-anchor="middle">CP: consistency</text>
+<rect x="24" y="50" width="150" height="70" rx="5" fill="#d9f2e3" stroke="#2f855a" />
+<text x="99" y="80" class="b" text-anchor="middle">stock: 4</text>
+<text x="99" y="101" class="note" text-anchor="middle">accepts changes</text>
+<rect x="266" y="50" width="150" height="70" rx="5" fill="#fdecec" stroke="#c0392b" />
+<text x="341" y="80" class="b" text-anchor="middle">no majority:</text>
+<text x="341" y="101" class="note" text-anchor="middle">refuses</text>
+<line x1="176" y1="85" x2="204" y2="85" stroke="#c0392b" stroke-width="2"/>
+<line x1="236" y1="85" x2="264" y2="85" stroke="#c0392b" stroke-width="2"/>
+<text x="220" y="91" class="b" text-anchor="middle">✕</text>
+<text x="220" y="148" class="note" text-anchor="middle">nobody sees a wrong value</text>
+<text x="640" y="34" class="b" text-anchor="middle">AP: availability</text>
+<rect x="444" y="50" width="150" height="70" rx="5" fill="#d9f2e3" stroke="#2f855a" />
+<text x="519" y="80" class="b" text-anchor="middle">stock: 4</text>
+<text x="519" y="101" class="note" text-anchor="middle">accepts changes</text>
+<rect x="686" y="50" width="150" height="70" rx="5" fill="#fdf0d5" stroke="#b7791f" />
+<text x="761" y="80" class="b" text-anchor="middle">stock: 5</text>
+<text x="761" y="101" class="note" text-anchor="middle">accepts changes</text>
+<line x1="596" y1="85" x2="624" y2="85" stroke="#c0392b" stroke-width="2"/>
+<line x1="656" y1="85" x2="684" y2="85" stroke="#c0392b" stroke-width="2"/>
+<text x="640" y="91" class="b" text-anchor="middle">✕</text>
+<text x="640" y="148" class="note" text-anchor="middle">everybody gets an answer, to be reconciled later</text>
+</svg>

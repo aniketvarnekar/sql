@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 222" width="900" height="222" role="img" aria-labelledby="t d">
+<title id="t">How aggregates treat NULL</title>
+<desc id="d">A column with the values 5, 4, NULL and 3. count(*) gives 4, count(rating) 3, sum 12, avg 4.00, min 3 and max 5.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="221" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="42" class="name">rating</text>
+<rect x="24" y="58" width="110" height="36" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="79" y="81" class="b" text-anchor="middle">5</text>
+<rect x="24" y="94" width="110" height="36" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="79" y="117" class="b" text-anchor="middle">4</text>
+<rect x="24" y="130" width="110" height="36" rx="0" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="79" y="153" class="note" text-anchor="middle">NULL</text>
+<rect x="24" y="166" width="110" height="36" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="79" y="189" class="b" text-anchor="middle">3</text>
+<path d="M150 130 H187" stroke="#55606d" stroke-width="2"/>
+<path d="M196 130 l-10 -6 v12 z" fill="#55606d"/>
+<text x="216" y="70" class="code" style="font-size:15px;">count(*)</text>
+<text x="460" y="70" class="b">4</text>
+<text x="550" y="70" class="note">counts rows, whatever they contain</text>
+<text x="216" y="101" class="code" style="font-size:15px;">count(rating)</text>
+<text x="460" y="101" class="b">3</text>
+<text x="550" y="101" class="note">counts values that are not NULL</text>
+<text x="216" y="132" class="code" style="font-size:15px;">sum(rating)</text>
+<text x="460" y="132" class="b">12</text>
+<text x="550" y="132" class="note">5 + 4 + 3</text>
+<text x="216" y="163" class="code" style="font-size:15px;">avg(rating)</text>
+<text x="460" y="163" class="b">4.00</text>
+<text x="550" y="163" class="note">12 divided by 3, not by 4</text>
+<text x="216" y="194" class="code" style="font-size:15px;">min(rating), max(rating)</text>
+<text x="460" y="194" class="b">3 and 5</text>
+<text x="550" y="194" class="note">the NULL is ignored</text>
+</svg>

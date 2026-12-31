@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" role="img" aria-labelledby="t d">
+<title id="t">Time to insert 20,000 rows with four methods</title>
+<desc id="d">Single inserts in separate transactions take 2750 milliseconds, in one transaction 1460, inserts with 1000 rows each 50, and COPY 21.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="319" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="36" class="name">Time to insert 20,000 rows</text>
+<text x="24" y="76" class="b">One INSERT per row</text>
+<text x="24" y="94" class="note">each in its own transaction</text>
+<rect x="260" y="62" width="500.0" height="30" rx="2" fill="#2563eb" stroke="none" />
+<text x="770.0" y="82" class="b">2,750 ms</text>
+<text x="24" y="132" class="b">One INSERT per row</text>
+<text x="24" y="150" class="note">all in one transaction</text>
+<rect x="260" y="118" width="265.5" height="30" rx="2" fill="#2563eb" stroke="none" />
+<text x="535.5" y="138" class="b">1,460 ms</text>
+<text x="24" y="188" class="b">INSERT with 1,000 rows each</text>
+<text x="24" y="206" class="note">20 statements</text>
+<rect x="260" y="174" width="9.1" height="30" rx="2" fill="#2f855a" stroke="none" />
+<text x="279.1" y="194" class="b">50 ms</text>
+<text x="24" y="244" class="b">COPY</text>
+<text x="24" y="262" class="note">one statement</text>
+<rect x="260" y="230" width="4" height="30" rx="2" fill="#2f855a" stroke="none" />
+<text x="274" y="250" class="b">21 ms</text>
+<text x="24" y="300" class="note">Measured on a laptop, without a network. With a network, each separate statement also costs a round trip.</text>
+</svg>

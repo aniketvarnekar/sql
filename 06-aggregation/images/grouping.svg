@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 392" width="900" height="392" role="img" aria-labelledby="t d">
+<title id="t">What GROUP BY does</title>
+<desc id="d">Ten employees are collected into three groups by department. Each group becomes one result row with a count and a total salary.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="391" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="42" class="name">10 rows</text>
+<rect x="24" y="58" width="90" height="32" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="34" y="79" class="head">last_name</text>
+<rect x="114" y="58" width="112" height="32" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="124" y="79" class="head">department</text>
+<rect x="226" y="58" width="84" height="32" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="236" y="79" class="head">salary</text>
+<rect x="24" y="90" width="90" height="28" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="34" y="109.0">Menon</text>
+<rect x="114" y="90" width="112" height="28" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="124" y="109.0">Executive</text>
+<rect x="226" y="90" width="84" height="28" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="236" y="109.0">150,000</text>
+<rect x="24" y="118" width="90" height="28" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="34" y="137.0">Bell</text>
+<rect x="114" y="118" width="112" height="28" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="124" y="137.0">Engineering</text>
+<rect x="226" y="118" width="84" height="28" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="236" y="137.0">120,000</text>
+<rect x="24" y="146" width="90" height="28" rx="0" fill="#fdf0d5" stroke="#9aa7b5" />
+<text x="34" y="165.0">Lindgren</text>
+<rect x="114" y="146" width="112" height="28" rx="0" fill="#fdf0d5" stroke="#9aa7b5" />
+<text x="124" y="165.0">Operations</text>
+<rect x="226" y="146" width="84" height="28" rx="0" fill="#fdf0d5" stroke="#9aa7b5" />
+<text x="236" y="165.0">105,000</text>
+<rect x="24" y="174" width="90" height="28" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="34" y="193.0">Rivera</text>
+<rect x="114" y="174" width="112" height="28" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="124" y="193.0">Engineering</text>
+<rect x="226" y="174" width="84" height="28" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="236" y="193.0">95,000</text>
+<rect x="24" y="202" width="90" height="28" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="34" y="221.0">Sato</text>
+<rect x="114" y="202" width="112" height="28" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="124" y="221.0">Engineering</text>
+<rect x="226" y="202" width="84" height="28" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="236" y="221.0">78,000</text>
+<rect x="24" y="230" width="90" height="28" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="34" y="249.0">Diallo</text>
+<rect x="114" y="230" width="112" height="28" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="124" y="249.0">Engineering</text>
+<rect x="226" y="230" width="84" height="28" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="236" y="249.0">78,000</text>
+<rect x="24" y="258" width="90" height="28" rx="0" fill="#fdf0d5" stroke="#9aa7b5" />
+<text x="34" y="277.0">Kowalski</text>
+<rect x="114" y="258" width="112" height="28" rx="0" fill="#fdf0d5" stroke="#9aa7b5" />
+<text x="124" y="277.0">Operations</text>
+<rect x="226" y="258" width="84" height="28" rx="0" fill="#fdf0d5" stroke="#9aa7b5" />
+<text x="236" y="277.0">64,000</text>
+<rect x="24" y="286" width="90" height="28" rx="0" fill="#fdf0d5" stroke="#9aa7b5" />
+<text x="34" y="305.0">Brandt</text>
+<rect x="114" y="286" width="112" height="28" rx="0" fill="#fdf0d5" stroke="#9aa7b5" />
+<text x="124" y="305.0">Operations</text>
+<rect x="226" y="286" width="84" height="28" rx="0" fill="#fdf0d5" stroke="#9aa7b5" />
+<text x="236" y="305.0">38,000</text>
+<rect x="24" y="314" width="90" height="28" rx="0" fill="#fdf0d5" stroke="#9aa7b5" />
+<text x="34" y="333.0">Haddad</text>
+<rect x="114" y="314" width="112" height="28" rx="0" fill="#fdf0d5" stroke="#9aa7b5" />
+<text x="124" y="333.0">Operations</text>
+<rect x="226" y="314" width="84" height="28" rx="0" fill="#fdf0d5" stroke="#9aa7b5" />
+<text x="236" y="333.0">39,500</text>
+<rect x="24" y="342" width="90" height="28" rx="0" fill="#fdf0d5" stroke="#9aa7b5" />
+<text x="34" y="361.0">Reid</text>
+<rect x="114" y="342" width="112" height="28" rx="0" fill="#fdf0d5" stroke="#9aa7b5" />
+<text x="124" y="361.0">Operations</text>
+<rect x="226" y="342" width="84" height="28" rx="0" fill="#fdf0d5" stroke="#9aa7b5" />
+<text x="236" y="361.0">42,000</text>
+<text x="360" y="42" class="name">3 groups</text>
+<rect x="360" y="58" width="170" height="106" rx="8" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="374" y="81" class="b">Engineering</text>
+<text x="374" y="104" class="note">Bell</text>
+<text x="452" y="104" class="note">Rivera</text>
+<text x="374" y="124" class="note">Sato</text>
+<text x="452" y="124" class="note">Diallo</text>
+<rect x="360" y="180" width="170" height="62" rx="8" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="374" y="203" class="b">Executive</text>
+<text x="374" y="226" class="note">Menon</text>
+<rect x="360" y="258" width="170" height="122" rx="8" fill="#fdf0d5" stroke="#9aa7b5" />
+<text x="374" y="281" class="b">Operations</text>
+<text x="374" y="304" class="note">Lindgren</text>
+<text x="452" y="304" class="note">Kowalski</text>
+<text x="374" y="324" class="note">Brandt</text>
+<text x="452" y="324" class="note">Haddad</text>
+<text x="374" y="344" class="note">Reid</text>
+<path d="M318 200 H341" stroke="#55606d" stroke-width="2"/>
+<path d="M350 200 l-10 -6 v12 z" fill="#55606d"/>
+<path d="M540 200 H563" stroke="#55606d" stroke-width="2"/>
+<path d="M572 200 l-10 -6 v12 z" fill="#55606d"/>
+<text x="582" y="42" class="name">One result row for each group</text>
+<rect x="582" y="132" width="112" height="32" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="592" y="153" class="head">department</text>
+<rect x="694" y="132" width="66" height="32" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="704" y="153" class="head">count</text>
+<rect x="760" y="132" width="116" height="32" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="770" y="153" class="head">sum(salary)</text>
+<rect x="582" y="164" width="112" height="32" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="592" y="185.0">Engineering</text>
+<rect x="694" y="164" width="66" height="32" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="704" y="185.0">4</text>
+<rect x="760" y="164" width="116" height="32" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="770" y="185.0">371,000</text>
+<rect x="582" y="196" width="112" height="32" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="592" y="217.0">Executive</text>
+<rect x="694" y="196" width="66" height="32" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="704" y="217.0">1</text>
+<rect x="760" y="196" width="116" height="32" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="770" y="217.0">150,000</text>
+<rect x="582" y="228" width="112" height="32" rx="0" fill="#fdf0d5" stroke="#9aa7b5" />
+<text x="592" y="249.0">Operations</text>
+<rect x="694" y="228" width="66" height="32" rx="0" fill="#fdf0d5" stroke="#9aa7b5" />
+<text x="704" y="249.0">5</text>
+<rect x="760" y="228" width="116" height="32" rx="0" fill="#fdf0d5" stroke="#9aa7b5" />
+<text x="770" y="249.0">288,500</text>
+</svg>

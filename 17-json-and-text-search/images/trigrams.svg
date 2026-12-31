@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 232" width="900" height="232" role="img" aria-labelledby="t d">
+<title id="t">Trigrams of two similar names</title>
+<desc id="d">Katherine and Katharine share 7 of 13 trigrams.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="231" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="36" class="name">Similarity counts common groups of three characters</text>
+<text x="24" y="82" class="b">Katherine</text>
+<rect x="130" y="58" width="66" height="38" rx="3" fill="#d9f2e3" stroke="#2f855a" />
+<text x="163" y="82" class="code" text-anchor="middle">__k</text>
+<rect x="204" y="58" width="66" height="38" rx="3" fill="#d9f2e3" stroke="#2f855a" />
+<text x="237" y="82" class="code" text-anchor="middle">_ka</text>
+<rect x="278" y="58" width="66" height="38" rx="3" fill="#d9f2e3" stroke="#2f855a" />
+<text x="311" y="82" class="code" text-anchor="middle">kat</text>
+<rect x="352" y="58" width="66" height="38" rx="3" fill="#d9f2e3" stroke="#2f855a" />
+<text x="385" y="82" class="code" text-anchor="middle">ath</text>
+<rect x="426" y="58" width="66" height="38" rx="3" fill="#ffffff" stroke="#9aa7b5" />
+<text x="459" y="82" class="code" text-anchor="middle">the</text>
+<rect x="500" y="58" width="66" height="38" rx="3" fill="#ffffff" stroke="#9aa7b5" />
+<text x="533" y="82" class="code" text-anchor="middle">her</text>
+<rect x="574" y="58" width="66" height="38" rx="3" fill="#ffffff" stroke="#9aa7b5" />
+<text x="607" y="82" class="code" text-anchor="middle">eri</text>
+<rect x="648" y="58" width="66" height="38" rx="3" fill="#d9f2e3" stroke="#2f855a" />
+<text x="681" y="82" class="code" text-anchor="middle">rin</text>
+<rect x="722" y="58" width="66" height="38" rx="3" fill="#d9f2e3" stroke="#2f855a" />
+<text x="755" y="82" class="code" text-anchor="middle">ine</text>
+<rect x="796" y="58" width="66" height="38" rx="3" fill="#d9f2e3" stroke="#2f855a" />
+<text x="829" y="82" class="code" text-anchor="middle">ne_</text>
+<text x="24" y="136" class="b">Katharine</text>
+<rect x="130" y="112" width="66" height="38" rx="3" fill="#d9f2e3" stroke="#2f855a" />
+<text x="163" y="136" class="code" text-anchor="middle">__k</text>
+<rect x="204" y="112" width="66" height="38" rx="3" fill="#d9f2e3" stroke="#2f855a" />
+<text x="237" y="136" class="code" text-anchor="middle">_ka</text>
+<rect x="278" y="112" width="66" height="38" rx="3" fill="#d9f2e3" stroke="#2f855a" />
+<text x="311" y="136" class="code" text-anchor="middle">kat</text>
+<rect x="352" y="112" width="66" height="38" rx="3" fill="#d9f2e3" stroke="#2f855a" />
+<text x="385" y="136" class="code" text-anchor="middle">ath</text>
+<rect x="426" y="112" width="66" height="38" rx="3" fill="#ffffff" stroke="#9aa7b5" />
+<text x="459" y="136" class="code" text-anchor="middle">tha</text>
+<rect x="500" y="112" width="66" height="38" rx="3" fill="#ffffff" stroke="#9aa7b5" />
+<text x="533" y="136" class="code" text-anchor="middle">har</text>
+<rect x="574" y="112" width="66" height="38" rx="3" fill="#ffffff" stroke="#9aa7b5" />
+<text x="607" y="136" class="code" text-anchor="middle">ari</text>
+<rect x="648" y="112" width="66" height="38" rx="3" fill="#d9f2e3" stroke="#2f855a" />
+<text x="681" y="136" class="code" text-anchor="middle">rin</text>
+<rect x="722" y="112" width="66" height="38" rx="3" fill="#d9f2e3" stroke="#2f855a" />
+<text x="755" y="136" class="code" text-anchor="middle">ine</text>
+<rect x="796" y="112" width="66" height="38" rx="3" fill="#d9f2e3" stroke="#2f855a" />
+<text x="829" y="136" class="code" text-anchor="middle">ne_</text>
+<text x="24" y="186" class="b">7 common, 13 different trigrams in total: similarity = 7 / 13 = 0.54</text>
+<text x="24" y="212" class="note">_ stands for a space. PostgreSQL adds two spaces before and one after each word, so beginnings count more.</text>
+</svg>

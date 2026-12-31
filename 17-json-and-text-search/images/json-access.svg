@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 308" width="900" height="308" role="img" aria-labelledby="t d">
+<title id="t">Accessing values in a JSON document</title>
+<desc id="d">A document and the results of the operators with one and two arrows.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="307" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="36" class="name">Reaching into a document</text>
+<rect x="24" y="56" width="270" height="206" rx="4" fill="#e3eefc" stroke="#2563eb" />
+<text x="38" y="80" class="code" xml:space="preserve">{</text>
+<text x="38" y="100" class="code" xml:space="preserve">  &quot;colour&quot;: &quot;black&quot;,</text>
+<text x="38" y="120" class="code" xml:space="preserve">  &quot;watts&quot;: 7,</text>
+<text x="38" y="140" class="code" xml:space="preserve">  &quot;size&quot;: {</text>
+<text x="38" y="160" class="code" xml:space="preserve">    &quot;width&quot;: 38,</text>
+<text x="38" y="180" class="code" xml:space="preserve">    &quot;height&quot;: 42</text>
+<text x="38" y="200" class="code" xml:space="preserve">  },</text>
+<text x="38" y="220" class="code" xml:space="preserve">  &quot;tags&quot;: [&quot;bag&quot;, &quot;cotton&quot;]</text>
+<text x="38" y="240" class="code" xml:space="preserve">}</text>
+<rect x="316" y="56" width="270" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="326" y="76" class="head">Expression</text>
+<rect x="586" y="56" width="150" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="596" y="76" class="head">Result</text>
+<rect x="736" y="56" width="140" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="746" y="76" class="head">Type</text>
+<rect x="316" y="86" width="270" height="29" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="326" y="105.5">doc -&gt; &#x27;colour&#x27;</text>
+<rect x="586" y="86" width="150" height="29" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="596" y="105.5">&quot;black&quot;</text>
+<rect x="736" y="86" width="140" height="29" rx="0" fill="#fdf0d5" stroke="#9aa7b5" />
+<text x="746" y="105.5">jsonb</text>
+<rect x="316" y="115" width="270" height="29" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="326" y="134.5">doc -&gt;&gt; &#x27;colour&#x27;</text>
+<rect x="586" y="115" width="150" height="29" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="596" y="134.5">black</text>
+<rect x="736" y="115" width="140" height="29" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="746" y="134.5">text</text>
+<rect x="316" y="144" width="270" height="29" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="326" y="163.5">doc -&gt; &#x27;size&#x27; -&gt; &#x27;width&#x27;</text>
+<rect x="586" y="144" width="150" height="29" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="596" y="163.5">38</text>
+<rect x="736" y="144" width="140" height="29" rx="0" fill="#fdf0d5" stroke="#9aa7b5" />
+<text x="746" y="163.5">jsonb</text>
+<rect x="316" y="173" width="270" height="29" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="326" y="192.5">doc #&gt;&gt; &#x27;{size,width}&#x27;</text>
+<rect x="586" y="173" width="150" height="29" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="596" y="192.5">38</text>
+<rect x="736" y="173" width="140" height="29" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="746" y="192.5">text</text>
+<rect x="316" y="202" width="270" height="29" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="326" y="221.5">doc -&gt; &#x27;tags&#x27; -&gt;&gt; 0</text>
+<rect x="586" y="202" width="150" height="29" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="596" y="221.5">bag</text>
+<rect x="736" y="202" width="140" height="29" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="746" y="221.5">text</text>
+<rect x="316" y="231" width="270" height="29" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="326" y="250.5">doc -&gt; &#x27;price&#x27;</text>
+<rect x="586" y="231" width="150" height="29" rx="0" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="596" y="250.5" class="note">NULL</text>
+<rect x="736" y="231" width="140" height="29" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="746" y="250.5">missing key</text>
+<text x="24" y="288" class="note">One arrow keeps JSON, two arrows return text. Array positions start at 0.</text>
+</svg>

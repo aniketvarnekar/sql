@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 226" width="900" height="226" role="img" aria-labelledby="t d">
+<title id="t">A savepoint inside a transaction</title>
+<desc id="d">The failed step is undone, the change before it is kept.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="225" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="36" class="name">A savepoint marks a place to return to</text>
+<line x1="40" y1="120" x2="860" y2="120" stroke="#1f3a5f" stroke-width="2"/>
+<path d="M857 115 L866 120 L857 125 Z" fill="#1f3a5f"/>
+<rect x="40" y="96" width="110" height="48" rx="4" fill="#e3eefc" stroke="#2563eb" />
+<text x="95.0" y="125.0" class="b" text-anchor="middle">BEGIN</text>
+<rect x="170" y="96" width="110" height="48" rx="4" fill="#d9f2e3" stroke="#2f855a" />
+<text x="225.0" y="117.0" class="b" text-anchor="middle">Account 1</text>
+<text x="225.0" y="135.0" class="note" text-anchor="middle">minus 30</text>
+<rect x="310" y="96" width="110" height="48" rx="4" fill="#fdf0d5" stroke="#b7791f" />
+<text x="365.0" y="117.0" class="b" text-anchor="middle">SAVEPOINT</text>
+<text x="365.0" y="135.0" class="note" text-anchor="middle">before_bonus</text>
+<rect x="460" y="96" width="110" height="48" rx="4" fill="#fdecec" stroke="#c0392b" />
+<text x="515.0" y="117.0" class="b" text-anchor="middle">Bonus</text>
+<text x="515.0" y="135.0" class="note" text-anchor="middle">fails</text>
+<rect x="740" y="96" width="110" height="48" rx="4" fill="#e3eefc" stroke="#2563eb" />
+<text x="795.0" y="117.0" class="b" text-anchor="middle">COMMIT</text>
+<text x="795.0" y="135.0" class="note" text-anchor="middle">both saved</text>
+<rect x="600" y="96" width="110" height="48" rx="4" fill="#d9f2e3" stroke="#2f855a" />
+<text x="655.0" y="117.0" class="b" text-anchor="middle">Account 3</text>
+<text x="655.0" y="135.0" class="note" text-anchor="middle">plus 30</text>
+<path d="M515 146 C515 200 365 200 365 154" fill="none" stroke="#c0392b" stroke-width="2"/>
+<path d="M360 155 L365 146 L370 155 Z" fill="#c0392b"/>
+<text x="440" y="206" class="note" text-anchor="middle">ROLLBACK TO before_bonus undoes only this part</text>
+</svg>

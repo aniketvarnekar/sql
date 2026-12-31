@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 390" width="900" height="390" role="img" aria-labelledby="t d">
+<title id="t">The parts of a PL/pgSQL function</title>
+<desc id="d">Header, declarations, body, and an optional section for error handling.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="389" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="36" class="name">The parts of a PL/pgSQL function</text>
+<rect x="24" y="56" width="520" height="44" rx="2" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="36" y="73" class="code" xml:space="preserve">CREATE FUNCTION stock_level(p_book_id int) RETURNS text</text>
+<text x="36" y="91" class="code" xml:space="preserve">LANGUAGE plpgsql STABLE AS $$</text>
+<line x1="548" y1="78.0" x2="580" y2="78.0" stroke="#9aa7b5" stroke-width="2"/>
+<text x="590" y="76.0" class="b">Header</text>
+<text x="590" y="94.0" class="note">name, parameters, return type, language</text>
+<rect x="24" y="104" width="520" height="44" rx="2" fill="#fdf0d5" stroke="#b7791f" />
+<text x="36" y="121" class="code" xml:space="preserve">DECLARE</text>
+<text x="36" y="139" class="code" xml:space="preserve">    v_stock int;</text>
+<line x1="548" y1="126.0" x2="580" y2="126.0" stroke="#9aa7b5" stroke-width="2"/>
+<text x="590" y="124.0" class="b">Declarations</text>
+<text x="590" y="142.0" class="note">all variables with their types</text>
+<rect x="24" y="152" width="520" height="120" rx="2" fill="#e3eefc" stroke="#2563eb" />
+<text x="36" y="170" class="code" xml:space="preserve">BEGIN</text>
+<text x="36" y="190" class="code" xml:space="preserve">    SELECT stock INTO STRICT v_stock</text>
+<text x="36" y="210" class="code" xml:space="preserve">    FROM books WHERE book_id = p_book_id;</text>
+<text x="36" y="230" class="code" xml:space="preserve">    IF v_stock = 0 THEN RETURN &#x27;sold out&#x27;; END IF;</text>
+<text x="36" y="250" class="code" xml:space="preserve">    RETURN &#x27;available&#x27;;</text>
+<line x1="548" y1="212.0" x2="580" y2="212.0" stroke="#9aa7b5" stroke-width="2"/>
+<text x="590" y="210.0" class="b">Body</text>
+<text x="590" y="228.0" class="note">SQL statements, conditions, loops, RETURN</text>
+<rect x="24" y="276" width="520" height="62" rx="2" fill="#fdecec" stroke="#c0392b" />
+<text x="36" y="294" class="code" xml:space="preserve">EXCEPTION</text>
+<text x="36" y="314" class="code" xml:space="preserve">    WHEN no_data_found THEN</text>
+<text x="36" y="334" class="code" xml:space="preserve">        RETURN &#x27;unknown book&#x27;;</text>
+<line x1="548" y1="307.0" x2="580" y2="307.0" stroke="#9aa7b5" stroke-width="2"/>
+<text x="590" y="305.0" class="b">Error handling</text>
+<text x="590" y="323.0" class="note">optional, runs only after an error</text>
+<rect x="24" y="342" width="520" height="28" rx="2" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="36" y="359" class="code" xml:space="preserve">END $$;</text>
+</svg>

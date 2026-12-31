@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 262" width="860" height="262" role="img" aria-labelledby="t d">
+<title id="t">SQL injection and parameters</title>
+<desc id="d">With joined text, the input ends the string and adds its own SQL. With a parameter, the input stays a value.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="859" height="261" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="34" class="b">The input becomes part of the SQL text</text>
+<rect x="24" y="48" width="812" height="44" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="38" y="75" class="code" style="font-size:13px;">... WHERE stock &gt; 0 AND title ILIKE &#x27;%</text>
+<rect x="338" y="56" width="372" height="28" rx="4" fill="#fdecec" stroke="#c0392b" />
+<text x="346" y="75" class="code" style="font-size:13px;">zzz%&#x27; UNION SELECT email, 0 FROM customers --</text>
+<text x="722" y="75" class="code" style="font-size:13px;fill:#8a94a0">%&#x27;</text>
+<text x="24" y="114" class="note">The quote ends the text early. The rest is executed as SQL, and -- hides what is left over.</text>
+<text x="24" y="162" class="b">The input is sent separately, as a parameter</text>
+<rect x="24" y="176" width="400" height="44" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="38" y="203" class="code" style="font-size:13px;">... AND title ILIKE &#x27;%&#x27; || </text>
+<rect x="252" y="184" width="30" height="28" rx="4" fill="#d9f2e3" stroke="#2f855a" />
+<text x="259" y="203" class="code" style="font-size:13px;">$1</text>
+<text x="290" y="203" class="code" style="font-size:13px;">|| &#x27;%&#x27;</text>
+<rect x="440" y="176" width="396" height="44" rx="4" fill="#d9f2e3" stroke="#2f855a" />
+<text x="452" y="203" class="code" style="font-size:13px;">zzz%&#x27; UNION SELECT email, 0 FROM custom...</text>
+<text x="24" y="242" class="note">SQL text: parsed first, and then fixed</text>
+<text x="440" y="242" class="note">Value: only ever compared with the title</text>
+</svg>

@@ -1,0 +1,30 @@
+# Local PostgreSQL server for this course.
+# For learning only: the password is public, so the port is bound to localhost.
+name: sql-course
+
+services:
+  db:
+    image: postgres:18
+    # Collects statistics about all queries, see Module 21.
+    command: ["postgres", "-c", "shared_preload_libraries=pg_stat_statements"]
+    environment:
+      POSTGRES_USER: student
+      POSTGRES_PASSWORD: student
+      POSTGRES_DB: bookstore
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - bookstore-data:/var/lib/postgresql
+      - ./database/init:/docker-entrypoint-initdb.d:ro
+      - ./database/performance:/performance:ro
+      - ./database/concurrency:/concurrency:ro
+      - ./database/security:/security:ro
+    healthcheck:
+      # Checked over TCP, which only opens once the sample data has loaded.
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "student", "-d", "bookstore"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+volumes:
+  bookstore-data:

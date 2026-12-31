@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 462" width="900" height="462" role="img" aria-labelledby="t d">
+<title id="t">The logical order of a query</title>
+<desc id="d">A query passes through FROM, WHERE, GROUP BY, HAVING, SELECT, ORDER BY and LIMIT. Fourteen rows become twelve, then four groups, two groups, and finally one row.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="461" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="42" class="name">Step</text>
+<text x="200" y="42" class="name">What happens</text>
+<text x="440" y="42" class="name">In this query</text>
+<text x="720" y="42" class="name">What is left</text>
+<rect x="24" y="58" width="150" height="36" rx="4" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="40" y="82" class="code" style="font-size:14px;fill:#ffffff">1  FROM</text>
+<text x="200" y="81">Read the table</text>
+<text x="440" y="81" class="code" style="font-size:14px;">orders</text>
+<rect x="720" y="68" width="84" height="16" rx="0" fill="#2563eb" stroke="#2563eb" />
+<text x="812" y="81" class="note">14 rows</text>
+<path d="M99 94 V101" stroke="#55606d" stroke-width="2"/>
+<path d="M99 110 l-6 -10 h12 z" fill="#55606d"/>
+<rect x="24" y="110" width="150" height="36" rx="4" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="40" y="134" class="code" style="font-size:14px;fill:#ffffff">2  WHERE</text>
+<text x="200" y="133">Keep rows that pass</text>
+<text x="440" y="133" class="code" style="font-size:14px;">customer_id IS NOT NULL</text>
+<rect x="720" y="120" width="72" height="16" rx="0" fill="#2563eb" stroke="#2563eb" />
+<text x="800" y="133" class="note">12 rows</text>
+<path d="M99 146 V153" stroke="#55606d" stroke-width="2"/>
+<path d="M99 162 l-6 -10 h12 z" fill="#55606d"/>
+<rect x="24" y="162" width="150" height="36" rx="4" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="40" y="186" class="code" style="font-size:14px;fill:#ffffff">3  GROUP BY</text>
+<text x="200" y="185">Collect rows into groups</text>
+<text x="440" y="185" class="code" style="font-size:14px;">status</text>
+<rect x="720" y="172" width="24" height="16" rx="0" fill="#2563eb" stroke="#2563eb" />
+<text x="752" y="185" class="note">4 groups</text>
+<path d="M99 198 V205" stroke="#55606d" stroke-width="2"/>
+<path d="M99 214 l-6 -10 h12 z" fill="#55606d"/>
+<rect x="24" y="214" width="150" height="36" rx="4" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="40" y="238" class="code" style="font-size:14px;fill:#ffffff">4  HAVING</text>
+<text x="200" y="237">Keep groups that pass</text>
+<text x="440" y="237" class="code" style="font-size:14px;">count(*) &gt;= 2</text>
+<rect x="720" y="224" width="12" height="16" rx="0" fill="#2563eb" stroke="#2563eb" />
+<text x="740" y="237" class="note">2 groups</text>
+<path d="M99 250 V257" stroke="#55606d" stroke-width="2"/>
+<path d="M99 266 l-6 -10 h12 z" fill="#55606d"/>
+<rect x="24" y="266" width="150" height="36" rx="4" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="40" y="290" class="code" style="font-size:14px;fill:#ffffff">5  SELECT</text>
+<text x="200" y="289">Calculate the output columns</text>
+<text x="440" y="289" class="code" style="font-size:14px;">status, count(*) AS orders</text>
+<rect x="720" y="276" width="12" height="16" rx="0" fill="#2563eb" stroke="#2563eb" />
+<text x="740" y="289" class="note">2 rows</text>
+<path d="M99 302 V309" stroke="#55606d" stroke-width="2"/>
+<path d="M99 318 l-6 -10 h12 z" fill="#55606d"/>
+<rect x="24" y="318" width="150" height="36" rx="4" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="40" y="342" class="code" style="font-size:14px;fill:#ffffff">6  ORDER BY</text>
+<text x="200" y="341">Sort</text>
+<text x="440" y="341" class="code" style="font-size:14px;">orders DESC</text>
+<rect x="720" y="328" width="12" height="16" rx="0" fill="#2563eb" stroke="#2563eb" />
+<text x="740" y="341" class="note">2 rows</text>
+<path d="M99 354 V361" stroke="#55606d" stroke-width="2"/>
+<path d="M99 370 l-6 -10 h12 z" fill="#55606d"/>
+<rect x="24" y="370" width="150" height="36" rx="4" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="40" y="394" class="code" style="font-size:14px;fill:#ffffff">7  LIMIT</text>
+<text x="200" y="393">Cut off</text>
+<text x="440" y="393" class="code" style="font-size:14px;">1</text>
+<rect x="720" y="380" width="6" height="16" rx="0" fill="#2563eb" stroke="#2563eb" />
+<text x="734" y="393" class="note">1 row</text>
+<text x="24" y="440" class="note">SELECT is written first but happens fifth. That is why WHERE cannot see the alias &quot;orders&quot;, and ORDER BY can.</text>
+</svg>

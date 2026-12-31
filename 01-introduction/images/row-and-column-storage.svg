@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 266" width="900" height="266" role="img" aria-labelledby="t d">
+<title id="t">Row storage compared with column storage</title>
+<desc id="d">Row storage keeps the values of each row next to each other, which suits fetching whole rows. Column storage keeps the values of each column next to each other, which suits calculations over one column.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="265" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="44" class="name">Table as you see it</text>
+<rect x="24" y="60" width="226" height="34" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="34" y="82" class="head">book_id</text>
+<text x="110" y="82" class="head">title</text>
+<text x="194" y="82" class="head">price</text>
+<rect x="24" y="94" width="76" height="34" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="34" y="116">1</text>
+<rect x="100" y="94" width="84" height="34" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="110" y="116">Harbour</text>
+<rect x="184" y="94" width="66" height="34" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="194" y="116">12.99</text>
+<rect x="24" y="128" width="76" height="34" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="34" y="150">2</text>
+<rect x="100" y="128" width="84" height="34" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="110" y="150">Queries</text>
+<rect x="184" y="128" width="66" height="34" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="194" y="150">34.50</text>
+<rect x="24" y="162" width="76" height="34" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="34" y="184">3</text>
+<rect x="100" y="162" width="84" height="34" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="110" y="184">Kyoto</text>
+<rect x="184" y="162" width="66" height="34" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="194" y="184">18.00</text>
+<text x="24" y="222" class="note">Blue: values needed to</text>
+<text x="24" y="241" class="note">average the price</text>
+<text x="310" y="44" class="name">Row storage: each row is kept together</text>
+<rect x="310" y="60" width="30" height="34" rx="0" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="325.0" y="82" text-anchor="middle">1</text>
+<rect x="340" y="60" width="78" height="34" rx="0" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="379.0" y="82" text-anchor="middle">Harbour</text>
+<rect x="418" y="60" width="62" height="34" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="449.0" y="82" text-anchor="middle">12.99</text>
+<rect x="310" y="60" width="170" height="34" fill="none" stroke="#1f3a5f" stroke-width="2"/>
+<rect x="494" y="60" width="30" height="34" rx="0" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="509.0" y="82" text-anchor="middle">2</text>
+<rect x="524" y="60" width="78" height="34" rx="0" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="563.0" y="82" text-anchor="middle">Queries</text>
+<rect x="602" y="60" width="62" height="34" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="633.0" y="82" text-anchor="middle">34.50</text>
+<rect x="494" y="60" width="170" height="34" fill="none" stroke="#1f3a5f" stroke-width="2"/>
+<rect x="678" y="60" width="30" height="34" rx="0" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="693.0" y="82" text-anchor="middle">3</text>
+<rect x="708" y="60" width="78" height="34" rx="0" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="747.0" y="82" text-anchor="middle">Kyoto</text>
+<rect x="786" y="60" width="62" height="34" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="817.0" y="82" text-anchor="middle">18.00</text>
+<rect x="678" y="60" width="170" height="34" fill="none" stroke="#1f3a5f" stroke-width="2"/>
+<text x="310" y="118" class="note">Fetching book 2 reads one group. Averaging the price reads all three.</text>
+<text x="310" y="166" class="name">Column storage: each column is kept together</text>
+<rect x="310" y="182" width="30" height="34" rx="0" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="325.0" y="204" text-anchor="middle">1</text>
+<rect x="340" y="182" width="30" height="34" rx="0" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="355.0" y="204" text-anchor="middle">2</text>
+<rect x="370" y="182" width="30" height="34" rx="0" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="385.0" y="204" text-anchor="middle">3</text>
+<rect x="310" y="182" width="90" height="34" fill="none" stroke="#1f3a5f" stroke-width="2"/>
+<rect x="414" y="182" width="78" height="34" rx="0" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="453.0" y="204" text-anchor="middle">Harbour</text>
+<rect x="492" y="182" width="78" height="34" rx="0" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="531.0" y="204" text-anchor="middle">Queries</text>
+<rect x="570" y="182" width="78" height="34" rx="0" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="609.0" y="204" text-anchor="middle">Kyoto</text>
+<rect x="414" y="182" width="234" height="34" fill="none" stroke="#1f3a5f" stroke-width="2"/>
+<rect x="662" y="182" width="62" height="34" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="693.0" y="204" text-anchor="middle">12.99</text>
+<rect x="724" y="182" width="62" height="34" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="755.0" y="204" text-anchor="middle">34.50</text>
+<rect x="786" y="182" width="62" height="34" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="817.0" y="204" text-anchor="middle">18.00</text>
+<rect x="662" y="182" width="186" height="34" fill="none" stroke="#1f3a5f" stroke-width="2"/>
+<text x="310" y="240" class="note">Averaging the price reads one group. Fetching book 2 reads all three.</text>
+</svg>

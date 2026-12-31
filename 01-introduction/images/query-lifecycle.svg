@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 344" width="900" height="344" role="img" aria-labelledby="t d">
+<title id="t">The five stages of a query in PostgreSQL</title>
+<desc id="d">A query is parsed into a syntax tree, analysed into a query tree using the system catalogs, rewritten to expand views, planned using statistics, and executed against table pages in shared buffers.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="343" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="42" class="name">SQL text goes in, rows come out</text>
+<rect x="24" y="62" width="152" height="34" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="36" y="84" class="head">1. Parse</text>
+<rect x="24" y="96" width="152" height="64" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="36" y="120" class="note">Is it valid SQL?</text>
+<text x="36" y="140" class="note">
+</text>
+<path d="M100 160 V181" stroke="#55606d" stroke-width="2"/>
+<path d="M100 190 l-6 -10 h12 z" fill="#55606d"/>
+<text x="100" y="210" class="b" text-anchor="middle">syntax tree</text>
+<path d="M176 112 H190" stroke="#55606d" stroke-width="2"/>
+<path d="M199 112 l-10 -6 v12 z" fill="#55606d"/>
+<rect x="199" y="62" width="152" height="34" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="211" y="84" class="head">2. Analyse</text>
+<rect x="199" y="96" width="152" height="64" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="211" y="120" class="note">Do the names and</text>
+<text x="211" y="140" class="note">types make sense?</text>
+<path d="M275 160 V181" stroke="#55606d" stroke-width="2"/>
+<path d="M275 190 l-6 -10 h12 z" fill="#55606d"/>
+<text x="275" y="210" class="b" text-anchor="middle">query tree</text>
+<path d="M351 112 H365" stroke="#55606d" stroke-width="2"/>
+<path d="M374 112 l-10 -6 v12 z" fill="#55606d"/>
+<rect x="374" y="62" width="152" height="34" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="386" y="84" class="head">3. Rewrite</text>
+<rect x="374" y="96" width="152" height="64" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="386" y="120" class="note">Replace views with</text>
+<text x="386" y="140" class="note">their definitions</text>
+<path d="M450 160 V181" stroke="#55606d" stroke-width="2"/>
+<path d="M450 190 l-6 -10 h12 z" fill="#55606d"/>
+<text x="450" y="210" class="b" text-anchor="middle">query tree</text>
+<path d="M526 112 H540" stroke="#55606d" stroke-width="2"/>
+<path d="M549 112 l-10 -6 v12 z" fill="#55606d"/>
+<rect x="549" y="62" width="152" height="34" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="561" y="84" class="head">4. Plan</text>
+<rect x="549" y="96" width="152" height="64" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="561" y="120" class="note">Which way is</text>
+<text x="561" y="140" class="note">cheapest?</text>
+<path d="M625 160 V181" stroke="#55606d" stroke-width="2"/>
+<path d="M625 190 l-6 -10 h12 z" fill="#55606d"/>
+<text x="625" y="210" class="b" text-anchor="middle">plan</text>
+<path d="M701 112 H715" stroke="#55606d" stroke-width="2"/>
+<path d="M724 112 l-10 -6 v12 z" fill="#55606d"/>
+<rect x="724" y="62" width="152" height="34" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="736" y="84" class="head">5. Execute</text>
+<rect x="724" y="96" width="152" height="64" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="736" y="120" class="note">Run the plan and</text>
+<text x="736" y="140" class="note">return rows</text>
+<path d="M800 160 V181" stroke="#55606d" stroke-width="2"/>
+<path d="M800 190 l-6 -10 h12 z" fill="#55606d"/>
+<text x="800" y="210" class="b" text-anchor="middle">rows</text>
+<path d="M24 232 H876" stroke="#d0d7de"/>
+<text x="24" y="258" class="name">What each stage consults</text>
+<rect x="199" y="272" width="327" height="52" rx="4" fill="#ffffff" stroke="#9aa7b5" />
+<text x="211" y="293" class="b">System catalogs</text>
+<text x="211" y="312" class="note">tables, columns, types, views</text>
+<rect x="549" y="272" width="152" height="52" rx="4" fill="#ffffff" stroke="#9aa7b5" />
+<text x="561" y="293" class="b">Statistics</text>
+<text x="561" y="312" class="note">sizes, value spread</text>
+<rect x="724" y="272" width="152" height="52" rx="4" fill="#ffffff" stroke="#9aa7b5" />
+<text x="736" y="293" class="b">Shared buffers</text>
+<text x="736" y="312" class="note">cached table pages</text>
+<text x="24" y="293" class="b">Nothing:</text>
+<text x="24" y="312" class="note">grammar rules only</text>
+</svg>

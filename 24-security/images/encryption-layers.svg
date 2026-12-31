@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 282" width="860" height="282" role="img" aria-labelledby="t d">
+<title id="t">What each kind of encryption protects against</title>
+<desc id="d">TLS protects the network. Disk encryption protects a stolen disk. Column encryption in the database also protects backups. Column encryption in the application protects in all four cases.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="859" height="281" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="40" class="note">Protects against:</text>
+<text x="326" y="40" class="b" text-anchor="middle">Network</text>
+<text x="468" y="40" class="b" text-anchor="middle">Stolen disk</text>
+<text x="610" y="40" class="b" text-anchor="middle">Copied backup</text>
+<text x="752" y="40" class="b" text-anchor="middle">Database admin</text>
+<text x="24" y="81" class="b">Connection (TLS)</text>
+<rect x="260" y="56" width="132" height="38" rx="4" fill="#d9f2e3" stroke="#2f855a" />
+<text x="326" y="80" text-anchor="middle">protected</text>
+<rect x="402" y="56" width="132" height="38" rx="4" fill="#fdecec" stroke="#c0392b" />
+<text x="468" y="80" text-anchor="middle">readable</text>
+<rect x="544" y="56" width="132" height="38" rx="4" fill="#fdecec" stroke="#c0392b" />
+<text x="610" y="80" text-anchor="middle">readable</text>
+<rect x="686" y="56" width="132" height="38" rx="4" fill="#fdecec" stroke="#c0392b" />
+<text x="752" y="80" text-anchor="middle">readable</text>
+<text x="24" y="127" class="b">Disk encryption</text>
+<rect x="260" y="102" width="132" height="38" rx="4" fill="#fdecec" stroke="#c0392b" />
+<text x="326" y="126" text-anchor="middle">readable</text>
+<rect x="402" y="102" width="132" height="38" rx="4" fill="#d9f2e3" stroke="#2f855a" />
+<text x="468" y="126" text-anchor="middle">protected</text>
+<rect x="544" y="102" width="132" height="38" rx="4" fill="#fdecec" stroke="#c0392b" />
+<text x="610" y="126" text-anchor="middle">readable</text>
+<rect x="686" y="102" width="132" height="38" rx="4" fill="#fdecec" stroke="#c0392b" />
+<text x="752" y="126" text-anchor="middle">readable</text>
+<text x="24" y="173" class="b">Column, in the database</text>
+<rect x="260" y="148" width="132" height="38" rx="4" fill="#fdecec" stroke="#c0392b" />
+<text x="326" y="172" text-anchor="middle">readable</text>
+<rect x="402" y="148" width="132" height="38" rx="4" fill="#d9f2e3" stroke="#2f855a" />
+<text x="468" y="172" text-anchor="middle">protected</text>
+<rect x="544" y="148" width="132" height="38" rx="4" fill="#d9f2e3" stroke="#2f855a" />
+<text x="610" y="172" text-anchor="middle">protected</text>
+<rect x="686" y="148" width="132" height="38" rx="4" fill="#fdecec" stroke="#c0392b" />
+<text x="752" y="172" text-anchor="middle">readable</text>
+<text x="24" y="219" class="b">Column, in the application</text>
+<rect x="260" y="194" width="132" height="38" rx="4" fill="#d9f2e3" stroke="#2f855a" />
+<text x="326" y="218" text-anchor="middle">protected</text>
+<rect x="402" y="194" width="132" height="38" rx="4" fill="#d9f2e3" stroke="#2f855a" />
+<text x="468" y="218" text-anchor="middle">protected</text>
+<rect x="544" y="194" width="132" height="38" rx="4" fill="#d9f2e3" stroke="#2f855a" />
+<text x="610" y="218" text-anchor="middle">protected</text>
+<rect x="686" y="194" width="132" height="38" rx="4" fill="#d9f2e3" stroke="#2f855a" />
+<text x="752" y="218" text-anchor="middle">protected</text>
+<text x="24" y="262" class="note">Column encryption only protects the encrypted columns. A backup is protected if it is encrypted itself, whatever the disk does.</text>
+</svg>

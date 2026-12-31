@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 272" width="900" height="272" role="img" aria-labelledby="t d">
+<title id="t">Partition pruning</title>
+<desc id="d">Only the partition for February can contain matching rows. The others are not read.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="271" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="36" class="code">WHERE viewed_at &gt;= &#x27;2025-02-10&#x27; AND viewed_at &lt; &#x27;2025-02-11&#x27;</text>
+<rect x="330" y="54" width="240" height="42" rx="4" fill="#e3eefc" stroke="#2563eb" />
+<text x="450.0" y="72.0" class="b" text-anchor="middle">page_views</text>
+<text x="450.0" y="90.0" class="note" text-anchor="middle">partitioned table, holds no rows</text>
+<line x1="450" y1="96" x2="180" y2="132" stroke="#9aa7b5" stroke-width="1.5"/>
+<rect x="60" y="132" width="240" height="92" rx="4" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="180" y="156" class="b" text-anchor="middle">page_views_2025_01</text>
+<text x="180" y="176" class="note" text-anchor="middle">January</text>
+<text x="180" y="206" class="note" text-anchor="middle">excluded</text>
+<line x1="450" y1="96" x2="450" y2="132" stroke="#1f3a5f" stroke-width="2"/>
+<rect x="330" y="132" width="240" height="92" rx="4" fill="#d9f2e3" stroke="#2f855a" />
+<text x="450" y="156" class="b" text-anchor="middle">page_views_2025_02</text>
+<text x="450" y="176" class="note" text-anchor="middle">February</text>
+<text x="450" y="206" class="b" text-anchor="middle">is read</text>
+<line x1="450" y1="96" x2="720" y2="132" stroke="#9aa7b5" stroke-width="1.5"/>
+<rect x="600" y="132" width="240" height="92" rx="4" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="720" y="156" class="b" text-anchor="middle">page_views_2025_03</text>
+<text x="720" y="176" class="note" text-anchor="middle">March</text>
+<text x="720" y="206" class="note" text-anchor="middle">excluded</text>
+<text x="24" y="254" class="note">Each partition is a table of its own, with its own indexes and statistics.</text>
+</svg>

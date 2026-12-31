@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 366" width="900" height="366" role="img" aria-labelledby="t d">
+<title id="t">Why pages shift with OFFSET</title>
+<desc id="d">Page 1 shows orders 14, 13 and 12. After order 15 arrives, page 2 with OFFSET 3 shows orders 12, 11 and 10, so order 12 appears twice.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="365" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="42" class="name">First request</text>
+<text x="24" y="62" class="note">LIMIT 3</text>
+<rect x="24" y="76" width="150" height="34" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="99" y="98" text-anchor="middle">order 14</text>
+<rect x="24" y="110" width="150" height="34" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="99" y="132" text-anchor="middle">order 13</text>
+<rect x="24" y="144" width="150" height="34" rx="0" fill="#fdf0d5" stroke="#b7791f" />
+<text x="99" y="166" text-anchor="middle">order 12</text>
+<rect x="24" y="178" width="150" height="34" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="99" y="200" text-anchor="middle">order 11</text>
+<rect x="24" y="212" width="150" height="34" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="99" y="234" text-anchor="middle">order 10</text>
+<rect x="24" y="246" width="150" height="34" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="99" y="268" text-anchor="middle">order 9</text>
+<path d="M180 79 h8 v96 h-8" fill="none" stroke="#2563eb" stroke-width="2"/>
+<text x="198" y="132" class="b">page 1</text>
+<text x="330" y="42" class="name">A new order arrives</text>
+<text x="330" y="62" class="note">every row moves down by one</text>
+<path d="M270 178 H311" stroke="#55606d" stroke-width="2"/>
+<path d="M320 178 l-10 -6 v12 z" fill="#55606d"/>
+<text x="330" y="170">Order 15 is now</text>
+<text x="330" y="190">the newest.</text>
+<path d="M480 178 H521" stroke="#55606d" stroke-width="2"/>
+<path d="M530 178 l-10 -6 v12 z" fill="#55606d"/>
+<text x="540" y="42" class="name">Second request</text>
+<text x="540" y="62" class="note">LIMIT 3 OFFSET 3</text>
+<rect x="540" y="76" width="150" height="34" rx="0" fill="#d9f2e3" stroke="#2f855a" />
+<text x="615" y="98" text-anchor="middle">order 15</text>
+<rect x="540" y="110" width="150" height="34" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="615" y="132" text-anchor="middle">order 14</text>
+<rect x="540" y="144" width="150" height="34" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="615" y="166" text-anchor="middle">order 13</text>
+<rect x="540" y="178" width="150" height="34" rx="0" fill="#fdf0d5" stroke="#b7791f" />
+<text x="615" y="200" text-anchor="middle">order 12</text>
+<rect x="540" y="212" width="150" height="34" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="615" y="234" text-anchor="middle">order 11</text>
+<rect x="540" y="246" width="150" height="34" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="615" y="268" text-anchor="middle">order 10</text>
+<rect x="540" y="280" width="150" height="34" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="615" y="302" text-anchor="middle">order 9</text>
+<path d="M696 79 h8 v96 h-8" fill="none" stroke="#9aa7b5" stroke-width="2"/>
+<text x="714" y="132" class="b">skipped</text>
+<path d="M696 181 h8 v96 h-8" fill="none" stroke="#2563eb" stroke-width="2"/>
+<text x="714" y="234" class="b">page 2</text>
+<text x="24" y="344" class="note">Order 12 is shown on page 1 and again on page 2. If a row had been deleted instead, one would never be shown.</text>
+</svg>

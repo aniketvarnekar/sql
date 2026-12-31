@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 356" width="900" height="356" role="img" aria-labelledby="t d">
+<title id="t">DELETE, VACUUM and VACUUM FULL</title>
+<desc id="d">DELETE marks rows, VACUUM makes the space reusable, and VACUUM FULL writes a new and smaller file.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="355" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="36" class="name">What happens to the file</text>
+<text x="24" y="81" class="b">At the start</text>
+<rect x="200" y="56" width="30" height="38" rx="2" fill="#d9f2e3" stroke="#2f855a" />
+<rect x="234" y="56" width="30" height="38" rx="2" fill="#d9f2e3" stroke="#2f855a" />
+<rect x="268" y="56" width="30" height="38" rx="2" fill="#d9f2e3" stroke="#2f855a" />
+<rect x="302" y="56" width="30" height="38" rx="2" fill="#d9f2e3" stroke="#2f855a" />
+<rect x="336" y="56" width="30" height="38" rx="2" fill="#d9f2e3" stroke="#2f855a" />
+<rect x="370" y="56" width="30" height="38" rx="2" fill="#d9f2e3" stroke="#2f855a" />
+<rect x="404" y="56" width="30" height="38" rx="2" fill="#d9f2e3" stroke="#2f855a" />
+<rect x="438" y="56" width="30" height="38" rx="2" fill="#d9f2e3" stroke="#2f855a" />
+<text x="560" y="80" class="note">8 rows</text>
+<text x="24" y="133" class="b">After DELETE</text>
+<rect x="200" y="108" width="30" height="38" rx="2" fill="#fdecec" stroke="#c0392b" />
+<rect x="234" y="108" width="30" height="38" rx="2" fill="#d9f2e3" stroke="#2f855a" />
+<rect x="268" y="108" width="30" height="38" rx="2" fill="#fdecec" stroke="#c0392b" />
+<rect x="302" y="108" width="30" height="38" rx="2" fill="#fdecec" stroke="#c0392b" />
+<rect x="336" y="108" width="30" height="38" rx="2" fill="#d9f2e3" stroke="#2f855a" />
+<rect x="370" y="108" width="30" height="38" rx="2" fill="#fdecec" stroke="#c0392b" />
+<rect x="404" y="108" width="30" height="38" rx="2" fill="#d9f2e3" stroke="#2f855a" />
+<rect x="438" y="108" width="30" height="38" rx="2" fill="#d9f2e3" stroke="#2f855a" />
+<text x="560" y="132" class="note">4 deleted, space still occupied</text>
+<text x="24" y="185" class="b">After VACUUM</text>
+<rect x="200" y="160" width="30" height="38" rx="2" fill="#ffffff" stroke="#9aa7b5" />
+<rect x="234" y="160" width="30" height="38" rx="2" fill="#d9f2e3" stroke="#2f855a" />
+<rect x="268" y="160" width="30" height="38" rx="2" fill="#ffffff" stroke="#9aa7b5" />
+<rect x="302" y="160" width="30" height="38" rx="2" fill="#ffffff" stroke="#9aa7b5" />
+<rect x="336" y="160" width="30" height="38" rx="2" fill="#d9f2e3" stroke="#2f855a" />
+<rect x="370" y="160" width="30" height="38" rx="2" fill="#ffffff" stroke="#9aa7b5" />
+<rect x="404" y="160" width="30" height="38" rx="2" fill="#d9f2e3" stroke="#2f855a" />
+<rect x="438" y="160" width="30" height="38" rx="2" fill="#d9f2e3" stroke="#2f855a" />
+<text x="560" y="184" class="note">space free, file just as large</text>
+<text x="24" y="237" class="b">After INSERT of 3</text>
+<rect x="200" y="212" width="30" height="38" rx="2" fill="#e3eefc" stroke="#2563eb" />
+<rect x="234" y="212" width="30" height="38" rx="2" fill="#d9f2e3" stroke="#2f855a" />
+<rect x="268" y="212" width="30" height="38" rx="2" fill="#e3eefc" stroke="#2563eb" />
+<rect x="302" y="212" width="30" height="38" rx="2" fill="#e3eefc" stroke="#2563eb" />
+<rect x="336" y="212" width="30" height="38" rx="2" fill="#d9f2e3" stroke="#2f855a" />
+<rect x="370" y="212" width="30" height="38" rx="2" fill="#ffffff" stroke="#9aa7b5" />
+<rect x="404" y="212" width="30" height="38" rx="2" fill="#d9f2e3" stroke="#2f855a" />
+<rect x="438" y="212" width="30" height="38" rx="2" fill="#d9f2e3" stroke="#2f855a" />
+<text x="560" y="236" class="note">new rows use the free space</text>
+<text x="24" y="289" class="b">After VACUUM FULL</text>
+<rect x="200" y="264" width="30" height="38" rx="2" fill="#e3eefc" stroke="#2563eb" />
+<rect x="234" y="264" width="30" height="38" rx="2" fill="#d9f2e3" stroke="#2f855a" />
+<rect x="268" y="264" width="30" height="38" rx="2" fill="#e3eefc" stroke="#2563eb" />
+<rect x="302" y="264" width="30" height="38" rx="2" fill="#e3eefc" stroke="#2563eb" />
+<rect x="336" y="264" width="30" height="38" rx="2" fill="#d9f2e3" stroke="#2f855a" />
+<rect x="370" y="264" width="30" height="38" rx="2" fill="#d9f2e3" stroke="#2f855a" />
+<rect x="404" y="264" width="30" height="38" rx="2" fill="#d9f2e3" stroke="#2f855a" />
+<text x="560" y="288" class="note">new file without gaps, table locked</text>
+<rect x="24" y="322" width="18" height="18" rx="2" fill="#d9f2e3" stroke="#2f855a" />
+<text x="50" y="336">live</text>
+<rect x="110" y="322" width="18" height="18" rx="2" fill="#fdecec" stroke="#c0392b" />
+<text x="136" y="336">dead</text>
+<rect x="200" y="322" width="18" height="18" rx="2" fill="#ffffff" stroke="#9aa7b5" />
+<text x="226" y="336">free</text>
+<rect x="286" y="322" width="18" height="18" rx="2" fill="#e3eefc" stroke="#2563eb" />
+<text x="312" y="336">new</text>
+</svg>

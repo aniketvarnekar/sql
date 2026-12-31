@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 286" width="900" height="286" role="img" aria-labelledby="t d">
+<title id="t">Crow foot notation for relationships</title>
+<desc id="d">Two bars mean exactly one, a circle and a bar mean zero or one, a bar and a fork mean one or more, a circle and a fork mean zero or more.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="285" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="36" class="name">Read the symbol at the far end of the line</text>
+<rect x="24" y="61" width="110" height="34" rx="4" fill="#e3eefc" stroke="#2563eb" />
+<text x="79" y="83" text-anchor="middle">payment</text>
+<rect x="280" y="61" width="110" height="34" rx="4" fill="#e3eefc" stroke="#2563eb" />
+<text x="335" y="83" text-anchor="middle">order</text>
+<line x1="134" y1="78" x2="280" y2="78" stroke="#4a5866" stroke-width="1.6"/>
+<line x1="270" y1="70" x2="270" y2="86" stroke="#4a5866" stroke-width="1.6"/>
+<line x1="263" y1="70" x2="263" y2="86" stroke="#4a5866" stroke-width="1.6"/>
+<text x="424" y="76" class="b">exactly one</text>
+<text x="424" y="95" class="note">A payment belongs to exactly one order</text>
+<rect x="24" y="115" width="110" height="34" rx="4" fill="#e3eefc" stroke="#2563eb" />
+<text x="79" y="137" text-anchor="middle">order</text>
+<rect x="280" y="115" width="110" height="34" rx="4" fill="#e3eefc" stroke="#2563eb" />
+<text x="335" y="137" text-anchor="middle">customer</text>
+<line x1="134" y1="132" x2="280" y2="132" stroke="#4a5866" stroke-width="1.6"/>
+<line x1="270" y1="124" x2="270" y2="140" stroke="#4a5866" stroke-width="1.6"/>
+<circle cx="256" cy="132" r="6" fill="#ffffff" stroke="#4a5866" stroke-width="1.6"/>
+<text x="424" y="130" class="b">zero or one</text>
+<text x="424" y="149" class="note">An order has at most one customer (none for guests)</text>
+<rect x="24" y="169" width="110" height="34" rx="4" fill="#e3eefc" stroke="#2563eb" />
+<text x="79" y="191" text-anchor="middle">order</text>
+<rect x="280" y="169" width="110" height="34" rx="4" fill="#e3eefc" stroke="#2563eb" />
+<text x="335" y="191" text-anchor="middle">item</text>
+<line x1="134" y1="186" x2="280" y2="186" stroke="#4a5866" stroke-width="1.6"/>
+<line x1="266" y1="186" x2="280" y2="177" stroke="#4a5866" stroke-width="1.6"/>
+<line x1="266" y1="186" x2="280" y2="195" stroke="#4a5866" stroke-width="1.6"/>
+<line x1="262" y1="178" x2="262" y2="194" stroke="#4a5866" stroke-width="1.6"/>
+<text x="424" y="184" class="b">one or more</text>
+<text x="424" y="203" class="note">An order has at least one item</text>
+<rect x="24" y="223" width="110" height="34" rx="4" fill="#e3eefc" stroke="#2563eb" />
+<text x="79" y="245" text-anchor="middle">customer</text>
+<rect x="280" y="223" width="110" height="34" rx="4" fill="#e3eefc" stroke="#2563eb" />
+<text x="335" y="245" text-anchor="middle">order</text>
+<line x1="134" y1="240" x2="280" y2="240" stroke="#4a5866" stroke-width="1.6"/>
+<line x1="266" y1="240" x2="280" y2="231" stroke="#4a5866" stroke-width="1.6"/>
+<line x1="266" y1="240" x2="280" y2="249" stroke="#4a5866" stroke-width="1.6"/>
+<circle cx="259" cy="240" r="6" fill="#ffffff" stroke="#4a5866" stroke-width="1.6"/>
+<text x="424" y="238" class="b">zero or more</text>
+<text x="424" y="257" class="note">A customer has any number of orders</text>
+</svg>

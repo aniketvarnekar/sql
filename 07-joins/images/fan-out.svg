@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" role="img" aria-labelledby="t d">
+<title id="t">How joining two lists multiplies rows</title>
+<desc id="d">Order 9 has two items worth 62.00 and two payments worth 62.00. Joining both gives four rows, and both sums become 124.00.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="359" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="42" class="name">Items of order 9</text>
+<rect x="24" y="56" width="70" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="34" y="76" class="head">book_id</text>
+<rect x="94" y="56" width="80" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="104" y="76" class="head">amount</text>
+<rect x="24" y="86" width="70" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="34" y="106.0">6</text>
+<rect x="94" y="86" width="80" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="104" y="106.0">44.00</text>
+<rect x="24" y="116" width="70" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="34" y="136.0">7</text>
+<rect x="94" y="116" width="80" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="104" y="136.0">18.00</text>
+<text x="24" y="170" class="b">sum 62.00</text>
+<text x="24" y="210" class="name">Payments of order 9</text>
+<rect x="24" y="224" width="70" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="34" y="244" class="head">method</text>
+<rect x="94" y="224" width="80" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="104" y="244" class="head">amount</text>
+<rect x="24" y="254" width="70" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="34" y="274.0">wallet</text>
+<rect x="94" y="254" width="80" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="104" y="274.0">50.00</text>
+<rect x="24" y="284" width="70" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="34" y="304.0">card</text>
+<rect x="94" y="284" width="80" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="104" y="304.0">12.00</text>
+<text x="24" y="338" class="b">sum 62.00</text>
+<path d="M200 190 H241" stroke="#55606d" stroke-width="2"/>
+<path d="M250 190 l-10 -6 v12 z" fill="#55606d"/>
+<text x="270" y="42" class="name">Joined: 2 x 2 = 4 rows</text>
+<rect x="270" y="56" width="80" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="280" y="76" class="head">book_id</text>
+<rect x="350" y="56" width="110" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="360" y="76" class="head">item amount</text>
+<rect x="460" y="56" width="90" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="470" y="76" class="head">method</text>
+<rect x="550" y="56" width="120" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="560" y="76" class="head">paid amount</text>
+<rect x="270" y="86" width="80" height="34" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="280" y="108.0">6</text>
+<rect x="350" y="86" width="110" height="34" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="360" y="108.0">44.00</text>
+<rect x="460" y="86" width="90" height="34" rx="0" fill="#fdf0d5" stroke="#9aa7b5" />
+<text x="470" y="108.0">wallet</text>
+<rect x="550" y="86" width="120" height="34" rx="0" fill="#fdf0d5" stroke="#9aa7b5" />
+<text x="560" y="108.0">50.00</text>
+<rect x="270" y="120" width="80" height="34" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="280" y="142.0">6</text>
+<rect x="350" y="120" width="110" height="34" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="360" y="142.0">44.00</text>
+<rect x="460" y="120" width="90" height="34" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="470" y="142.0">card</text>
+<rect x="550" y="120" width="120" height="34" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="560" y="142.0">12.00</text>
+<rect x="270" y="154" width="80" height="34" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="280" y="176.0">7</text>
+<rect x="350" y="154" width="110" height="34" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="360" y="176.0">18.00</text>
+<rect x="460" y="154" width="90" height="34" rx="0" fill="#fdf0d5" stroke="#9aa7b5" />
+<text x="470" y="176.0">wallet</text>
+<rect x="550" y="154" width="120" height="34" rx="0" fill="#fdf0d5" stroke="#9aa7b5" />
+<text x="560" y="176.0">50.00</text>
+<rect x="270" y="188" width="80" height="34" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="280" y="210.0">7</text>
+<rect x="350" y="188" width="110" height="34" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="360" y="210.0">18.00</text>
+<rect x="460" y="188" width="90" height="34" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="470" y="210.0">card</text>
+<rect x="550" y="188" width="120" height="34" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="560" y="210.0">12.00</text>
+<text x="270" y="250" class="b">sum 124.00</text>
+<text x="460" y="250" class="b">sum 124.00</text>
+<text x="270" y="290" class="note">Every item is repeated for every payment, and every payment for every</text>
+<text x="270" y="310" class="note">item. Both totals are doubled, and nothing in the result looks wrong.</text>
+</svg>

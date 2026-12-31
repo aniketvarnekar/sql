@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img" aria-labelledby="t d">
+<title id="t">Snapshots in two isolation levels</title>
+<desc id="d">Read committed takes a new snapshot for each statement. Repeatable read keeps the first one.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="279" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="36" class="name">Which state does a query in session A see?</text>
+<text x="24" y="74" class="b">Session B</text>
+<line x1="130" y1="70" x2="860" y2="70" stroke="#9aa7b5" stroke-width="1.5"/>
+<rect x="380" y="52" width="150" height="36" rx="4" fill="#fdf0d5" stroke="#b7791f" />
+<text x="455.0" y="75.0" class="b" text-anchor="middle">sets 100 to 50</text>
+<text x="24" y="141" class="b">READ COMMITTED</text>
+<line x1="230" y1="136" x2="860" y2="136" stroke="#9aa7b5" stroke-width="1.5"/>
+<rect x="240" y="118" width="130" height="36" rx="4" fill="#d9f2e3" stroke="#2f855a" />
+<text x="305.0" y="141.0" class="b" text-anchor="middle">reads 100</text>
+<rect x="560" y="118" width="130" height="36" rx="4" fill="#fdf0d5" stroke="#b7791f" />
+<text x="625.0" y="141.0" class="b" text-anchor="middle">reads 50</text>
+<rect x="710" y="118" width="130" height="36" rx="4" fill="#fdf0d5" stroke="#b7791f" />
+<text x="775.0" y="141.0" class="b" text-anchor="middle">reads 50</text>
+<text x="24" y="160" class="note">new snapshot per statement</text>
+<text x="24" y="211" class="b">REPEATABLE READ</text>
+<line x1="230" y1="206" x2="860" y2="206" stroke="#9aa7b5" stroke-width="1.5"/>
+<rect x="240" y="188" width="130" height="36" rx="4" fill="#d9f2e3" stroke="#2f855a" />
+<text x="305.0" y="211.0" class="b" text-anchor="middle">reads 100</text>
+<rect x="560" y="188" width="130" height="36" rx="4" fill="#d9f2e3" stroke="#2f855a" />
+<text x="625.0" y="211.0" class="b" text-anchor="middle">reads 100</text>
+<rect x="710" y="188" width="130" height="36" rx="4" fill="#d9f2e3" stroke="#2f855a" />
+<text x="775.0" y="211.0" class="b" text-anchor="middle">reads 100</text>
+<text x="24" y="230" class="note">one snapshot for all</text>
+<text x="560" y="262" class="note">Time runs from left to right.</text>
+</svg>

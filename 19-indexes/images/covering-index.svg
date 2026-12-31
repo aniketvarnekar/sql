@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="900" height="250" role="img" aria-labelledby="t d">
+<title id="t">With and without a covering index</title>
+<desc id="d">If the index contains all columns of the query, the table does not have to be read.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="249" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="36" class="name">SELECT sum(total) FROM large.orders WHERE customer_id BETWEEN 1 AND 500</text>
+<text x="24" y="74" class="b">Index on (customer_id)</text>
+<rect x="24" y="86" width="230" height="44" rx="3" fill="#fdf0d5" stroke="#b7791f" />
+<text x="139" y="113" text-anchor="middle">Index: customer, address</text>
+<line x1="256" y1="108" x2="311" y2="108" stroke="#1f3a5f" stroke-width="2"/>
+<path d="M309 103 L318 108 L309 113 Z" fill="#1f3a5f"/>
+<rect x="320" y="86" width="250" height="44" rx="3" fill="#fdecec" stroke="#c0392b" />
+<text x="445" y="113" text-anchor="middle">Table: 4,494 pages for &quot;total&quot;</text>
+<line x1="572" y1="108" x2="631" y2="108" stroke="#1f3a5f" stroke-width="2"/>
+<path d="M629 103 L638 108 L629 113 Z" fill="#1f3a5f"/>
+<rect x="640" y="86" width="236" height="44" rx="3" fill="#fdecec" stroke="#c0392b" />
+<text x="758" y="113" class="b" text-anchor="middle">4,502 pages</text>
+<text x="24" y="172" class="b">Index on (customer_id) INCLUDE (total)</text>
+<rect x="24" y="184" width="230" height="44" rx="3" fill="#fdf0d5" stroke="#b7791f" />
+<text x="139" y="211" text-anchor="middle">Index: customer, address, total</text>
+<line x1="256" y1="206" x2="631" y2="206" stroke="#1f3a5f" stroke-width="2"/>
+<path d="M629 201 L638 206 L629 211 Z" fill="#1f3a5f"/>
+<rect x="640" y="184" width="236" height="44" rx="3" fill="#d9f2e3" stroke="#2f855a" />
+<text x="758" y="211" class="b" text-anchor="middle">23 pages</text>
+</svg>

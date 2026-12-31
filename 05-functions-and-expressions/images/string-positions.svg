@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 270" width="900" height="270" role="img" aria-labelledby="t d">
+<title id="t">Positions in a piece of text</title>
+<desc id="d">The email address asha.rao@example.com with characters numbered from 1 to 20, showing what left, right, position, substring and split_part return.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="269" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="30" y="40" class="name">Characters are counted from 1</text>
+<text x="51.0" y="66" class="note" text-anchor="middle">1</text>
+<rect x="30" y="74" width="42" height="42" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="51.0" y="101" class="code" text-anchor="middle" style="font-size:18px;">a</text>
+<text x="93.0" y="66" class="note" text-anchor="middle">2</text>
+<rect x="72" y="74" width="42" height="42" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="93.0" y="101" class="code" text-anchor="middle" style="font-size:18px;">s</text>
+<text x="135.0" y="66" class="note" text-anchor="middle">3</text>
+<rect x="114" y="74" width="42" height="42" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="135.0" y="101" class="code" text-anchor="middle" style="font-size:18px;">h</text>
+<text x="177.0" y="66" class="note" text-anchor="middle">4</text>
+<rect x="156" y="74" width="42" height="42" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="177.0" y="101" class="code" text-anchor="middle" style="font-size:18px;">a</text>
+<text x="219.0" y="66" class="note" text-anchor="middle">5</text>
+<rect x="198" y="74" width="42" height="42" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="219.0" y="101" class="code" text-anchor="middle" style="font-size:18px;">.</text>
+<text x="261.0" y="66" class="note" text-anchor="middle">6</text>
+<rect x="240" y="74" width="42" height="42" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="261.0" y="101" class="code" text-anchor="middle" style="font-size:18px;">r</text>
+<text x="303.0" y="66" class="note" text-anchor="middle">7</text>
+<rect x="282" y="74" width="42" height="42" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="303.0" y="101" class="code" text-anchor="middle" style="font-size:18px;">a</text>
+<text x="345.0" y="66" class="note" text-anchor="middle">8</text>
+<rect x="324" y="74" width="42" height="42" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="345.0" y="101" class="code" text-anchor="middle" style="font-size:18px;">o</text>
+<text x="387.0" y="66" class="note" text-anchor="middle">9</text>
+<rect x="366" y="74" width="42" height="42" rx="0" fill="#fdf0d5" stroke="#9aa7b5" />
+<text x="387.0" y="101" class="code" text-anchor="middle" style="font-size:18px;">@</text>
+<text x="429.0" y="66" class="note" text-anchor="middle">10</text>
+<rect x="408" y="74" width="42" height="42" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="429.0" y="101" class="code" text-anchor="middle" style="font-size:18px;">e</text>
+<text x="471.0" y="66" class="note" text-anchor="middle">11</text>
+<rect x="450" y="74" width="42" height="42" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="471.0" y="101" class="code" text-anchor="middle" style="font-size:18px;">x</text>
+<text x="513.0" y="66" class="note" text-anchor="middle">12</text>
+<rect x="492" y="74" width="42" height="42" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="513.0" y="101" class="code" text-anchor="middle" style="font-size:18px;">a</text>
+<text x="555.0" y="66" class="note" text-anchor="middle">13</text>
+<rect x="534" y="74" width="42" height="42" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="555.0" y="101" class="code" text-anchor="middle" style="font-size:18px;">m</text>
+<text x="597.0" y="66" class="note" text-anchor="middle">14</text>
+<rect x="576" y="74" width="42" height="42" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="597.0" y="101" class="code" text-anchor="middle" style="font-size:18px;">p</text>
+<text x="639.0" y="66" class="note" text-anchor="middle">15</text>
+<rect x="618" y="74" width="42" height="42" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="639.0" y="101" class="code" text-anchor="middle" style="font-size:18px;">l</text>
+<text x="681.0" y="66" class="note" text-anchor="middle">16</text>
+<rect x="660" y="74" width="42" height="42" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="681.0" y="101" class="code" text-anchor="middle" style="font-size:18px;">e</text>
+<text x="723.0" y="66" class="note" text-anchor="middle">17</text>
+<rect x="702" y="74" width="42" height="42" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="723.0" y="101" class="code" text-anchor="middle" style="font-size:18px;">.</text>
+<text x="765.0" y="66" class="note" text-anchor="middle">18</text>
+<rect x="744" y="74" width="42" height="42" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="765.0" y="101" class="code" text-anchor="middle" style="font-size:18px;">c</text>
+<text x="807.0" y="66" class="note" text-anchor="middle">19</text>
+<rect x="786" y="74" width="42" height="42" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="807.0" y="101" class="code" text-anchor="middle" style="font-size:18px;">o</text>
+<text x="849.0" y="66" class="note" text-anchor="middle">20</text>
+<rect x="828" y="74" width="42" height="42" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="849.0" y="101" class="code" text-anchor="middle" style="font-size:18px;">m</text>
+<path d="M33 128 v8 H195 v-8" fill="none" stroke="#2563eb" stroke-width="2"/>
+<text x="114.0" y="156" class="code" text-anchor="middle" style="font-size:13px;">left(email, 4)</text>
+<text x="114.0" y="175" class="note" text-anchor="middle">&#x27;asha&#x27;</text>
+<path d="M369 128 v8 H405 v-8" fill="none" stroke="#2563eb" stroke-width="2"/>
+<text x="387.0" y="156" class="code" text-anchor="middle" style="font-size:13px;">position(&#x27;@&#x27; IN email)</text>
+<text x="387.0" y="175" class="note" text-anchor="middle">9</text>
+<path d="M747 128 v8 H867 v-8" fill="none" stroke="#2563eb" stroke-width="2"/>
+<text x="807.0" y="156" class="code" text-anchor="middle" style="font-size:13px;">right(email, 3)</text>
+<text x="807.0" y="175" class="note" text-anchor="middle">&#x27;com&#x27;</text>
+<path d="M243 198 v8 H363 v-8" fill="none" stroke="#2563eb" stroke-width="2"/>
+<text x="303.0" y="226" class="code" text-anchor="middle" style="font-size:13px;">substring(email, 6, 3)</text>
+<text x="303.0" y="245" class="note" text-anchor="middle">&#x27;rao&#x27;</text>
+<path d="M411 198 v8 H867 v-8" fill="none" stroke="#2563eb" stroke-width="2"/>
+<text x="639.0" y="226" class="code" text-anchor="middle" style="font-size:13px;">split_part(email, &#x27;@&#x27;, 2)</text>
+<text x="639.0" y="245" class="note" text-anchor="middle">&#x27;example.com&#x27;</text>
+</svg>

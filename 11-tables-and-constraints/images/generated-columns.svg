@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 304" width="900" height="304" role="img" aria-labelledby="t d">
+<title id="t">Virtual and stored generated columns</title>
+<desc id="d">A virtual column is calculated on each read and takes no space on disk. A stored column is calculated on each write, saved in the row, and can be indexed.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="303" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="36" class="code" style="font-size:14px;font-weight:600">VIRTUAL (default)</text>
+<rect x="24" y="52" width="410" height="48" rx="4" fill="#ffffff" stroke="#9aa7b5" />
+<text x="38" y="72" class="note">On INSERT and UPDATE</text>
+<text x="38" y="91" class="b">net and tax_rate are written</text>
+<path d="M229 104 V113" stroke="#55606d" stroke-width="2"/>
+<path d="M229 122 l-6 -10 h12 z" fill="#55606d"/>
+<rect x="24" y="126" width="130" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="36" y="146" class="head">net</text>
+<rect x="154" y="126" width="130" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="166" y="146" class="head">tax_rate</text>
+<rect x="24" y="156" width="130" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="36" y="176">100.00</text>
+<rect x="154" y="156" width="130" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="166" y="176">0.20</text>
+<rect x="284" y="126" width="150" height="60" rx="0" fill="#ffffff" stroke="#9aa7b5" stroke-dasharray="5 4"/>
+<text x="359" y="161" class="note" text-anchor="middle">not on disk</text>
+<path d="M229 190 V199" stroke="#55606d" stroke-width="2"/>
+<path d="M229 208 l-6 -10 h12 z" fill="#55606d"/>
+<rect x="24" y="212" width="410" height="48" rx="4" fill="#e3eefc" stroke="#2563eb" />
+<text x="38" y="232" class="note">On SELECT</text>
+<text x="38" y="251" class="b">total is calculated now</text>
+<text x="24" y="284" class="note">Takes no space. Costs a little on each read.</text>
+<text x="466" y="36" class="code" style="font-size:14px;font-weight:600">STORED</text>
+<rect x="466" y="52" width="410" height="48" rx="4" fill="#ffffff" stroke="#9aa7b5" />
+<text x="480" y="72" class="note">On INSERT and UPDATE</text>
+<text x="480" y="91" class="b">total is calculated and written</text>
+<path d="M671 104 V113" stroke="#55606d" stroke-width="2"/>
+<path d="M671 122 l-6 -10 h12 z" fill="#55606d"/>
+<rect x="466" y="126" width="130" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="478" y="146" class="head">net</text>
+<rect x="596" y="126" width="130" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="608" y="146" class="head">tax_rate</text>
+<rect x="466" y="156" width="130" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="478" y="176">100.00</text>
+<rect x="596" y="156" width="130" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="608" y="176">0.20</text>
+<rect x="726" y="126" width="150" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="738" y="146" class="head">total</text>
+<rect x="726" y="156" width="150" height="30" rx="0" fill="#d9f2e3" stroke="#2f855a" />
+<text x="738" y="176" class="b">120.00</text>
+<path d="M671 190 V199" stroke="#55606d" stroke-width="2"/>
+<path d="M671 208 l-6 -10 h12 z" fill="#55606d"/>
+<rect x="466" y="212" width="410" height="48" rx="4" fill="#ffffff" stroke="#9aa7b5" />
+<text x="480" y="232" class="note">On SELECT</text>
+<text x="480" y="251" class="b">total is read like any column</text>
+<text x="466" y="284" class="note">Takes space. Can be indexed.</text>
+</svg>

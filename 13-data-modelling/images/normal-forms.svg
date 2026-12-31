@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" role="img" aria-labelledby="t d">
+<title id="t">From one sheet to four tables</title>
+<desc id="d">In first normal form everything is in one table. In second normal form, facts about the order and the book get their own tables. In third normal form, facts about the customer leave the orders table.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="439" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="34" class="name">First normal form</text>
+<text x="24" y="54" class="note">one table</text>
+<rect x="24" y="68" width="170" height="26" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="34" y="86" class="head">sheet</text>
+<rect x="24" y="94" width="170" height="179" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<rect x="28" y="98" width="162" height="18" rx="2" fill="#fdf0d5" stroke="#fdf0d5" />
+<text x="34" y="112" class="b">order_id</text>
+<rect x="28" y="117" width="162" height="18" rx="2" fill="#fdf0d5" stroke="#fdf0d5" />
+<text x="34" y="131" class="b">book_id</text>
+<rect x="28" y="136" width="162" height="18" rx="2" fill="#d9f2e3" stroke="#d9f2e3" />
+<text x="34" y="150">ordered_on</text>
+<rect x="28" y="155" width="162" height="18" rx="2" fill="#d9f2e3" stroke="#d9f2e3" />
+<text x="34" y="169">customer_id</text>
+<rect x="28" y="174" width="162" height="18" rx="2" fill="#d9f2e3" stroke="#d9f2e3" />
+<text x="34" y="188">customer_name</text>
+<rect x="28" y="193" width="162" height="18" rx="2" fill="#d9f2e3" stroke="#d9f2e3" />
+<text x="34" y="207">city</text>
+<rect x="28" y="212" width="162" height="18" rx="2" fill="#e3eefc" stroke="#e3eefc" />
+<text x="34" y="226">title</text>
+<rect x="28" y="231" width="162" height="18" rx="2" fill="#ffffff" stroke="#ffffff" />
+<text x="34" y="245">quantity</text>
+<rect x="28" y="250" width="162" height="18" rx="2" fill="#ffffff" stroke="#ffffff" />
+<text x="34" y="264">unit_price</text>
+<text x="262" y="34" class="name">Second normal form</text>
+<text x="262" y="54" class="note">no fact about part of the key</text>
+<rect x="262" y="68" width="170" height="26" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="272" y="86" class="head">orders</text>
+<rect x="262" y="94" width="170" height="103" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<rect x="266" y="98" width="162" height="18" rx="2" fill="#fdf0d5" stroke="#fdf0d5" />
+<text x="272" y="112" class="b">order_id</text>
+<rect x="266" y="117" width="162" height="18" rx="2" fill="#ffffff" stroke="#ffffff" />
+<text x="272" y="131">ordered_on</text>
+<rect x="266" y="136" width="162" height="18" rx="2" fill="#ffffff" stroke="#ffffff" />
+<text x="272" y="150">customer_id</text>
+<rect x="266" y="155" width="162" height="18" rx="2" fill="#fdecec" stroke="#fdecec" />
+<text x="272" y="169">customer_name</text>
+<rect x="266" y="174" width="162" height="18" rx="2" fill="#fdecec" stroke="#fdecec" />
+<text x="272" y="188">city</text>
+<rect x="262" y="216" width="170" height="26" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="272" y="234" class="head">books</text>
+<rect x="262" y="242" width="170" height="46" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<rect x="266" y="246" width="162" height="18" rx="2" fill="#fdf0d5" stroke="#fdf0d5" />
+<text x="272" y="260" class="b">book_id</text>
+<rect x="266" y="265" width="162" height="18" rx="2" fill="#ffffff" stroke="#ffffff" />
+<text x="272" y="279">title</text>
+<rect x="262" y="306" width="170" height="26" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="272" y="324" class="head">order_items</text>
+<rect x="262" y="332" width="170" height="84" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<rect x="266" y="336" width="162" height="18" rx="2" fill="#fdf0d5" stroke="#fdf0d5" />
+<text x="272" y="350" class="b">order_id</text>
+<rect x="266" y="355" width="162" height="18" rx="2" fill="#fdf0d5" stroke="#fdf0d5" />
+<text x="272" y="369" class="b">book_id</text>
+<rect x="266" y="374" width="162" height="18" rx="2" fill="#ffffff" stroke="#ffffff" />
+<text x="272" y="388">quantity</text>
+<rect x="266" y="393" width="162" height="18" rx="2" fill="#ffffff" stroke="#ffffff" />
+<text x="272" y="407">unit_price</text>
+<text x="500" y="34" class="name">Third normal form</text>
+<text x="500" y="54" class="note">no fact about another non-key column</text>
+<rect x="500" y="68" width="170" height="26" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="510" y="86" class="head">orders</text>
+<rect x="500" y="94" width="170" height="65" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<rect x="504" y="98" width="162" height="18" rx="2" fill="#fdf0d5" stroke="#fdf0d5" />
+<text x="510" y="112" class="b">order_id</text>
+<rect x="504" y="117" width="162" height="18" rx="2" fill="#ffffff" stroke="#ffffff" />
+<text x="510" y="131">ordered_on</text>
+<rect x="504" y="136" width="162" height="18" rx="2" fill="#ffffff" stroke="#ffffff" />
+<text x="510" y="150">customer_id</text>
+<rect x="706" y="68" width="170" height="26" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="716" y="86" class="head">customers</text>
+<rect x="706" y="94" width="170" height="65" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<rect x="710" y="98" width="162" height="18" rx="2" fill="#fdf0d5" stroke="#fdf0d5" />
+<text x="716" y="112" class="b">customer_id</text>
+<rect x="710" y="117" width="162" height="18" rx="2" fill="#ffffff" stroke="#ffffff" />
+<text x="716" y="131">customer_name</text>
+<rect x="710" y="136" width="162" height="18" rx="2" fill="#ffffff" stroke="#ffffff" />
+<text x="716" y="150">city</text>
+<rect x="500" y="216" width="170" height="26" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="510" y="234" class="head">books</text>
+<rect x="500" y="242" width="170" height="46" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<rect x="504" y="246" width="162" height="18" rx="2" fill="#fdf0d5" stroke="#fdf0d5" />
+<text x="510" y="260" class="b">book_id</text>
+<rect x="504" y="265" width="162" height="18" rx="2" fill="#ffffff" stroke="#ffffff" />
+<text x="510" y="279">title</text>
+<rect x="500" y="306" width="170" height="26" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="510" y="324" class="head">order_items</text>
+<rect x="500" y="332" width="170" height="84" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<rect x="504" y="336" width="162" height="18" rx="2" fill="#fdf0d5" stroke="#fdf0d5" />
+<text x="510" y="350" class="b">order_id</text>
+<rect x="504" y="355" width="162" height="18" rx="2" fill="#fdf0d5" stroke="#fdf0d5" />
+<text x="510" y="369" class="b">book_id</text>
+<rect x="504" y="374" width="162" height="18" rx="2" fill="#ffffff" stroke="#ffffff" />
+<text x="510" y="388">quantity</text>
+<rect x="504" y="393" width="162" height="18" rx="2" fill="#ffffff" stroke="#ffffff" />
+<text x="510" y="407">unit_price</text>
+<path d="M200 150 H247" stroke="#55606d" stroke-width="2"/>
+<path d="M256 150 l-10 -6 v12 z" fill="#55606d"/>
+<path d="M438 150 H485" stroke="#55606d" stroke-width="2"/>
+<path d="M494 150 l-10 -6 v12 z" fill="#55606d"/>
+<rect x="24" y="290" width="14" height="14" rx="2" fill="#fdf0d5" stroke="#b7791f" />
+<text x="46" y="302" class="note">key</text>
+<rect x="24" y="314" width="14" height="14" rx="2" fill="#d9f2e3" stroke="#2f855a" />
+<text x="46" y="326" class="note">depends on order_id only</text>
+<rect x="24" y="338" width="14" height="14" rx="2" fill="#e3eefc" stroke="#2563eb" />
+<text x="46" y="350" class="note">depends on book_id only</text>
+<rect x="24" y="362" width="14" height="14" rx="2" fill="#fdecec" stroke="#c0392b" />
+<text x="46" y="374" class="note">depends on customer_id</text>
+</svg>

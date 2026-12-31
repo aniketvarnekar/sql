@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 274" width="900" height="274" role="img" aria-labelledby="t d">
+<title id="t">Work done by OFFSET and by keyset pagination</title>
+<desc id="d">OFFSET 100000 reads and discards one hundred thousand rows before returning ten. Keyset pagination uses the index to go straight to the start and reads only ten.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="273" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="42" class="name">OFFSET 100000 LIMIT 10</text>
+<rect x="24" y="58" width="700" height="36" rx="0" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="374" y="81" text-anchor="middle">100,000 rows read and thrown away</text>
+<rect x="724" y="58" width="22" height="36" rx="0" fill="#2563eb" stroke="#2563eb" />
+<rect x="746" y="58" width="130" height="36" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="735" y="114" class="note" text-anchor="middle">10 returned</text>
+<text x="24" y="156" class="name">WHERE id &gt; 100000 ORDER BY id LIMIT 10</text>
+<rect x="24" y="196" width="700" height="36" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="374" y="219" class="note" text-anchor="middle">never touched</text>
+<rect x="724" y="196" width="22" height="36" rx="0" fill="#2563eb" stroke="#2563eb" />
+<rect x="746" y="196" width="130" height="36" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<path d="M24 184 H735" stroke="#55606d" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M735 195 l-6 -10 h12 z" fill="#55606d"/>
+<text x="24" y="176" class="note">The index leads straight to the starting point</text>
+<text x="735" y="252" class="note" text-anchor="middle">10 read, 10 returned</text>
+</svg>

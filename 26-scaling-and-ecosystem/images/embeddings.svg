@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 294" width="780" height="294" role="img" aria-labelledby="t d">
+<title id="t">Embeddings as points</title>
+<desc id="d">Books with similar meaning are close together. The search text is also a point, and the nearest books are the result.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="779" height="293" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<rect x="24" y="24" width="560" height="250" rx="4" fill="#ffffff" stroke="#f1f3f5" />
+<circle cx="185" cy="95" r="62" fill="#e3eefc" stroke="#2563eb" stroke-dasharray="4 4"/>
+<circle cx="160" cy="70" r="7" fill="#e3eefc" stroke="#2563eb" stroke-width="1.5"/>
+<text x="172" y="75" text-anchor="start">A Winter in Kyoto</text>
+<circle cx="205" cy="128" r="7" fill="#e3eefc" stroke="#2563eb" stroke-width="1.5"/>
+<text x="217" y="133" text-anchor="start">The Last Cartographer</text>
+<circle cx="400" cy="190" r="7" fill="#d9f2e3" stroke="#2f855a" stroke-width="1.5"/>
+<text x="412" y="195" text-anchor="start">Designing Small Systems</text>
+<circle cx="420" cy="225" r="7" fill="#d9f2e3" stroke="#2f855a" stroke-width="1.5"/>
+<text x="432" y="230" text-anchor="start">Queries in Practice</text>
+<circle cx="90" cy="240" r="7" fill="#fdf0d5" stroke="#b7791f" stroke-width="1.5"/>
+<text x="102" y="245" text-anchor="start">Bread and Salt</text>
+<circle cx="185" cy="95" r="6" fill="#c0392b"/>
+<text x="197" y="100" class="b">search: &quot;travelling in Japan&quot;</text>
+<text x="604" y="60" class="b">Similar meaning:</text>
+<text x="604" y="80" class="note">points close together</text>
+<text x="604" y="120" class="b">Search result:</text>
+<text x="604" y="140" class="note">the nearest points</text>
+<text x="604" y="180" class="b">Reality:</text>
+<text x="604" y="200" class="note">hundreds of dimensions</text>
+</svg>

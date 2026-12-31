@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 316" width="900" height="316" role="img" aria-labelledby="t d">
+<title id="t">How a view is executed</title>
+<desc id="d">The query and the definition of the view are merged into one query, which is planned as a whole and reads the current data from the tables.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="315" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="36" class="name">PostgreSQL inserts the definition of the view into the query</text>
+<rect x="24" y="56" width="250" height="92" rx="4" fill="#e3eefc" stroke="#2563eb" />
+<text x="38" y="78" class="b">Your query</text>
+<text x="38" y="100" class="code">SELECT order_id, total</text>
+<text x="38" y="119" class="code">FROM order_totals</text>
+<text x="38" y="138" class="code">WHERE customer_id = 1</text>
+<rect x="24" y="166" width="250" height="130" rx="4" fill="#fdf0d5" stroke="#b7791f" />
+<text x="38" y="188" class="b">View order_totals</text>
+<text x="38" y="210" class="code">SELECT o.order_id, ...</text>
+<text x="38" y="229" class="code">FROM orders AS o</text>
+<text x="38" y="248" class="code">JOIN order_items AS oi</text>
+<text x="38" y="267" class="code">GROUP BY o.order_id</text>
+<line x1="284" y1="176" x2="327" y2="176" stroke="#1f3a5f" stroke-width="2"/>
+<path d="M325 171 L334 176 L325 181 Z" fill="#1f3a5f"/>
+<rect x="344" y="86" width="290" height="176" rx="4" fill="#d9f2e3" stroke="#2f855a" />
+<text x="358" y="108" class="b">What is planned and run</text>
+<text x="358" y="132" class="code">SELECT o.order_id, sum(...)</text>
+<text x="358" y="151" class="code">FROM orders AS o</text>
+<text x="358" y="170" class="code">JOIN order_items AS oi ...</text>
+<text x="358" y="189" class="code">WHERE o.customer_id = 1</text>
+<text x="358" y="208" class="code">GROUP BY o.order_id</text>
+<text x="358" y="246" class="note">The filter moves inside the view.</text>
+<line x1="644" y1="176" x2="687" y2="176" stroke="#1f3a5f" stroke-width="2"/>
+<path d="M685 171 L694 176 L685 181 Z" fill="#1f3a5f"/>
+<rect x="704" y="110" width="172" height="54" rx="4" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="790" y="142" class="b" text-anchor="middle">orders</text>
+<rect x="704" y="186" width="172" height="54" rx="4" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="790" y="218" class="b" text-anchor="middle">order_items</text>
+<text x="704" y="262" class="note">Current data, every time</text>
+</svg>

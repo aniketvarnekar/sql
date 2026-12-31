@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 316" width="900" height="316" role="img" aria-labelledby="t d">
+<title id="t">The parts of a CREATE TABLE statement</title>
+<desc id="d">A table called coupons with an identity primary key, a unique code, a foreign key, a default value, and two table constraints on the percentage and the dates.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="315" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="40" class="name">The parts of a table definition</text>
+<rect x="24" y="56" width="560" height="236" rx="6" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="40" y="82" class="code" style="font-size:13px" xml:space="preserve" textLength="172.3">CREATE TABLE coupons (</text>
+<text x="40" y="103" class="code" style="font-size:13px" xml:space="preserve" textLength="485.5">    coupon_id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,</text>
+<rect x="187" y="109" width="121" height="20" rx="2" fill="#d9f2e3" stroke="#d9f2e3" />
+<text x="40" y="124" class="code" style="font-size:13px" xml:space="preserve" textLength="274.1">    code      text NOT NULL UNIQUE,</text>
+<text x="40" y="145" class="code" style="font-size:13px" xml:space="preserve" textLength="375.8">    book_id   bigint REFERENCES books (book_id),</text>
+<rect x="281" y="151" width="82" height="20" rx="2" fill="#e3eefc" stroke="#e3eefc" />
+<text x="40" y="166" class="code" style="font-size:13px" xml:space="preserve" textLength="328.9">    percent   integer NOT NULL DEFAULT 10,</text>
+<text x="40" y="187" class="code" style="font-size:13px" xml:space="preserve" textLength="219.2">    starts_on date NOT NULL,</text>
+<text x="40" y="208" class="code" style="font-size:13px" xml:space="preserve" textLength="219.2">    ends_on   date NOT NULL,</text>
+<rect x="68" y="214" width="284" height="20" rx="2" fill="#fdf0d5" stroke="#fdf0d5" />
+<text x="40" y="229" class="code" style="font-size:13px" xml:space="preserve" textLength="297.5">    CHECK (percent BETWEEN 1 AND 100),</text>
+<rect x="68" y="235" width="284" height="20" rx="2" fill="#fdf0d5" stroke="#fdf0d5" />
+<text x="40" y="250" class="code" style="font-size:13px" xml:space="preserve" textLength="250.6">    CHECK (ends_on &gt;= starts_on)</text>
+<text x="40" y="271" class="code" style="font-size:13px" xml:space="preserve" textLength="15.7">);</text>
+<rect x="612" y="110" width="14" height="14" rx="2" fill="#d9f2e3" stroke="#2f855a" />
+<text x="636" y="122" class="b">Column constraints</text>
+<text x="636" y="141" class="note">Rules for a single column</text>
+<rect x="612" y="152" width="14" height="14" rx="2" fill="#e3eefc" stroke="#2563eb" />
+<text x="636" y="164" class="b">Default</text>
+<text x="636" y="183" class="note">Used when no value is given</text>
+<rect x="612" y="226" width="14" height="14" rx="2" fill="#fdf0d5" stroke="#b7791f" />
+<text x="636" y="238" class="b">Table constraints</text>
+<text x="636" y="257" class="note">Rules that may use several columns</text>
+<text x="612" y="88" class="note">Each column: name, type, rules</text>
+</svg>

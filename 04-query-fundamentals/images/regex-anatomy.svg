@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 284" width="900" height="284" role="img" aria-labelledby="t d">
+<title id="t">The parts of a regular expression</title>
+<desc id="d">The pattern ^[A-Z]{2}-\d{3,5}$ broken into parts: start, a capital letter, exactly two, a hyphen, a digit, three to five, end. BK-1042 matches. BK-12, bk-1042 and XBK-1042 do not.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="283" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="42" class="name">A pattern for product codes such as BK-1042</text>
+<rect x="24" y="60" width="90" height="50" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="69.0" y="92" class="code" text-anchor="middle" style="font-size:20px;">^</text>
+<text x="69.0" y="132" class="note" text-anchor="middle">start of</text>
+<text x="69.0" y="150" class="note" text-anchor="middle">the text</text>
+<rect x="121" y="60" width="150" height="50" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="196.0" y="92" class="code" text-anchor="middle" style="font-size:20px;">[A-Z]</text>
+<text x="196.0" y="132" class="note" text-anchor="middle">one capital</text>
+<text x="196.0" y="150" class="note" text-anchor="middle">letter</text>
+<rect x="278" y="60" width="110" height="50" rx="0" fill="#fdf0d5" stroke="#b7791f" />
+<text x="333.0" y="92" class="code" text-anchor="middle" style="font-size:20px;">{2}</text>
+<text x="333.0" y="132" class="note" text-anchor="middle">exactly</text>
+<text x="333.0" y="150" class="note" text-anchor="middle">two of them</text>
+<rect x="395" y="60" width="90" height="50" rx="0" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="440.0" y="92" class="code" text-anchor="middle" style="font-size:20px;">-</text>
+<text x="440.0" y="132" class="note" text-anchor="middle">a hyphen</text>
+<text x="440.0" y="150" class="note" text-anchor="middle">
+</text>
+<rect x="492" y="60" width="110" height="50" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="547.0" y="92" class="code" text-anchor="middle" style="font-size:20px;">\d</text>
+<text x="547.0" y="132" class="note" text-anchor="middle">one digit</text>
+<text x="547.0" y="150" class="note" text-anchor="middle">
+</text>
+<rect x="609" y="60" width="150" height="50" rx="0" fill="#fdf0d5" stroke="#b7791f" />
+<text x="684.0" y="92" class="code" text-anchor="middle" style="font-size:20px;">{3,5}</text>
+<text x="684.0" y="132" class="note" text-anchor="middle">three to five</text>
+<text x="684.0" y="150" class="note" text-anchor="middle">of them</text>
+<rect x="766" y="60" width="90" height="50" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="811.0" y="92" class="code" text-anchor="middle" style="font-size:20px;">$</text>
+<text x="811.0" y="132" class="note" text-anchor="middle">end of</text>
+<text x="811.0" y="150" class="note" text-anchor="middle">the text</text>
+<text x="24" y="186" class="code" style="font-size:15px;">BK-1042</text>
+<text x="150" y="186" class="b">matches</text>
+<text x="240" y="186" class="note">
+</text>
+<text x="24" y="212" class="code" style="font-size:15px;">BK-12</text>
+<text x="150" y="212" class="b">no match</text>
+<text x="240" y="212" class="note">too few digits</text>
+<text x="24" y="238" class="code" style="font-size:15px;">bk-1042</text>
+<text x="150" y="238" class="b">no match</text>
+<text x="240" y="238" class="note">small letters</text>
+<text x="24" y="264" class="code" style="font-size:15px;">XBK-1042</text>
+<text x="150" y="264" class="b">no match</text>
+<text x="240" y="264" class="note">^ allows nothing before the two letters</text>
+</svg>

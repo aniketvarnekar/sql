@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 176" width="860" height="176" role="img" aria-labelledby="t d">
+<title id="t">What a commit waits for</title>
+<desc id="d">With local, the commit waits for the disk of the primary. With remote_write, on and remote_apply, it also waits for the standby to receive, save or apply the WAL.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="859" height="175" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<rect x="24" y="40" width="146" height="58" rx="4" fill="#ffffff" stroke="#2563eb" />
+<text x="97" y="64" class="b" text-anchor="middle">COMMIT</text>
+<text x="97" y="84" class="note" text-anchor="middle">on the primary</text>
+<line x1="172" y1="69" x2="183" y2="69" stroke="#1f3a5f" stroke-width="2"/>
+<path d="M181 64 L190 69 L181 74 Z" fill="#1f3a5f"/>
+<rect x="192" y="40" width="146" height="58" rx="4" fill="#e3eefc" stroke="#2563eb" />
+<text x="265" y="64" class="b" text-anchor="middle">Primary: disk</text>
+<text x="265" y="84" class="code" text-anchor="middle" style="font-size:13px;">local</text>
+<line x1="340" y1="69" x2="351" y2="69" stroke="#1f3a5f" stroke-width="2"/>
+<path d="M349 64 L358 69 L349 74 Z" fill="#1f3a5f"/>
+<text x="265" y="122" class="note" text-anchor="middle">commit after 0.22 ms</text>
+<rect x="360" y="40" width="146" height="58" rx="4" fill="#fdf0d5" stroke="#b7791f" />
+<text x="433" y="64" class="b" text-anchor="middle">Standby: received</text>
+<text x="433" y="84" class="code" text-anchor="middle" style="font-size:13px;">remote_write</text>
+<line x1="508" y1="69" x2="519" y2="69" stroke="#1f3a5f" stroke-width="2"/>
+<path d="M517 64 L526 69 L517 74 Z" fill="#1f3a5f"/>
+<text x="433" y="122" class="note" text-anchor="middle">commit after 0.25 ms</text>
+<rect x="528" y="40" width="146" height="58" rx="4" fill="#fdf0d5" stroke="#b7791f" />
+<text x="601" y="64" class="b" text-anchor="middle">Standby: disk</text>
+<text x="601" y="84" class="code" text-anchor="middle" style="font-size:13px;">on</text>
+<line x1="676" y1="69" x2="687" y2="69" stroke="#1f3a5f" stroke-width="2"/>
+<path d="M685 64 L694 69 L685 74 Z" fill="#1f3a5f"/>
+<text x="601" y="122" class="note" text-anchor="middle">commit after 0.34 ms</text>
+<rect x="696" y="40" width="146" height="58" rx="4" fill="#fdf0d5" stroke="#b7791f" />
+<text x="769" y="64" class="b" text-anchor="middle">Standby: applied</text>
+<text x="769" y="84" class="code" text-anchor="middle" style="font-size:13px;">remote_apply</text>
+<text x="769" y="122" class="note" text-anchor="middle">commit after 0.34 ms</text>
+<text x="24" y="156" class="note">The further to the right, the safer, and the longer each commit takes. The network between the servers is added.</text>
+</svg>

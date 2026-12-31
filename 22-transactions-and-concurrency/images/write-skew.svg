@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 316" width="900" height="316" role="img" aria-labelledby="t d">
+<title id="t">Write skew</title>
+<desc id="d">Each transaction checks a rule that is still true, and changes a different row. Together they break the rule.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="315" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="36" class="name">Rule: at least one doctor must be on call</text>
+<rect x="330" y="54" width="240" height="48" rx="4" fill="#e3eefc" stroke="#2563eb" />
+<text x="450.0" y="75.0" class="b" text-anchor="middle">On call: Amira and Ben</text>
+<text x="450.0" y="93.0" class="note" text-anchor="middle">both transactions see 2</text>
+<rect x="90" y="150" width="280" height="52" rx="4" fill="#d9f2e3" stroke="#2f855a" />
+<text x="230.0" y="173.0" class="b" text-anchor="middle">Session A</text>
+<text x="230.0" y="191.0" class="note" text-anchor="middle">2 on call, so Amira may leave</text>
+<rect x="530" y="150" width="280" height="52" rx="4" fill="#d9f2e3" stroke="#2f855a" />
+<text x="670.0" y="173.0" class="b" text-anchor="middle">Session B</text>
+<text x="670.0" y="191.0" class="note" text-anchor="middle">2 on call, so Ben may leave</text>
+<rect x="330" y="248" width="240" height="48" rx="4" fill="#fdecec" stroke="#c0392b" />
+<text x="450.0" y="269.0" class="b" text-anchor="middle">On call: nobody</text>
+<text x="450.0" y="287.0" class="note" text-anchor="middle">the rule is broken</text>
+<line x1="390" y1="104" x2="240" y2="148" stroke="#1f3a5f" stroke-width="2"/>
+<line x1="510" y1="104" x2="660" y2="148" stroke="#1f3a5f" stroke-width="2"/>
+<line x1="240" y1="204" x2="390" y2="246" stroke="#1f3a5f" stroke-width="2"/>
+<line x1="660" y1="204" x2="510" y2="246" stroke="#1f3a5f" stroke-width="2"/>
+<text x="450" y="181" class="note" text-anchor="middle">different rows</text>
+</svg>

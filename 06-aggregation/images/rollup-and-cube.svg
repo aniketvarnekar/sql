@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 268" width="900" height="268" role="img" aria-labelledby="t d">
+<title id="t">Which totals ROLLUP and CUBE add</title>
+<desc id="d">A cross table of payment amounts by method and status. GROUP BY gives the inner cells. ROLLUP adds a subtotal for each method and the grand total. CUBE also adds a subtotal for each status.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="267" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="42" class="name">sum(amount) for payments</text>
+<rect x="24" y="58" width="130" height="34" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="89.0" y="80" class="head" text-anchor="middle">
+</text>
+<rect x="154" y="58" width="100" height="34" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="204.0" y="80" class="head" text-anchor="middle">paid</text>
+<rect x="254" y="58" width="100" height="34" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="304.0" y="80" class="head" text-anchor="middle">failed</text>
+<rect x="354" y="58" width="110" height="34" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="409.0" y="80" class="head" text-anchor="middle">refunded</text>
+<rect x="464" y="58" width="116" height="34" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="522.0" y="80" class="head" text-anchor="middle">all statuses</text>
+<rect x="24" y="92" width="130" height="38" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="36" y="116" class="b">bank_transfer</text>
+<rect x="154" y="92" width="100" height="38" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="204.0" y="116" text-anchor="middle">27.49</text>
+<rect x="254" y="92" width="100" height="38" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="304.0" y="116" class="note" text-anchor="middle">no rows</text>
+<rect x="354" y="92" width="110" height="38" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="409.0" y="116" class="note" text-anchor="middle">no rows</text>
+<rect x="464" y="92" width="116" height="38" rx="0" fill="#fdf0d5" stroke="#9aa7b5" />
+<text x="522.0" y="116" text-anchor="middle">27.49</text>
+<rect x="24" y="130" width="130" height="38" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="36" y="154" class="b">card</text>
+<rect x="154" y="130" width="100" height="38" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="204.0" y="154" text-anchor="middle">353.46</text>
+<rect x="254" y="130" width="100" height="38" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="304.0" y="154" text-anchor="middle">102.47</text>
+<rect x="354" y="130" width="110" height="38" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="409.0" y="154" text-anchor="middle">38.00</text>
+<rect x="464" y="130" width="116" height="38" rx="0" fill="#fdf0d5" stroke="#9aa7b5" />
+<text x="522.0" y="154" text-anchor="middle">493.93</text>
+<rect x="24" y="168" width="130" height="38" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="36" y="192" class="b">wallet</text>
+<rect x="154" y="168" width="100" height="38" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="204.0" y="192" text-anchor="middle">115.98</text>
+<rect x="254" y="168" width="100" height="38" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="304.0" y="192" class="note" text-anchor="middle">no rows</text>
+<rect x="354" y="168" width="110" height="38" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="409.0" y="192" class="note" text-anchor="middle">no rows</text>
+<rect x="464" y="168" width="116" height="38" rx="0" fill="#fdf0d5" stroke="#9aa7b5" />
+<text x="522.0" y="192" text-anchor="middle">115.98</text>
+<rect x="24" y="206" width="130" height="38" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="36" y="230" style="font-weight:600;fill:#1c2733">all methods</text>
+<rect x="154" y="206" width="100" height="38" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="204.0" y="230" text-anchor="middle" style="font-weight:600;fill:#1c2733">496.93</text>
+<rect x="254" y="206" width="100" height="38" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="304.0" y="230" text-anchor="middle" style="font-weight:600;fill:#1c2733">102.47</text>
+<rect x="354" y="206" width="110" height="38" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="409.0" y="230" text-anchor="middle" style="font-weight:600;fill:#1c2733">38.00</text>
+<rect x="464" y="206" width="116" height="38" rx="0" fill="#1f3a5f" stroke="#9aa7b5" />
+<text x="522.0" y="230" text-anchor="middle" style="font-weight:600;fill:#ffffff">637.40</text>
+<rect x="610" y="64" width="20" height="20" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="640" y="74" class="b">each method and status</text>
+<text x="640" y="93" class="note">GROUP BY method, status</text>
+<rect x="610" y="110" width="20" height="20" rx="0" fill="#fdf0d5" stroke="#9aa7b5" />
+<text x="640" y="120" class="b">subtotal for each method</text>
+<text x="640" y="139" class="note">added by ROLLUP and CUBE</text>
+<rect x="610" y="156" width="20" height="20" rx="0" fill="#1f3a5f" stroke="#9aa7b5" />
+<text x="640" y="166" class="b">grand total</text>
+<text x="640" y="185" class="note">added by ROLLUP and CUBE</text>
+<rect x="610" y="202" width="20" height="20" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="640" y="212" class="b">subtotal for each status</text>
+<text x="640" y="231" class="note">added by CUBE only</text>
+</svg>

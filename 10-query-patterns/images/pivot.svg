@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 310" width="900" height="310" role="img" aria-labelledby="t d">
+<title id="t">Long and wide form</title>
+<desc id="d">The long form has one row for each month and method. Pivoting turns the methods into columns, with one row per month. Unpivoting reverses this.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="309" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="42" class="name">Long: one row per value</text>
+<rect x="24" y="56" width="90" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="34" y="76" class="head">month</text>
+<rect x="114" y="56" width="90" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="124" y="76" class="head">method</text>
+<rect x="204" y="56" width="90" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="214" y="76" class="head">payments</text>
+<rect x="24" y="86" width="90" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="34" y="106.0">2025-05</text>
+<rect x="114" y="86" width="90" height="30" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="124" y="106.0">card</text>
+<rect x="204" y="86" width="90" height="30" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="214" y="106.0">2</text>
+<rect x="24" y="116" width="90" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="34" y="136.0">2025-05</text>
+<rect x="114" y="116" width="90" height="30" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="124" y="136.0">wallet</text>
+<rect x="204" y="116" width="90" height="30" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="214" y="136.0">1</text>
+<rect x="24" y="146" width="90" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="34" y="166.0">2025-06</text>
+<rect x="114" y="146" width="90" height="30" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="124" y="166.0">card</text>
+<rect x="204" y="146" width="90" height="30" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="214" y="166.0">2</text>
+<rect x="24" y="176" width="90" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="34" y="196.0">2025-06</text>
+<rect x="114" y="176" width="90" height="30" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="124" y="196.0">wallet</text>
+<rect x="204" y="176" width="90" height="30" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="214" y="196.0">1</text>
+<rect x="24" y="206" width="90" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="34" y="226.0">2025-07</text>
+<rect x="114" y="206" width="90" height="30" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="124" y="226.0">card</text>
+<rect x="204" y="206" width="90" height="30" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="214" y="226.0">2</text>
+<rect x="24" y="236" width="90" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="34" y="256.0">2025-07</text>
+<rect x="114" y="236" width="90" height="30" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="124" y="256.0">wallet</text>
+<rect x="204" y="236" width="90" height="30" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="214" y="256.0">1</text>
+<text x="560" y="42" class="name">Wide: one column per method</text>
+<rect x="560" y="56" width="90" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="570" y="76" class="head">month</text>
+<rect x="650" y="56" width="90" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="660" y="76" class="head">card</text>
+<rect x="740" y="56" width="90" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="750" y="76" class="head">wallet</text>
+<rect x="560" y="86" width="90" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="570" y="106.0">2025-05</text>
+<rect x="650" y="86" width="90" height="30" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="660" y="106.0">2</text>
+<rect x="740" y="86" width="90" height="30" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="750" y="106.0">1</text>
+<rect x="560" y="116" width="90" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="570" y="136.0">2025-06</text>
+<rect x="650" y="116" width="90" height="30" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="660" y="136.0">2</text>
+<rect x="740" y="116" width="90" height="30" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="750" y="136.0">1</text>
+<rect x="560" y="146" width="90" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="570" y="166.0">2025-07</text>
+<rect x="650" y="146" width="90" height="30" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="660" y="166.0">2</text>
+<rect x="740" y="146" width="90" height="30" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="750" y="166.0">1</text>
+<text x="425" y="90" class="b" text-anchor="middle">pivot</text>
+<path d="M350 102 H491" stroke="#55606d" stroke-width="2"/>
+<path d="M500 102 l-10 -6 v12 z" fill="#55606d"/>
+<line x1="500" y1="150" x2="362" y2="150" stroke="#55606d" stroke-width="2"/>
+<path d="M362 144 L350 150 L362 156 Z" fill="#55606d"/>
+<text x="425" y="172" class="b" text-anchor="middle">unpivot</text>
+<text x="560" y="196" class="note">Good for reading and for spreadsheets</text>
+<text x="24" y="290" class="note">Good for storing, filtering and grouping</text>
+</svg>

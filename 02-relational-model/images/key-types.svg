@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 264" width="900" height="264" role="img" aria-labelledby="t d">
+<title id="t">How the kinds of key relate</title>
+<desc id="d">Superkeys are any column sets that are always unique. Candidate keys are the minimal superkeys. The primary key is the candidate key chosen as the main identifier.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="263" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="42" class="name">Keys of the customers table</text>
+<rect x="24" y="60" width="852" height="186" rx="6" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="42" y="86" class="b">Superkeys</text>
+<text x="42" y="106" class="note">Any set of columns</text>
+<text x="42" y="124" class="note">that is always unique</text>
+<text x="42" y="164" class="code" style="font-size:13px">{customer_id, city}</text>
+<text x="42" y="190" class="code" style="font-size:13px">{email, last_name}</text>
+<text x="42" y="220" class="note">and many more</text>
+<rect x="280" y="76" width="580" height="154" rx="6" fill="#e3eefc" stroke="#2563eb" />
+<text x="298" y="102" class="b">Candidate keys</text>
+<text x="298" y="122" class="note">Superkeys with nothing</text>
+<text x="298" y="140" class="note">left to remove</text>
+<text x="298" y="180" class="code" style="font-size:13px">{email}</text>
+<text x="298" y="206" class="note">becomes an alternate key</text>
+<rect x="540" y="92" width="302" height="122" rx="6" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="560" y="120" style="fill:#ffffff;font-weight:600">Primary key</text>
+<text x="560" y="141" style="fill:#dbe5f1;font-size:14px">The candidate key you choose</text>
+<text x="560" y="181" class="code" style="fill:#ffffff;font-size:13px">{customer_id}</text>
+</svg>

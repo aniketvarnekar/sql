@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 322" width="900" height="322" role="img" aria-labelledby="t d">
+<title id="t">How a lateral join works</title>
+<desc id="d">For Asha, Ben and Isabel, the subquery runs once with their customer_id and returns up to two latest orders. Isabel has none, so a cross join loses her and a left join keeps her with NULL.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="321" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="42" class="name">For each customer ...</text>
+<rect x="24" y="60" width="120" height="60" rx="4" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="84" y="96" class="b" text-anchor="middle">Asha</text>
+<path d="M150 90 H197" stroke="#55606d" stroke-width="2"/>
+<path d="M206 90 l-10 -6 v12 z" fill="#55606d"/>
+<rect x="212" y="60" width="340" height="60" rx="4" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="224" y="85" class="code" style="font-size:13px;">WHERE o.customer_id = 1</text>
+<text x="224" y="105" class="code" style="font-size:13px;">ORDER BY ordered_at DESC LIMIT 2</text>
+<path d="M558 90 H605" stroke="#55606d" stroke-width="2"/>
+<path d="M614 90 l-10 -6 v12 z" fill="#55606d"/>
+<rect x="620" y="60" width="110" height="30" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="675" y="80" text-anchor="middle">order 11</text>
+<rect x="620" y="90" width="110" height="30" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="675" y="110" text-anchor="middle">order 3</text>
+<rect x="24" y="144" width="120" height="60" rx="4" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="84" y="180" class="b" text-anchor="middle">Ben</text>
+<path d="M150 174 H197" stroke="#55606d" stroke-width="2"/>
+<path d="M206 174 l-10 -6 v12 z" fill="#55606d"/>
+<rect x="212" y="144" width="340" height="60" rx="4" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="224" y="169" class="code" style="font-size:13px;">WHERE o.customer_id = 2</text>
+<text x="224" y="189" class="code" style="font-size:13px;">ORDER BY ordered_at DESC LIMIT 2</text>
+<path d="M558 174 H605" stroke="#55606d" stroke-width="2"/>
+<path d="M614 174 l-10 -6 v12 z" fill="#55606d"/>
+<rect x="620" y="144" width="110" height="30" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="675" y="164" text-anchor="middle">order 6</text>
+<rect x="620" y="174" width="110" height="30" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="675" y="194" text-anchor="middle">order 2</text>
+<rect x="24" y="228" width="120" height="60" rx="4" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="84" y="264" class="b" text-anchor="middle">Isabel</text>
+<path d="M150 258 H197" stroke="#55606d" stroke-width="2"/>
+<path d="M206 258 l-10 -6 v12 z" fill="#55606d"/>
+<rect x="212" y="228" width="340" height="60" rx="4" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="224" y="253" class="code" style="font-size:13px;">WHERE o.customer_id = 9</text>
+<text x="224" y="273" class="code" style="font-size:13px;">ORDER BY ordered_at DESC LIMIT 2</text>
+<path d="M558 258 H605" stroke="#55606d" stroke-width="2"/>
+<path d="M614 258 l-10 -6 v12 z" fill="#55606d"/>
+<rect x="620" y="228" width="110" height="60" rx="0" fill="#ffffff" stroke="#9aa7b5" stroke-dasharray="5 4"/>
+<text x="675" y="264" class="note" text-anchor="middle">no rows</text>
+<text x="212" y="42" class="name">... run the subquery with that value</text>
+<text x="620" y="42" class="name">... and join its rows</text>
+<text x="750" y="246" class="note">CROSS: Isabel is lost</text>
+<text x="750" y="265" class="note">LEFT: kept with NULL</text>
+</svg>

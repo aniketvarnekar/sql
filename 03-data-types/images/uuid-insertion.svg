@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 282" width="900" height="282" role="img" aria-labelledby="t d">
+<title id="t">Where new UUIDs land in an index</title>
+<desc id="d">Random version 4 values are inserted on pages throughout the index. Version 7 values begin with a timestamp, so new rows are added to the last page.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="281" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="42" class="name">Version 4: random values</text>
+<rect x="24" y="58" width="98" height="58" rx="3" fill="#ffffff" stroke="#9aa7b5" />
+<rect x="31.0" y="65" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="52.5" y="65" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="74.0" y="65" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="95.5" y="65" width="19" height="19" rx="0" fill="#2563eb" stroke="#ffffff" />
+<rect x="31.0" y="88" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="52.5" y="88" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="74.0" y="88" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="95.5" y="88" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="134" y="58" width="98" height="58" rx="3" fill="#ffffff" stroke="#9aa7b5" />
+<rect x="141.0" y="65" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="162.5" y="65" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="184.0" y="65" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="205.5" y="65" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="141.0" y="88" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="162.5" y="88" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="184.0" y="88" width="19" height="19" rx="0" fill="#2563eb" stroke="#ffffff" />
+<rect x="205.5" y="88" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="244" y="58" width="98" height="58" rx="3" fill="#ffffff" stroke="#9aa7b5" />
+<rect x="251.0" y="65" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="272.5" y="65" width="19" height="19" rx="0" fill="#2563eb" stroke="#ffffff" />
+<rect x="294.0" y="65" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="315.5" y="65" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="251.0" y="88" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="272.5" y="88" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="294.0" y="88" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="315.5" y="88" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="354" y="58" width="98" height="58" rx="3" fill="#ffffff" stroke="#9aa7b5" />
+<rect x="361.0" y="65" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="382.5" y="65" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="404.0" y="65" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="425.5" y="65" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="361.0" y="88" width="19" height="19" rx="0" fill="#2563eb" stroke="#ffffff" />
+<rect x="382.5" y="88" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="404.0" y="88" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="425.5" y="88" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="464" y="58" width="98" height="58" rx="3" fill="#ffffff" stroke="#9aa7b5" />
+<rect x="471.0" y="65" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="492.5" y="65" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="514.0" y="65" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="535.5" y="65" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="471.0" y="88" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="492.5" y="88" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="514.0" y="88" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="535.5" y="88" width="19" height="19" rx="0" fill="#2563eb" stroke="#ffffff" />
+<rect x="574" y="58" width="98" height="58" rx="3" fill="#ffffff" stroke="#9aa7b5" />
+<rect x="581.0" y="65" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="602.5" y="65" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="624.0" y="65" width="19" height="19" rx="0" fill="#2563eb" stroke="#ffffff" />
+<rect x="645.5" y="65" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="581.0" y="88" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="602.5" y="88" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="624.0" y="88" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="645.5" y="88" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<text x="704" y="80" class="note">New rows land on pages</text>
+<text x="704" y="99" class="note">all over the index.</text>
+<text x="24" y="156" class="name">Version 7: values that begin with the time</text>
+<rect x="24" y="172" width="98" height="58" rx="3" fill="#ffffff" stroke="#9aa7b5" />
+<rect x="31.0" y="179" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="52.5" y="179" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="74.0" y="179" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="95.5" y="179" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="31.0" y="202" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="52.5" y="202" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="74.0" y="202" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="95.5" y="202" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="134" y="172" width="98" height="58" rx="3" fill="#ffffff" stroke="#9aa7b5" />
+<rect x="141.0" y="179" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="162.5" y="179" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="184.0" y="179" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="205.5" y="179" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="141.0" y="202" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="162.5" y="202" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="184.0" y="202" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="205.5" y="202" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="244" y="172" width="98" height="58" rx="3" fill="#ffffff" stroke="#9aa7b5" />
+<rect x="251.0" y="179" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="272.5" y="179" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="294.0" y="179" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="315.5" y="179" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="251.0" y="202" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="272.5" y="202" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="294.0" y="202" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="315.5" y="202" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="354" y="172" width="98" height="58" rx="3" fill="#ffffff" stroke="#9aa7b5" />
+<rect x="361.0" y="179" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="382.5" y="179" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="404.0" y="179" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="425.5" y="179" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="361.0" y="202" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="382.5" y="202" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="404.0" y="202" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="425.5" y="202" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="464" y="172" width="98" height="58" rx="3" fill="#ffffff" stroke="#9aa7b5" />
+<rect x="471.0" y="179" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="492.5" y="179" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="514.0" y="179" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="535.5" y="179" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="471.0" y="202" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="492.5" y="202" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="514.0" y="202" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="535.5" y="202" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="574" y="172" width="98" height="58" rx="3" fill="#ffffff" stroke="#9aa7b5" />
+<rect x="581.0" y="179" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="602.5" y="179" width="19" height="19" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<rect x="624.0" y="179" width="19" height="19" rx="0" fill="#2563eb" stroke="#ffffff" />
+<rect x="645.5" y="179" width="19" height="19" rx="0" fill="#2563eb" stroke="#ffffff" />
+<rect x="581.0" y="202" width="19" height="19" rx="0" fill="#2563eb" stroke="#ffffff" />
+<rect x="602.5" y="202" width="19" height="19" rx="0" fill="#2563eb" stroke="#ffffff" />
+<rect x="624.0" y="202" width="19" height="19" rx="0" fill="#2563eb" stroke="#ffffff" />
+<rect x="645.5" y="202" width="19" height="19" rx="0" fill="#2563eb" stroke="#ffffff" />
+<text x="704" y="194" class="note">New rows go to the</text>
+<text x="704" y="213" class="note">last page, in order.</text>
+<rect x="24" y="250" width="14" height="14" rx="0" fill="#2563eb" stroke="#ffffff" />
+<text x="46" y="262" class="note">Newly inserted</text>
+<rect x="166" y="250" width="14" height="14" rx="0" fill="#dfe5eb" stroke="#ffffff" />
+<text x="188" y="262" class="note">Existing</text>
+</svg>

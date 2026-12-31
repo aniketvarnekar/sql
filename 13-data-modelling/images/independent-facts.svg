@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 304" width="900" height="304" role="img" aria-labelledby="t d">
+<title id="t">Two independent facts in one table and in two</title>
+<desc id="d">Yuki has two skills and three languages. One table needs six rows for all combinations. Two tables need two and three rows.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="303" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="36" class="name">One table: every combination</text>
+<rect x="24" y="50" width="80" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="34" y="70" class="head">person</text>
+<rect x="104" y="50" width="110" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="114" y="70" class="head">skill</text>
+<rect x="214" y="50" width="110" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="224" y="70" class="head">language</text>
+<rect x="24" y="80" width="80" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="34" y="100.0">Yuki</text>
+<rect x="104" y="80" width="110" height="30" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="114" y="100.0">SQL</text>
+<rect x="214" y="80" width="110" height="30" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="224" y="100.0">English</text>
+<rect x="24" y="110" width="80" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="34" y="130.0">Yuki</text>
+<rect x="104" y="110" width="110" height="30" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="114" y="130.0">SQL</text>
+<rect x="214" y="110" width="110" height="30" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="224" y="130.0">Japanese</text>
+<rect x="24" y="140" width="80" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="34" y="160.0">Yuki</text>
+<rect x="104" y="140" width="110" height="30" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="114" y="160.0">SQL</text>
+<rect x="214" y="140" width="110" height="30" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="224" y="160.0">French</text>
+<rect x="24" y="170" width="80" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="34" y="190.0">Yuki</text>
+<rect x="104" y="170" width="110" height="30" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="114" y="190.0">Java</text>
+<rect x="214" y="170" width="110" height="30" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="224" y="190.0">English</text>
+<rect x="24" y="200" width="80" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="34" y="220.0">Yuki</text>
+<rect x="104" y="200" width="110" height="30" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="114" y="220.0">Java</text>
+<rect x="214" y="200" width="110" height="30" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="224" y="220.0">Japanese</text>
+<rect x="24" y="230" width="80" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="34" y="250.0">Yuki</text>
+<rect x="104" y="230" width="110" height="30" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="114" y="250.0">Java</text>
+<rect x="214" y="230" width="110" height="30" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="224" y="250.0">French</text>
+<text x="24" y="282" class="note">Six rows. A third skill needs three more.</text>
+<path d="M340 150 H411" stroke="#55606d" stroke-width="2"/>
+<path d="M420 150 l-10 -6 v12 z" fill="#55606d"/>
+<text x="440" y="36" class="name">Two tables: one per fact</text>
+<rect x="440" y="50" width="80" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="450" y="70" class="head">person</text>
+<rect x="520" y="50" width="110" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="530" y="70" class="head">skill</text>
+<rect x="440" y="80" width="80" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="450" y="100.0">Yuki</text>
+<rect x="520" y="80" width="110" height="30" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="530" y="100.0">SQL</text>
+<rect x="440" y="110" width="80" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="450" y="130.0">Yuki</text>
+<rect x="520" y="110" width="110" height="30" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="530" y="130.0">Java</text>
+<rect x="660" y="50" width="80" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="670" y="70" class="head">person</text>
+<rect x="740" y="50" width="110" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="750" y="70" class="head">language</text>
+<rect x="660" y="80" width="80" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="670" y="100.0">Yuki</text>
+<rect x="740" y="80" width="110" height="30" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="750" y="100.0">English</text>
+<rect x="660" y="110" width="80" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="670" y="130.0">Yuki</text>
+<rect x="740" y="110" width="110" height="30" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="750" y="130.0">Japanese</text>
+<rect x="660" y="140" width="80" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="670" y="160.0">Yuki</text>
+<rect x="740" y="140" width="110" height="30" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="750" y="160.0">French</text>
+<text x="440" y="282" class="note">Five rows. A third skill needs one more.</text>
+</svg>

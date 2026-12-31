@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 256" width="900" height="256" role="img" aria-labelledby="t d">
+<title id="t">Most common values and histogram</title>
+<desc id="d">For frequent values, the share is stored. For all others, a histogram shows the distribution.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="255" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="36" class="name">What PostgreSQL knows about a column</text>
+<text x="24" y="68" class="b">Frequent values: status</text>
+<text x="24" y="98">delivered</text>
+<rect x="110" y="82" width="226.79999999999998" height="22" rx="1" fill="#fdf0d5" stroke="#b7791f" />
+<text x="344.79999999999995" y="98" class="note">94.5 %</text>
+<text x="24" y="130">cancelled</text>
+<rect x="110" y="114" width="6.0" height="22" rx="1" fill="#fdf0d5" stroke="#b7791f" />
+<text x="124.0" y="130" class="note">2.5 %</text>
+<text x="24" y="162">shipped</text>
+<rect x="110" y="146" width="4.8" height="22" rx="1" fill="#fdf0d5" stroke="#b7791f" />
+<text x="122.8" y="162" class="note">2.0 %</text>
+<text x="24" y="194">pending</text>
+<rect x="110" y="178" width="4" height="22" rx="1" fill="#fdf0d5" stroke="#b7791f" />
+<text x="122" y="194" class="note">1.0 %</text>
+<text x="24" y="236" class="code">status = &#x27;pending&#x27;</text>
+<text x="200" y="236" class="note">1.0% of the rows</text>
+<text x="470" y="68" class="b">Histogram: ordered_at</text>
+<rect x="470" y="90" width="38" height="90" rx="1" fill="#d9f2e3" stroke="#2f855a" />
+<rect x="510" y="90" width="38" height="90" rx="1" fill="#d9f2e3" stroke="#2f855a" />
+<rect x="550" y="90" width="38" height="90" rx="1" fill="#cfeedd" stroke="#2f855a" />
+<rect x="590" y="90" width="38" height="90" rx="1" fill="#e3eefc" stroke="#2563eb" />
+<rect x="630" y="90" width="38" height="90" rx="1" fill="#e3eefc" stroke="#2563eb" />
+<rect x="670" y="90" width="38" height="90" rx="1" fill="#e3eefc" stroke="#2563eb" />
+<rect x="710" y="90" width="38" height="90" rx="1" fill="#e3eefc" stroke="#2563eb" />
+<rect x="750" y="90" width="38" height="90" rx="1" fill="#e3eefc" stroke="#2563eb" />
+<rect x="790" y="90" width="38" height="90" rx="1" fill="#e3eefc" stroke="#2563eb" />
+<rect x="830" y="90" width="38" height="90" rx="1" fill="#e3eefc" stroke="#2563eb" />
+<line x1="570" y1="82" x2="570" y2="192" stroke="#c0392b" stroke-width="2"/>
+<text x="470" y="210" class="note">Each bar contains the same number of rows.</text>
+<text x="470" y="236" class="code">ordered_at &lt; &#x27;2023-09-15&#x27;</text>
+<text x="712" y="236" class="note">2.5 of 10 bars: 25%</text>
+</svg>

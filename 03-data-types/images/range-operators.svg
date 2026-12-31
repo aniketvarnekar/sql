@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 392" width="900" height="392" role="img" aria-labelledby="t d">
+<title id="t">The main range operators</title>
+<desc id="d">Ranges drawn on a number line: overlapping ranges share points, one range can contain another, adjacent ranges touch, a range can lie before another, and the intersection is the shared part.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="391" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<path d="M24 52 V372" stroke="#e5e9ee"/>
+<text x="24" y="42" class="note" text-anchor="middle">0</text>
+<path d="M60 52 V372" stroke="#e5e9ee"/>
+<text x="60" y="42" class="note" text-anchor="middle">1</text>
+<path d="M96 52 V372" stroke="#e5e9ee"/>
+<text x="96" y="42" class="note" text-anchor="middle">2</text>
+<path d="M132 52 V372" stroke="#e5e9ee"/>
+<text x="132" y="42" class="note" text-anchor="middle">3</text>
+<path d="M168 52 V372" stroke="#e5e9ee"/>
+<text x="168" y="42" class="note" text-anchor="middle">4</text>
+<path d="M204 52 V372" stroke="#e5e9ee"/>
+<text x="204" y="42" class="note" text-anchor="middle">5</text>
+<path d="M240 52 V372" stroke="#e5e9ee"/>
+<text x="240" y="42" class="note" text-anchor="middle">6</text>
+<path d="M276 52 V372" stroke="#e5e9ee"/>
+<text x="276" y="42" class="note" text-anchor="middle">7</text>
+<path d="M312 52 V372" stroke="#e5e9ee"/>
+<text x="312" y="42" class="note" text-anchor="middle">8</text>
+<path d="M348 52 V372" stroke="#e5e9ee"/>
+<text x="348" y="42" class="note" text-anchor="middle">9</text>
+<path d="M384 52 V372" stroke="#e5e9ee"/>
+<text x="384" y="42" class="note" text-anchor="middle">10</text>
+<rect x="96" y="60" width="144" height="20" rx="3" fill="#e3eefc" stroke="#2563eb" />
+<text x="104" y="75" class="note">a = [2,6)</text>
+<rect x="168" y="84" width="180" height="20" rx="3" fill="#fdf0d5" stroke="#b7791f" />
+<text x="176" y="99" class="note">b = [4,9)</text>
+<text x="430" y="79" class="b">Overlap</text>
+<text x="430" y="98" class="note">they share some points</text>
+<text x="680" y="88" class="code" style="font-size:15px;">a &amp;&amp; b</text>
+<text x="780" y="88" class="b">true</text>
+<rect x="60" y="123" width="288" height="20" rx="3" fill="#e3eefc" stroke="#2563eb" />
+<text x="68" y="138" class="note">a = [1,9)</text>
+<rect x="132" y="147" width="108" height="20" rx="3" fill="#fdf0d5" stroke="#b7791f" />
+<text x="140" y="162" class="note">b = [3,6)</text>
+<text x="430" y="142" class="b">Contain</text>
+<text x="430" y="161" class="note">all of b is inside a</text>
+<text x="680" y="151" class="code" style="font-size:15px;">a @&gt; b</text>
+<text x="780" y="151" class="b">true</text>
+<rect x="60" y="186" width="144" height="20" rx="3" fill="#e3eefc" stroke="#2563eb" />
+<text x="68" y="201" class="note">a = [1,5)</text>
+<rect x="204" y="210" width="144" height="20" rx="3" fill="#fdf0d5" stroke="#b7791f" />
+<text x="212" y="225" class="note">b = [5,9)</text>
+<text x="430" y="205" class="b">Adjacent</text>
+<text x="430" y="224" class="note">they touch but share nothing</text>
+<text x="680" y="214" class="code" style="font-size:15px;">a -|- b</text>
+<text x="780" y="214" class="b">true</text>
+<rect x="60" y="249" width="108" height="20" rx="3" fill="#e3eefc" stroke="#2563eb" />
+<text x="68" y="264" class="note">a = [1,4)</text>
+<rect x="240" y="273" width="108" height="20" rx="3" fill="#fdf0d5" stroke="#b7791f" />
+<text x="248" y="288" class="note">b = [6,9)</text>
+<text x="430" y="268" class="b">Before</text>
+<text x="430" y="287" class="note">a ends before b starts</text>
+<text x="680" y="277" class="code" style="font-size:15px;">a &lt;&lt; b</text>
+<text x="780" y="277" class="b">true</text>
+<rect x="96" y="312" width="144" height="20" rx="3" fill="#e3eefc" stroke="#2563eb" />
+<text x="104" y="327" class="note">a = [2,6)</text>
+<rect x="168" y="336" width="180" height="20" rx="3" fill="#fdf0d5" stroke="#b7791f" />
+<text x="176" y="351" class="note">b = [4,9)</text>
+<text x="430" y="331" class="b">Intersection</text>
+<text x="430" y="350" class="note">the part they share</text>
+<text x="680" y="340" class="code" style="font-size:15px;">a * b</text>
+<text x="780" y="340" class="b">[4,6)</text>
+<path d="M24 372 H384" stroke="#9aa7b5"/>
+</svg>

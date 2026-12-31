@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 166" width="900" height="166" role="img" aria-labelledby="t d">
+<title id="t">The lock queue</title>
+<desc id="d">A waiting ALTER TABLE also blocks all later queries.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="165" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="36" class="name">Everyone waits behind the first one in the queue</text>
+<rect x="24" y="60" width="200" height="54" rx="4" fill="#d9f2e3" stroke="#2f855a" />
+<text x="124.0" y="84.0" class="b" text-anchor="middle">A: SELECT</text>
+<text x="124.0" y="102.0" class="note" text-anchor="middle">transaction left open</text>
+<rect x="260" y="60" width="200" height="54" rx="4" fill="#fdecec" stroke="#c0392b" />
+<text x="360.0" y="84.0" class="b" text-anchor="middle">B: ALTER TABLE</text>
+<text x="360.0" y="102.0" class="note" text-anchor="middle">waits for A</text>
+<rect x="496" y="60" width="170" height="54" rx="4" fill="#fdf0d5" stroke="#b7791f" />
+<text x="581.0" y="84.0" class="b" text-anchor="middle">C: SELECT</text>
+<text x="581.0" y="102.0" class="note" text-anchor="middle">waits for B</text>
+<rect x="702" y="60" width="170" height="54" rx="4" fill="#fdf0d5" stroke="#b7791f" />
+<text x="787.0" y="84.0" class="b" text-anchor="middle">D: SELECT</text>
+<text x="787.0" y="102.0" class="note" text-anchor="middle">waits for B</text>
+<line x1="230" y1="87" x2="258" y2="87" stroke="#1f3a5f" stroke-width="2"/>
+<path d="M235 82 L226 87 L235 92 Z" fill="#1f3a5f"/>
+<line x1="466" y1="87" x2="494" y2="87" stroke="#1f3a5f" stroke-width="2"/>
+<path d="M471 82 L462 87 L471 92 Z" fill="#1f3a5f"/>
+<line x1="672" y1="87" x2="700" y2="87" stroke="#1f3a5f" stroke-width="2"/>
+<path d="M677 82 L668 87 L677 92 Z" fill="#1f3a5f"/>
+<text x="24" y="146" class="note">A and C alone would get along. But C may not overtake B in the queue.</text>
+</svg>

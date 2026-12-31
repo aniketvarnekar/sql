@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 344" width="900" height="344" role="img" aria-labelledby="t d">
+<title id="t">What happens to orders when a customer is deleted</title>
+<desc id="d">Customer 1 has orders 11 and 12. With NO ACTION or RESTRICT the deletion fails. With CASCADE both orders are deleted. With SET NULL both orders remain with an empty customer_id.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="343" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="36" class="name">Before</text>
+<rect x="24" y="50" width="60" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="34" y="70" class="head">id</text>
+<rect x="84" y="50" width="80" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="94" y="70" class="head">name</text>
+<rect x="24" y="80" width="60" height="30" rx="0" fill="#fdf0d5" stroke="#9aa7b5" />
+<text x="34" y="100.0">1</text>
+<rect x="84" y="80" width="80" height="30" rx="0" fill="#fdf0d5" stroke="#9aa7b5" />
+<text x="94" y="100.0">Asha</text>
+<rect x="24" y="110" width="60" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="34" y="130.0">2</text>
+<rect x="84" y="110" width="80" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="94" y="130.0">Ben</text>
+<text x="24" y="162" class="note">customers</text>
+<rect x="24" y="180" width="80" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="34" y="200" class="head">order_id</text>
+<rect x="104" y="180" width="110" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="114" y="200" class="head">customer_id</text>
+<rect x="24" y="210" width="80" height="30" rx="0" fill="#fdf0d5" stroke="#9aa7b5" />
+<text x="34" y="230.0">11</text>
+<rect x="104" y="210" width="110" height="30" rx="0" fill="#fdf0d5" stroke="#9aa7b5" />
+<text x="114" y="230.0">1</text>
+<rect x="24" y="240" width="80" height="30" rx="0" fill="#fdf0d5" stroke="#9aa7b5" />
+<text x="34" y="260.0">12</text>
+<rect x="104" y="240" width="110" height="30" rx="0" fill="#fdf0d5" stroke="#9aa7b5" />
+<text x="114" y="260.0">1</text>
+<rect x="24" y="270" width="80" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="34" y="290.0">13</text>
+<rect x="104" y="270" width="110" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="114" y="290.0">2</text>
+<text x="24" y="322" class="note">orders</text>
+<text x="250" y="36" class="name">DELETE FROM customers WHERE id = 1</text>
+<text x="250" y="72" class="code" style="font-size:13px;font-weight:600">NO ACTION, RESTRICT</text>
+<rect x="250" y="86" width="190" height="120" rx="4" fill="#fdecec" stroke="#c0392b" />
+<text x="345" y="140" class="b" text-anchor="middle">Error</text>
+<text x="345" y="162" class="note" text-anchor="middle">nothing is deleted</text>
+<text x="250" y="232" class="note">The default. Orders</text>
+<text x="250" y="251" class="note">protect their customer.</text>
+<text x="468" y="72" class="code" style="font-size:13px;font-weight:600">ON DELETE CASCADE</text>
+<rect x="468" y="86" width="80" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="478" y="106" class="head">order_id</text>
+<rect x="548" y="86" width="110" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="558" y="106" class="head">customer_id</text>
+<rect x="468" y="116" width="80" height="30" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="478" y="136.0">13</text>
+<rect x="548" y="116" width="110" height="30" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="558" y="136.0">2</text>
+<text x="468" y="232" class="note">The orders are deleted</text>
+<text x="468" y="251" class="note">together with the customer.</text>
+<text x="686" y="72" class="code" style="font-size:13px;font-weight:600">ON DELETE SET NULL</text>
+<rect x="686" y="86" width="80" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="696" y="106" class="head">order_id</text>
+<rect x="766" y="86" width="110" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="776" y="106" class="head">customer_id</text>
+<rect x="686" y="116" width="80" height="30" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="696" y="136.0">11</text>
+<rect x="766" y="116" width="110" height="30" rx="0" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="776" y="136.0" class="note">NULL</text>
+<rect x="686" y="146" width="80" height="30" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="696" y="166.0">12</text>
+<rect x="766" y="146" width="110" height="30" rx="0" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="776" y="166.0" class="note">NULL</text>
+<rect x="686" y="176" width="80" height="30" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="696" y="196.0">13</text>
+<rect x="766" y="176" width="110" height="30" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="776" y="196.0">2</text>
+<text x="686" y="232" class="note">The orders stay, without</text>
+<text x="686" y="251" class="note">a link to a customer.</text>
+</svg>

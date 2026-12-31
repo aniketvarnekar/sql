@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 232" width="900" height="232" role="img" aria-labelledby="t d">
+<title id="t">Average and median of the same salaries</title>
+<desc id="d">Five salaries on a line: 38, 39.5, 42, 64 and 105 thousand. The median is 42.0 and the average is 57.7, pulled up by the highest salary.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="231" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="42" class="name">Salaries in Operations, in thousands</text>
+<path d="M60.0 150 H840.0" stroke="#9aa7b5" stroke-width="2"/>
+<path d="M60.0 146 V154" stroke="#9aa7b5" stroke-width="2"/>
+<text x="60.0" y="174" class="note" text-anchor="middle">30</text>
+<path d="M157.5 146 V154" stroke="#9aa7b5" stroke-width="2"/>
+<text x="157.5" y="174" class="note" text-anchor="middle">40</text>
+<path d="M255.0 146 V154" stroke="#9aa7b5" stroke-width="2"/>
+<text x="255.0" y="174" class="note" text-anchor="middle">50</text>
+<path d="M352.5 146 V154" stroke="#9aa7b5" stroke-width="2"/>
+<text x="352.5" y="174" class="note" text-anchor="middle">60</text>
+<path d="M450.0 146 V154" stroke="#9aa7b5" stroke-width="2"/>
+<text x="450.0" y="174" class="note" text-anchor="middle">70</text>
+<path d="M547.5 146 V154" stroke="#9aa7b5" stroke-width="2"/>
+<text x="547.5" y="174" class="note" text-anchor="middle">80</text>
+<path d="M645.0 146 V154" stroke="#9aa7b5" stroke-width="2"/>
+<text x="645.0" y="174" class="note" text-anchor="middle">90</text>
+<path d="M742.5 146 V154" stroke="#9aa7b5" stroke-width="2"/>
+<text x="742.5" y="174" class="note" text-anchor="middle">100</text>
+<path d="M840.0 146 V154" stroke="#9aa7b5" stroke-width="2"/>
+<text x="840.0" y="174" class="note" text-anchor="middle">110</text>
+<circle cx="138.0" cy="150" r="7" fill="#2563eb"/>
+<circle cx="152.625" cy="150" r="7" fill="#2563eb"/>
+<circle cx="177.0" cy="150" r="7" fill="#2563eb"/>
+<circle cx="391.5" cy="150" r="7" fill="#2563eb"/>
+<circle cx="791.25" cy="150" r="7" fill="#2563eb"/>
+<path d="M177.0 104 V138" stroke="#2f855a" stroke-width="2.5"/>
+<text x="177.0" y="80" class="b" text-anchor="middle">median 42.0</text>
+<text x="177.0" y="98" class="note" text-anchor="middle">two earn less, two earn more</text>
+<path d="M330.07500000000005 104 V138" stroke="#b7791f" stroke-width="2.5"/>
+<text x="366.07500000000005" y="80" class="b" text-anchor="middle">average 57.7</text>
+<text x="366.07500000000005" y="98" class="note" text-anchor="middle">pulled up by one salary</text>
+<text x="24" y="210" class="note">Three of the five people earn far less than the average. The median describes a typical salary better.</text>
+</svg>

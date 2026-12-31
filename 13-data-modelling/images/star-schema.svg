@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" role="img" aria-labelledby="t d">
+<title id="t">A star schema for sales</title>
+<desc id="d">The fact table fact_sales in the centre contains keys and measures. It is linked to four dimension tables for date, customer, book and order status.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="399" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<line x1="250" y1="100" x2="340" y2="170" stroke="#4a5866" stroke-width="1.6"/>
+<line x1="250" y1="320" x2="340" y2="250" stroke="#4a5866" stroke-width="1.6"/>
+<line x1="650" y1="100" x2="560" y2="170" stroke="#4a5866" stroke-width="1.6"/>
+<line x1="650" y1="320" x2="560" y2="250" stroke="#4a5866" stroke-width="1.6"/>
+<rect x="340" y="120" width="220" height="44" rx="0" fill="#b7791f" stroke="none" />
+<text x="352" y="139" class="head">fact_sales</text>
+<text x="352" y="156" style="font-size:12px;fill:#e9eef5">one row per order item</text>
+<rect x="340" y="164" width="220" height="145" rx="0" fill="#fdf0d5" stroke="#b7791f" />
+<text x="352" y="184">date_key</text>
+<text x="352" y="203">customer_key</text>
+<text x="352" y="222">book_key</text>
+<text x="352" y="241">status_key</text>
+<text x="352" y="260">order_id</text>
+<text x="352" y="279">quantity</text>
+<text x="352" y="298">amount</text>
+<rect x="30" y="40" width="220" height="44" rx="0" fill="#1f3a5f" stroke="none" />
+<text x="42" y="59" class="head">dim_date</text>
+<text x="42" y="76" style="font-size:12px;fill:#e9eef5">when?</text>
+<rect x="30" y="84" width="220" height="69" rx="0" fill="#e3eefc" stroke="#2563eb" />
+<text x="42" y="104">date_key</text>
+<text x="42" y="123">month, quarter</text>
+<text x="42" y="142">weekday</text>
+<rect x="30" y="260" width="220" height="44" rx="0" fill="#1f3a5f" stroke="none" />
+<text x="42" y="279" class="head">dim_customer</text>
+<text x="42" y="296" style="font-size:12px;fill:#e9eef5">who?</text>
+<rect x="30" y="304" width="220" height="69" rx="0" fill="#e3eefc" stroke="#2563eb" />
+<text x="42" y="324">customer_key</text>
+<text x="42" y="343">name</text>
+<text x="42" y="362">city</text>
+<rect x="650" y="40" width="220" height="44" rx="0" fill="#1f3a5f" stroke="none" />
+<text x="662" y="59" class="head">dim_book</text>
+<text x="662" y="76" style="font-size:12px;fill:#e9eef5">what?</text>
+<rect x="650" y="84" width="220" height="69" rx="0" fill="#e3eefc" stroke="#2563eb" />
+<text x="662" y="104">book_key</text>
+<text x="662" y="123">title</text>
+<text x="662" y="142">category, main category</text>
+<rect x="650" y="260" width="220" height="44" rx="0" fill="#1f3a5f" stroke="none" />
+<text x="662" y="279" class="head">dim_order_status</text>
+<text x="662" y="296" style="font-size:12px;fill:#e9eef5">in which state?</text>
+<rect x="650" y="304" width="220" height="69" rx="0" fill="#e3eefc" stroke="#2563eb" />
+<text x="662" y="324">status_key</text>
+<text x="662" y="343">status</text>
+<text x="662" y="362">counts as sale</text>
+</svg>

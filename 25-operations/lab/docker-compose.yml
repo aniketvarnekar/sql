@@ -1,0 +1,86 @@
+# Lab for Module 25: a primary server, a standby, a server for restoring and two for upgrading.
+# For learning only: the passwords are public, so no port is opened to the outside.
+# It is independent of the course database and does not touch it.
+name: sql-operations
+
+x-environment: &environment
+  POSTGRES_USER: student
+  POSTGRES_PASSWORD: student
+  POSTGRES_DB: bookstore
+  PGPASSWORD: student
+
+services:
+  primary:
+    image: postgres:18
+    # The volumes belong to root at first, but the server runs as the user postgres.
+    entrypoint: ["sh", "-c", "chown postgres /archive /backups && exec docker-entrypoint.sh \"$$@\"", "--"]
+    command:
+      - postgres
+      - -c
+      - wal_level=logical
+      - -c
+      - archive_mode=on
+      - -c
+      - archive_command=test ! -f /archive/%f && cp %p /archive/%f
+    environment: *environment
+    volumes:
+      - primary-data:/var/lib/postgresql
+      - archive:/archive
+      - backups:/backups
+      - ../../database/init/01-schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+      - ../../database/init/02-seed.sql:/docker-entrypoint-initdb.d/02-seed.sql:ro
+      - ./init/03-replication.sh:/docker-entrypoint-initdb.d/03-replication.sh:ro
+    healthcheck: &healthcheck
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "student", "-d", "bookstore"]
+      interval: 1s
+      timeout: 3s
+      retries: 60
+
+  standby:
+    image: postgres:18
+    profiles: ["replication"]
+    entrypoint: ["bash", "/lab/start-standby.sh"]
+    environment: *environment
+    volumes:
+      - standby-data:/var/lib/postgresql
+      - archive:/archive
+      - ./init/start-standby.sh:/lab/start-standby.sh:ro
+    depends_on:
+      primary:
+        condition: service_healthy
+        required: false
+    healthcheck: *healthcheck
+
+  # An empty machine for restoring backups. No server runs here until you start one.
+  restore:
+    image: postgres:18
+    profiles: ["restore"]
+    entrypoint: ["sh", "-c", "mkdir -p $$PGDATA && chown postgres $$PGDATA && chmod 700 $$PGDATA && exec gosu postgres sleep infinity"]
+    environment: *environment
+    volumes:
+      - archive:/archive:ro
+      - backups:/backups:ro
+    init: true
+
+  # A server with the previous major version, and an empty one with the current version.
+  old:
+    image: postgres:17
+    profiles: ["upgrade"]
+    command: ["postgres", "-c", "wal_level=logical"]
+    environment: *environment
+    volumes:
+      - ../../database/init/01-schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+      - ../../database/init/02-seed.sql:/docker-entrypoint-initdb.d/02-seed.sql:ro
+    healthcheck: *healthcheck
+
+  new:
+    image: postgres:18
+    profiles: ["upgrade"]
+    environment: *environment
+    healthcheck: *healthcheck
+
+volumes:
+  primary-data:
+  standby-data:
+  archive:
+  backups:

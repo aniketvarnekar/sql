@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 908 268" width="908" height="268" role="img" aria-labelledby="t d">
+<title id="t">Truth tables for three-valued logic</title>
+<desc id="d">AND is false if either side is false, otherwise unknown if either side is unknown. OR is true if either side is true, otherwise unknown if either side is unknown. NOT unknown is unknown.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="907" height="267" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="42" class="name">AND</text>
+<rect x="24" y="58" width="84" height="36" rx="0" fill="#1f3a5f" stroke="#ffffff" />
+<text x="66.0" y="81" text-anchor="middle" style="fill:#ffffff;font-weight:600;font-size:14px">AND</text>
+<rect x="108" y="58" width="84" height="36" rx="0" fill="#1f3a5f" stroke="#ffffff" />
+<text x="150.0" y="81" text-anchor="middle" style="fill:#ffffff;font-weight:600;font-size:14px">true</text>
+<rect x="192" y="58" width="84" height="36" rx="0" fill="#1f3a5f" stroke="#ffffff" />
+<text x="234.0" y="81" text-anchor="middle" style="fill:#ffffff;font-weight:600;font-size:14px">false</text>
+<rect x="276" y="58" width="84" height="36" rx="0" fill="#1f3a5f" stroke="#ffffff" />
+<text x="318.0" y="81" text-anchor="middle" style="fill:#ffffff;font-weight:600;font-size:14px">unknown</text>
+<rect x="24" y="94" width="84" height="36" rx="0" fill="#1f3a5f" stroke="#ffffff" />
+<text x="66.0" y="117" text-anchor="middle" style="fill:#ffffff;font-weight:600;font-size:14px">true</text>
+<rect x="108" y="94" width="84" height="36" rx="0" fill="#e3eefc" stroke="#ffffff" />
+<text x="150.0" y="117" text-anchor="middle" style="fill:#1d4ed8;font-weight:600;font-size:14px">true</text>
+<rect x="192" y="94" width="84" height="36" rx="0" fill="#f1f3f5" stroke="#ffffff" />
+<text x="234.0" y="117" text-anchor="middle" style="fill:#4b5662;font-weight:600;font-size:14px">false</text>
+<rect x="276" y="94" width="84" height="36" rx="0" fill="#fdf0d5" stroke="#ffffff" />
+<text x="318.0" y="117" text-anchor="middle" style="fill:#8a5a0b;font-weight:600;font-size:14px">unknown</text>
+<rect x="24" y="130" width="84" height="36" rx="0" fill="#1f3a5f" stroke="#ffffff" />
+<text x="66.0" y="153" text-anchor="middle" style="fill:#ffffff;font-weight:600;font-size:14px">false</text>
+<rect x="108" y="130" width="84" height="36" rx="0" fill="#f1f3f5" stroke="#ffffff" />
+<text x="150.0" y="153" text-anchor="middle" style="fill:#4b5662;font-weight:600;font-size:14px">false</text>
+<rect x="192" y="130" width="84" height="36" rx="0" fill="#f1f3f5" stroke="#ffffff" />
+<text x="234.0" y="153" text-anchor="middle" style="fill:#4b5662;font-weight:600;font-size:14px">false</text>
+<rect x="276" y="130" width="84" height="36" rx="0" fill="#f1f3f5" stroke="#ffffff" />
+<text x="318.0" y="153" text-anchor="middle" style="fill:#4b5662;font-weight:600;font-size:14px">false</text>
+<rect x="24" y="166" width="84" height="36" rx="0" fill="#1f3a5f" stroke="#ffffff" />
+<text x="66.0" y="189" text-anchor="middle" style="fill:#ffffff;font-weight:600;font-size:14px">unknown</text>
+<rect x="108" y="166" width="84" height="36" rx="0" fill="#fdf0d5" stroke="#ffffff" />
+<text x="150.0" y="189" text-anchor="middle" style="fill:#8a5a0b;font-weight:600;font-size:14px">unknown</text>
+<rect x="192" y="166" width="84" height="36" rx="0" fill="#f1f3f5" stroke="#ffffff" />
+<text x="234.0" y="189" text-anchor="middle" style="fill:#4b5662;font-weight:600;font-size:14px">false</text>
+<rect x="276" y="166" width="84" height="36" rx="0" fill="#fdf0d5" stroke="#ffffff" />
+<text x="318.0" y="189" text-anchor="middle" style="fill:#8a5a0b;font-weight:600;font-size:14px">unknown</text>
+<text x="388" y="42" class="name">OR</text>
+<rect x="388" y="58" width="84" height="36" rx="0" fill="#1f3a5f" stroke="#ffffff" />
+<text x="430.0" y="81" text-anchor="middle" style="fill:#ffffff;font-weight:600;font-size:14px">OR</text>
+<rect x="472" y="58" width="84" height="36" rx="0" fill="#1f3a5f" stroke="#ffffff" />
+<text x="514.0" y="81" text-anchor="middle" style="fill:#ffffff;font-weight:600;font-size:14px">true</text>
+<rect x="556" y="58" width="84" height="36" rx="0" fill="#1f3a5f" stroke="#ffffff" />
+<text x="598.0" y="81" text-anchor="middle" style="fill:#ffffff;font-weight:600;font-size:14px">false</text>
+<rect x="640" y="58" width="84" height="36" rx="0" fill="#1f3a5f" stroke="#ffffff" />
+<text x="682.0" y="81" text-anchor="middle" style="fill:#ffffff;font-weight:600;font-size:14px">unknown</text>
+<rect x="388" y="94" width="84" height="36" rx="0" fill="#1f3a5f" stroke="#ffffff" />
+<text x="430.0" y="117" text-anchor="middle" style="fill:#ffffff;font-weight:600;font-size:14px">true</text>
+<rect x="472" y="94" width="84" height="36" rx="0" fill="#e3eefc" stroke="#ffffff" />
+<text x="514.0" y="117" text-anchor="middle" style="fill:#1d4ed8;font-weight:600;font-size:14px">true</text>
+<rect x="556" y="94" width="84" height="36" rx="0" fill="#e3eefc" stroke="#ffffff" />
+<text x="598.0" y="117" text-anchor="middle" style="fill:#1d4ed8;font-weight:600;font-size:14px">true</text>
+<rect x="640" y="94" width="84" height="36" rx="0" fill="#e3eefc" stroke="#ffffff" />
+<text x="682.0" y="117" text-anchor="middle" style="fill:#1d4ed8;font-weight:600;font-size:14px">true</text>
+<rect x="388" y="130" width="84" height="36" rx="0" fill="#1f3a5f" stroke="#ffffff" />
+<text x="430.0" y="153" text-anchor="middle" style="fill:#ffffff;font-weight:600;font-size:14px">false</text>
+<rect x="472" y="130" width="84" height="36" rx="0" fill="#e3eefc" stroke="#ffffff" />
+<text x="514.0" y="153" text-anchor="middle" style="fill:#1d4ed8;font-weight:600;font-size:14px">true</text>
+<rect x="556" y="130" width="84" height="36" rx="0" fill="#f1f3f5" stroke="#ffffff" />
+<text x="598.0" y="153" text-anchor="middle" style="fill:#4b5662;font-weight:600;font-size:14px">false</text>
+<rect x="640" y="130" width="84" height="36" rx="0" fill="#fdf0d5" stroke="#ffffff" />
+<text x="682.0" y="153" text-anchor="middle" style="fill:#8a5a0b;font-weight:600;font-size:14px">unknown</text>
+<rect x="388" y="166" width="84" height="36" rx="0" fill="#1f3a5f" stroke="#ffffff" />
+<text x="430.0" y="189" text-anchor="middle" style="fill:#ffffff;font-weight:600;font-size:14px">unknown</text>
+<rect x="472" y="166" width="84" height="36" rx="0" fill="#e3eefc" stroke="#ffffff" />
+<text x="514.0" y="189" text-anchor="middle" style="fill:#1d4ed8;font-weight:600;font-size:14px">true</text>
+<rect x="556" y="166" width="84" height="36" rx="0" fill="#fdf0d5" stroke="#ffffff" />
+<text x="598.0" y="189" text-anchor="middle" style="fill:#8a5a0b;font-weight:600;font-size:14px">unknown</text>
+<rect x="640" y="166" width="84" height="36" rx="0" fill="#fdf0d5" stroke="#ffffff" />
+<text x="682.0" y="189" text-anchor="middle" style="fill:#8a5a0b;font-weight:600;font-size:14px">unknown</text>
+<text x="744" y="42" class="name">NOT</text>
+<rect x="744" y="94" width="74" height="36" rx="0" fill="#1f3a5f" stroke="#ffffff" />
+<text x="781.0" y="117" text-anchor="middle" style="fill:#ffffff;font-weight:600;font-size:14px">true</text>
+<rect x="818" y="94" width="74" height="36" rx="0" fill="#f1f3f5" stroke="#ffffff" />
+<text x="855.0" y="117" text-anchor="middle" style="fill:#4b5662;font-weight:600;font-size:14px">false</text>
+<rect x="744" y="130" width="74" height="36" rx="0" fill="#1f3a5f" stroke="#ffffff" />
+<text x="781.0" y="153" text-anchor="middle" style="fill:#ffffff;font-weight:600;font-size:14px">false</text>
+<rect x="818" y="130" width="74" height="36" rx="0" fill="#e3eefc" stroke="#ffffff" />
+<text x="855.0" y="153" text-anchor="middle" style="fill:#1d4ed8;font-weight:600;font-size:14px">true</text>
+<rect x="744" y="166" width="74" height="36" rx="0" fill="#1f3a5f" stroke="#ffffff" />
+<text x="781.0" y="189" text-anchor="middle" style="fill:#ffffff;font-weight:600;font-size:14px">unknown</text>
+<rect x="818" y="166" width="74" height="36" rx="0" fill="#fdf0d5" stroke="#ffffff" />
+<text x="855.0" y="189" text-anchor="middle" style="fill:#8a5a0b;font-weight:600;font-size:14px">unknown</text>
+<text x="24" y="232" class="note">A false decides an AND, whatever the other side is.</text>
+<text x="388" y="232" class="note">A true decides an OR, whatever the other side is.</text>
+<text x="744" y="232" class="note">NOT unknown</text>
+<text x="744" y="250" class="note">stays unknown.</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 256" width="900" height="256" role="img" aria-labelledby="t d">
+<title id="t">Total time is calls multiplied by time per call</title>
+<desc id="d">A query of 2 ms that runs 400,000 times needs more time in total than a report of 9 seconds that runs twice.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="255" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="36" class="name">Which query costs the server the most?</text>
+<text x="24" y="68" class="b">Query</text>
+<text x="250" y="68" class="b">Time per call</text>
+<text x="380" y="68" class="b">Calls per hour</text>
+<text x="520" y="68" class="b">Total per hour</text>
+<text x="24" y="104">Monthly report</text>
+<text x="250" y="104">9,000 ms</text>
+<text x="380" y="104">2</text>
+<rect x="520" y="87" width="6.88" height="26" rx="2" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="536.88" y="105" class="b">18 s</text>
+<text x="24" y="148">Product search</text>
+<text x="250" y="148">120 ms</text>
+<text x="380" y="148">3,000</text>
+<rect x="520" y="131" width="129.0" height="26" rx="2" fill="#fdf0d5" stroke="#b7791f" />
+<text x="659.0" y="149" class="b">360 s</text>
+<text x="24" y="192">Load session</text>
+<text x="250" y="192">2 ms</text>
+<text x="380" y="192">400,000</text>
+<rect x="520" y="175" width="286.38" height="26" rx="2" fill="#fdecec" stroke="#c0392b" />
+<text x="816.38" y="193" class="b">800 s</text>
+<text x="24" y="236" class="note">The slowest query is the least important here. The fastest one causes the most work.</text>
+</svg>

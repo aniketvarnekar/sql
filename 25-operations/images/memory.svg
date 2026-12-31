@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 196" width="860" height="196" role="img" aria-labelledby="t d">
+<title id="t">Dividing up 32 GB of memory</title>
+<desc id="d">8 GB shared buffers, about 6 GB for work_mem, 2 GB for maintenance and 16 GB for the file cache of the operating system.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="859" height="195" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="34" class="b">32 GB of memory</text>
+<rect x="24" y="48" width="199.0" height="64" rx="4" fill="#e3eefc" stroke="#2563eb" />
+<text x="123.5" y="76" class="b" text-anchor="middle">shared_buffers</text>
+<text x="123.5" y="96" class="note" text-anchor="middle">8 GB, reserved</text>
+<rect x="227.0" y="48" width="148.25" height="64" rx="4" fill="#fdf0d5" stroke="#b7791f" />
+<text x="301.125" y="76" class="b" text-anchor="middle">work_mem</text>
+<text x="301.125" y="96" class="note" text-anchor="middle">about 6 GB</text>
+<rect x="379.25" y="48" width="46.75" height="64" rx="4" fill="#fdecec" stroke="#c0392b" />
+<text x="402.625" y="84" class="b" text-anchor="middle">2 GB</text>
+<text x="402.625" y="130" class="note" text-anchor="middle">maintenance</text>
+<rect x="430.0" y="48" width="402.0" height="64" rx="4" fill="#d9f2e3" stroke="#2f855a" />
+<text x="631.0" y="76" class="b" text-anchor="middle">Operating system: file cache</text>
+<text x="631.0" y="96" class="note" text-anchor="middle">16 GB, used by every read</text>
+<line x1="24" y1="146" x2="24" y2="158" stroke="#9aa7b5" stroke-width="1.5"/>
+<line x1="24" y1="152" x2="836" y2="152" stroke="#9aa7b5" stroke-width="1.5"/>
+<line x1="836" y1="146" x2="836" y2="158" stroke="#9aa7b5" stroke-width="1.5"/>
+<rect x="24" y="164" width="0.1" height="0.1" rx="0" fill="#fff" stroke="#fff" />
+<text x="430" y="176" class="note" text-anchor="middle">effective_cache_size = 24 GB is only an estimate for the planner: shared_buffers plus file cache</text>
+</svg>

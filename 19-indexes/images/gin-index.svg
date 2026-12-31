@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 302" width="900" height="302" role="img" aria-labelledby="t d">
+<title id="t">An inverted index</title>
+<desc id="d">For each element, a GIN index stores the list of rows that contain it.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="301" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="36" class="name">A GIN index turns the relationship round</text>
+<text x="24" y="66" class="b">Table</text>
+<rect x="24" y="78" width="70" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="34" y="98" class="head">row</text>
+<rect x="94" y="78" width="250" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="104" y="98" class="head">tags</text>
+<rect x="24" y="108" width="70" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="34" y="128.0">1</text>
+<rect x="94" y="108" width="250" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="104" y="128.0">{sql, beginner}</text>
+<rect x="24" y="138" width="70" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="34" y="158.0">2</text>
+<rect x="94" y="138" width="250" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="104" y="158.0">{sql, performance}</text>
+<rect x="24" y="168" width="70" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="34" y="188.0">3</text>
+<rect x="94" y="168" width="250" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="104" y="188.0">{travel}</text>
+<rect x="24" y="198" width="70" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="34" y="218.0">4</text>
+<rect x="94" y="198" width="250" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="104" y="218.0">{performance, sql, tuning}</text>
+<line x1="360" y1="155" x2="423" y2="155" stroke="#1f3a5f" stroke-width="2"/>
+<path d="M421 150 L430 155 L421 160 Z" fill="#1f3a5f"/>
+<text x="450" y="66" class="b">Index</text>
+<rect x="450" y="78" width="140" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="460" y="98" class="head">element</text>
+<rect x="590" y="78" width="170" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="600" y="98" class="head">rows</text>
+<rect x="450" y="108" width="140" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="460" y="128.0">beginner</text>
+<rect x="590" y="108" width="170" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="600" y="128.0">1</text>
+<rect x="450" y="138" width="140" height="30" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="460" y="158.0">performance</text>
+<rect x="590" y="138" width="170" height="30" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="600" y="158.0">2, 4</text>
+<rect x="450" y="168" width="140" height="30" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="460" y="188.0">sql</text>
+<rect x="590" y="168" width="170" height="30" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="600" y="188.0">1, 2, 4</text>
+<rect x="450" y="198" width="140" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="460" y="218.0">travel</text>
+<rect x="590" y="198" width="170" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="600" y="218.0">3</text>
+<rect x="450" y="228" width="140" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="460" y="248.0">tuning</text>
+<rect x="590" y="228" width="170" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="600" y="248.0">4</text>
+<text x="776" y="146" class="note">both lists:</text>
+<text x="776" y="168" class="b">rows 2 and 4</text>
+<text x="24" y="282" class="code">tags @&gt; ARRAY[&#x27;sql&#x27;, &#x27;performance&#x27;]</text>
+<text x="372" y="282" class="note">Read two lists, and keep the rows that are in both.</text>
+</svg>

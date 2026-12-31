@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 284" width="900" height="284" role="img" aria-labelledby="t d">
+<title id="t">The structure of a page</title>
+<desc id="d">A page has a header, pointers that grow from the top, and rows that grow from the bottom, with free space in between.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="283" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="36" class="name">A page of 8 kB</text>
+<rect x="24" y="54" width="520" height="46" rx="3" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="40" y="82" class="head">Page header, 24 bytes</text>
+<rect x="24" y="100" width="88" height="40" rx="0" fill="#fdf0d5" stroke="#b7791f" />
+<text x="68" y="125" text-anchor="middle">pointer 1</text>
+<rect x="112" y="100" width="88" height="40" rx="0" fill="#fdf0d5" stroke="#b7791f" />
+<text x="156" y="125" text-anchor="middle">pointer 2</text>
+<rect x="200" y="100" width="88" height="40" rx="0" fill="#fdf0d5" stroke="#b7791f" />
+<text x="244" y="125" text-anchor="middle">pointer 3</text>
+<rect x="288" y="100" width="256" height="40" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<rect x="24" y="140" width="520" height="64" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="490" y="166" class="note" text-anchor="middle">free space</text>
+<rect x="371" y="204" width="173" height="58" rx="0" fill="#e3eefc" stroke="#2563eb" />
+<text x="457.5" y="230" class="b" text-anchor="middle">row 1</text>
+<text x="457.5" y="250" class="note" text-anchor="middle">header | values</text>
+<rect x="198" y="204" width="173" height="58" rx="0" fill="#e3eefc" stroke="#2563eb" />
+<text x="284.5" y="230" class="b" text-anchor="middle">row 2</text>
+<text x="284.5" y="250" class="note" text-anchor="middle">header | values</text>
+<rect x="24" y="204" width="174" height="58" rx="0" fill="#e3eefc" stroke="#2563eb" />
+<text x="111.0" y="230" class="b" text-anchor="middle">row 3</text>
+<text x="111.0" y="250" class="note" text-anchor="middle">header | values</text>
+<path d="M68 140 L457 204" stroke="#1f3a5f" stroke-width="1.5" fill="none"/>
+<circle cx="457" cy="204" r="3.5" fill="#1f3a5f"/>
+<path d="M156 140 L284 204" stroke="#1f3a5f" stroke-width="1.5" fill="none"/>
+<circle cx="284" cy="204" r="3.5" fill="#1f3a5f"/>
+<path d="M244 140 L111 204" stroke="#1f3a5f" stroke-width="1.5" fill="none"/>
+<circle cx="111" cy="204" r="3.5" fill="#1f3a5f"/>
+<text x="570" y="80">The pointers grow from the top,</text>
+<text x="570" y="100">the rows from the bottom.</text>
+<text x="570" y="140" class="b">The address of a row (ctid):</text>
+<text x="570" y="164" class="code" xml:space="preserve">(page, pointer)</text>
+<text x="570" y="184" class="code" xml:space="preserve">(0,2)  =  page 0, row 2</text>
+<text x="570" y="218">Indexes store this address. A row</text>
+<text x="570" y="238">can therefore move within its page</text>
+<text x="570" y="258">without the index noticing.</text>
+</svg>

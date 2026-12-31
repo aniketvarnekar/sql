@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 270" width="900" height="270" role="img" aria-labelledby="t d">
+<title id="t">ANY and ALL on a price scale</title>
+<desc id="d">A price scale with 12.99 and 14.50 marked. Greater than ANY covers everything above 12.99. Greater than ALL covers everything above 14.50.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="269" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="36" class="name">Compared with the prices of the Literary books: 12.99 and 14.50</text>
+<line x1="50" y1="120" x2="850" y2="120" stroke="#55606d" stroke-width="2"/>
+<line x1="154" y1="115" x2="154" y2="125" stroke="#55606d" stroke-width="2"/>
+<text x="154" y="143" class="note" text-anchor="middle">10</text>
+<line x1="364" y1="115" x2="364" y2="125" stroke="#55606d" stroke-width="2"/>
+<text x="364" y="143" class="note" text-anchor="middle">15</text>
+<line x1="574" y1="115" x2="574" y2="125" stroke="#55606d" stroke-width="2"/>
+<text x="574" y="143" class="note" text-anchor="middle">20</text>
+<line x1="784" y1="115" x2="784" y2="125" stroke="#55606d" stroke-width="2"/>
+<text x="784" y="143" class="note" text-anchor="middle">25</text>
+<circle cx="279.58000000000004" cy="120" r="8" fill="#1f3a5f"/>
+<text x="279.58000000000004" y="98" class="b" text-anchor="middle">12.99</text>
+<circle cx="343.0" cy="120" r="8" fill="#1f3a5f"/>
+<text x="343.0" y="98" class="b" text-anchor="middle">14.50</text>
+<rect x="279.58000000000004" y="166" width="570.42" height="34" rx="0" fill="#e3eefc" stroke="#2563eb" />
+<text x="293.58000000000004" y="188">&gt; ANY: above at least one, so above the lowest</text>
+<rect x="343.0" y="212" width="507.0" height="34" rx="0" fill="#d9f2e3" stroke="#2f855a" />
+<text x="357.0" y="234">&gt; ALL: above every one, so above the highest</text>
+</svg>

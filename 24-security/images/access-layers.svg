@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 836 188" width="836" height="188" role="img" aria-labelledby="t d">
+<title id="t">The path from a connection to a row</title>
+<desc id="d">A query needs CONNECT on the database, USAGE on the schema and SELECT on the table or its columns. Policies then decide which rows are visible.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="835" height="187" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="106" y="32" class="b" text-anchor="middle">Database</text>
+<rect x="24" y="46" width="164" height="62" rx="4" fill="#e3eefc" stroke="#2563eb" />
+<text x="106" y="73" class="code" text-anchor="middle" style="font-size:15px;">CONNECT</text>
+<text x="106" y="95" class="note" text-anchor="middle">bookstore</text>
+<line x1="190" y1="77" x2="223" y2="77" stroke="#1f3a5f" stroke-width="2"/>
+<path d="M221 72 L230 77 L221 82 Z" fill="#1f3a5f"/>
+<text x="314" y="32" class="b" text-anchor="middle">Schema</text>
+<rect x="232" y="46" width="164" height="62" rx="4" fill="#e3eefc" stroke="#2563eb" />
+<text x="314" y="73" class="code" text-anchor="middle" style="font-size:15px;">USAGE</text>
+<text x="314" y="95" class="note" text-anchor="middle">shop</text>
+<line x1="398" y1="77" x2="431" y2="77" stroke="#1f3a5f" stroke-width="2"/>
+<path d="M429 72 L438 77 L429 82 Z" fill="#1f3a5f"/>
+<text x="522" y="32" class="b" text-anchor="middle">Table or columns</text>
+<rect x="440" y="46" width="164" height="62" rx="4" fill="#e3eefc" stroke="#2563eb" />
+<text x="522" y="73" class="code" text-anchor="middle" style="font-size:15px;">SELECT</text>
+<text x="522" y="95" class="note" text-anchor="middle">shop.orders</text>
+<line x1="606" y1="77" x2="639" y2="77" stroke="#1f3a5f" stroke-width="2"/>
+<path d="M637 72 L646 77 L637 82 Z" fill="#1f3a5f"/>
+<text x="730" y="32" class="b" text-anchor="middle">Rows</text>
+<rect x="648" y="46" width="164" height="62" rx="4" fill="#d9f2e3" stroke="#2f855a" />
+<text x="730" y="73" class="code" text-anchor="middle" style="font-size:15px;">policies</text>
+<text x="730" y="95" class="note" text-anchor="middle">optional</text>
+<text x="106" y="136" class="note" text-anchor="middle">permission denied for database</text>
+<text x="314" y="136" class="note" text-anchor="middle">permission denied for schema</text>
+<text x="522" y="136" class="note" text-anchor="middle">permission denied for table</text>
+<text x="730" y="136" class="note" text-anchor="middle">the row is invisible</text>
+<text x="24" y="168" class="note">What happens if the check fails is shown below each layer. Superusers skip all of them, and owners need no grants.</text>
+</svg>

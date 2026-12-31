@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 370" width="900" height="370" role="img" aria-labelledby="t d">
+<title id="t">Where subqueries can stand</title>
+<desc id="d">A query with a subquery in the SELECT list returning one value, one in FROM returning a table, and one in WHERE returning a value or a list.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="369" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="42" class="name">A subquery can stand in three places</text>
+<rect x="24" y="60" width="470" height="286" rx="6" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="44" y="92" class="code" style="font-size:14px;">SELECT b.title,</text>
+<rect x="98" y="104" width="376" height="34" rx="4" fill="#e3eefc" stroke="#2563eb" />
+<text x="108" y="126" class="code" style="font-size:14px;">(SELECT count(*) FROM reviews ...)</text>
+<text x="44" y="178" class="code" style="font-size:14px;">FROM</text>
+<rect x="98" y="162" width="376" height="58" rx="4" fill="#d9f2e3" stroke="#2f855a" />
+<text x="108" y="186" class="code" style="font-size:14px;">(SELECT book_id, title, price</text>
+<text x="108" y="206" class="code" style="font-size:14px;"> FROM books ...) AS b</text>
+<text x="44" y="256" class="code" style="font-size:14px;">WHERE b.price &gt;</text>
+<rect x="98" y="268" width="376" height="34" rx="4" fill="#fdf0d5" stroke="#b7791f" />
+<text x="108" y="290" class="code" style="font-size:14px;">(SELECT avg(price) FROM books);</text>
+<path d="M480 121 H511" stroke="#55606d" stroke-width="2"/>
+<path d="M520 121 l-10 -6 v12 z" fill="#55606d"/>
+<text x="534" y="107" class="b">One value</text>
+<text x="534" y="126" class="note">In SELECT: a scalar subquery,</text>
+<text x="534" y="144" class="note">one value for each row</text>
+<path d="M480 191 H511" stroke="#55606d" stroke-width="2"/>
+<path d="M520 191 l-10 -6 v12 z" fill="#55606d"/>
+<text x="534" y="177" class="b">A table</text>
+<text x="534" y="196" class="note">In FROM: a derived table,</text>
+<text x="534" y="214" class="note">with any rows and columns</text>
+<path d="M480 285 H511" stroke="#55606d" stroke-width="2"/>
+<path d="M520 285 l-10 -6 v12 z" fill="#55606d"/>
+<text x="534" y="271" class="b">One value, or a list</text>
+<text x="534" y="290" class="note">In WHERE: a scalar subquery with =</text>
+<text x="534" y="308" class="note">or &lt;, or a list with IN or ANY</text>
+</svg>

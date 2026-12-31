@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 282" width="900" height="282" role="img" aria-labelledby="t d">
+<title id="t">Staleness of a materialised view</title>
+<desc id="d">Revenue changes between two refreshes. The ordinary view always shows the current value. The materialised view shows the value from the last refresh.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="281" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="36" class="name">A materialised view shows the state of its last refresh</text>
+<line x1="190" y1="70" x2="850" y2="70" stroke="#1f3a5f" stroke-width="2"/>
+<circle cx="190" cy="70" r="5" fill="#1f3a5f"/>
+<text x="190" y="58" class="note" text-anchor="middle">09:00</text>
+<circle cx="520" cy="70" r="5" fill="#1f3a5f"/>
+<text x="520" y="58" class="note" text-anchor="middle">10:00</text>
+<circle cx="850" cy="70" r="5" fill="#1f3a5f"/>
+<text x="850" y="58" class="note" text-anchor="middle">11:00</text>
+<text x="24" y="106" class="b">Revenue in tables</text>
+<rect x="190" y="86" width="132" height="30" rx="2" fill="#e3eefc" stroke="#2563eb" />
+<text x="256.0" y="106" text-anchor="middle">500</text>
+<rect x="322" y="86" width="132" height="30" rx="2" fill="#e3eefc" stroke="#2563eb" />
+<text x="388.0" y="106" text-anchor="middle">540</text>
+<rect x="454" y="86" width="198" height="30" rx="2" fill="#e3eefc" stroke="#2563eb" />
+<text x="553.0" y="106" text-anchor="middle">610</text>
+<rect x="652" y="86" width="198" height="30" rx="2" fill="#e3eefc" stroke="#2563eb" />
+<text x="751.0" y="106" text-anchor="middle">650</text>
+<text x="24" y="150" class="b">Ordinary view</text>
+<rect x="190" y="130" width="132" height="30" rx="2" fill="#d9f2e3" stroke="#2f855a" />
+<text x="256.0" y="150" text-anchor="middle">500</text>
+<rect x="322" y="130" width="132" height="30" rx="2" fill="#d9f2e3" stroke="#2f855a" />
+<text x="388.0" y="150" text-anchor="middle">540</text>
+<rect x="454" y="130" width="198" height="30" rx="2" fill="#d9f2e3" stroke="#2f855a" />
+<text x="553.0" y="150" text-anchor="middle">610</text>
+<rect x="652" y="130" width="198" height="30" rx="2" fill="#d9f2e3" stroke="#2f855a" />
+<text x="751.0" y="150" text-anchor="middle">650</text>
+<text x="24" y="194" class="b">Materialised view</text>
+<rect x="190" y="174" width="132" height="30" rx="2" fill="#d9f2e3" stroke="#2f855a" />
+<text x="256.0" y="194" text-anchor="middle">500</text>
+<rect x="322" y="174" width="198" height="30" rx="2" fill="#fdf0d5" stroke="#b7791f" />
+<text x="421.0" y="194" text-anchor="middle">500, out of date</text>
+<rect x="520" y="174" width="132" height="30" rx="2" fill="#d9f2e3" stroke="#2f855a" />
+<text x="586.0" y="194" text-anchor="middle">610</text>
+<rect x="652" y="174" width="198" height="30" rx="2" fill="#fdf0d5" stroke="#b7791f" />
+<text x="751.0" y="194" text-anchor="middle">610, out of date</text>
+<line x1="190" y1="76" x2="190" y2="212" stroke="#1f3a5f" stroke-dasharray="4 4"/>
+<text x="190" y="230" class="note" text-anchor="middle">REFRESH</text>
+<line x1="520" y1="76" x2="520" y2="212" stroke="#1f3a5f" stroke-dasharray="4 4"/>
+<text x="520" y="230" class="note" text-anchor="middle">REFRESH</text>
+<line x1="850" y1="76" x2="850" y2="212" stroke="#1f3a5f" stroke-dasharray="4 4"/>
+<text x="850" y="230" class="note" text-anchor="middle">REFRESH</text>
+<text x="24" y="262" class="note">The ordinary view calculates on every read. The materialised view calculates once per refresh, and reads are fast in between.</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 304" width="900" height="304" role="img" aria-labelledby="t d">
+<title id="t">Bounding boxes in a GiST index</title>
+<desc id="d">A search follows only those boxes that touch the area searched for.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="303" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="36" class="name">A GiST index encloses entries in ever larger boxes</text>
+<rect x="24" y="56" width="420" height="230" rx="3" fill="#ffffff" stroke="#9aa7b5" />
+<rect x="40" y="72" width="180" height="196" rx="3" fill="none" stroke="#1f3a5f" stroke-width="2"/>
+<rect x="240" y="72" width="188" height="196" rx="3" fill="none" stroke="#1f3a5f" stroke-width="2"/>
+<text x="48" y="90" class="b">A</text>
+<text x="248" y="90" class="b">B</text>
+<rect x="56" y="98" width="90" height="60" rx="2" fill="#e3eefc" stroke="#2563eb" />
+<text x="62" y="114" class="note">A1</text>
+<rect x="110" y="180" width="96" height="74" rx="2" fill="#e3eefc" stroke="#2563eb" />
+<text x="116" y="196" class="note">A2</text>
+<rect x="256" y="100" width="80" height="70" rx="2" fill="#e3eefc" stroke="#2563eb" />
+<text x="262" y="116" class="note">B1</text>
+<rect x="316" y="186" width="100" height="70" rx="2" fill="#e3eefc" stroke="#2563eb" />
+<text x="322" y="202" class="note">B2</text>
+<circle cx="80" cy="130" r="4" fill="#1f3a5f"/>
+<circle cx="120" cy="120" r="4" fill="#1f3a5f"/>
+<circle cx="100" cy="145" r="4" fill="#1f3a5f"/>
+<circle cx="130" cy="220" r="4" fill="#1f3a5f"/>
+<circle cx="180" cy="205" r="4" fill="#1f3a5f"/>
+<circle cx="160" cy="240" r="4" fill="#1f3a5f"/>
+<circle cx="280" cy="130" r="4" fill="#1f3a5f"/>
+<circle cx="310" cy="150" r="4" fill="#1f3a5f"/>
+<circle cx="340" cy="220" r="4" fill="#1f3a5f"/>
+<circle cx="390" cy="240" r="4" fill="#1f3a5f"/>
+<circle cx="370" cy="210" r="4" fill="#1f3a5f"/>
+<rect x="355" y="196" width="46" height="30" rx="2" fill="#d9f2e3" stroke="#2f855a" fill-opacity="0.6"/>
+<text x="476" y="84" class="b">Search in the green area</text>
+<text x="476" y="114">1. Box A does not touch it</text>
+<text x="492" y="133" class="note">skip everything inside</text>
+<text x="476" y="156">2. Box B touches it</text>
+<text x="492" y="175" class="note">look inside</text>
+<text x="476" y="198">3. B1 does not touch it, B2 does</text>
+<text x="492" y="217" class="note">read only B2</text>
+<text x="476" y="240">4. Check the entries in B2</text>
+<text x="492" y="259" class="note">one match</text>
+</svg>

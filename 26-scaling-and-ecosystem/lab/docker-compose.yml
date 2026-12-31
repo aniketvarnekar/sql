@@ -1,0 +1,44 @@
+# Lab for Module 26. Independent of the course database.
+name: sql-scaling
+
+x-server: &server
+  image: postgres:18
+  environment: &environment
+    POSTGRES_USER: student
+    POSTGRES_PASSWORD: student
+    POSTGRES_DB: bookstore
+  healthcheck:
+    test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U student -d bookstore"]
+    interval: 1s
+    timeout: 3s
+    retries: 60
+
+services:
+  # The bookstore, from which the other servers are reached.
+  shop:
+    <<: *server
+    volumes:
+      - ../../database/init:/docker-entrypoint-initdb.d:ro
+      - ./files:/files:ro
+
+  # A separate system with its own tables.
+  warehouse:
+    <<: *server
+    volumes:
+      - ./init/warehouse.sql:/docker-entrypoint-initdb.d/warehouse.sql:ro
+
+  # Two servers that share the events table.
+  shard1:
+    <<: *server
+    profiles: [shards]
+  shard2:
+    <<: *server
+    profiles: [shards]
+
+  # PostgreSQL with the extension pgvector.
+  vector:
+    <<: *server
+    image: pgvector/pgvector:pg18
+    # Building an index in parallel needs more than Docker's default of 64 MB.
+    shm_size: 512mb
+    profiles: [vector]

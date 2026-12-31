@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 344" width="900" height="344" role="img" aria-labelledby="t d">
+<title id="t">Row versions and visibility</title>
+<desc id="d">An UPDATE leaves the old version and writes a new one. Each transaction sees the version that was valid for its snapshot.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="343" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="36" class="name">Two versions of one row after UPDATE accounts SET balance = 80</text>
+<rect x="24" y="54" width="70" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="34" y="74" class="head">ctid</text>
+<rect x="94" y="54" width="80" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="104" y="74" class="head">xmin</text>
+<rect x="174" y="54" width="80" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="184" y="74" class="head">xmax</text>
+<rect x="254" y="54" width="90" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="264" y="74" class="head">id</text>
+<rect x="344" y="54" width="90" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="354" y="74" class="head">balance</text>
+<rect x="24" y="84" width="70" height="34" rx="0" fill="#fdf0d5" stroke="#9aa7b5" />
+<text x="34" y="106.0">(0,1)</text>
+<rect x="94" y="84" width="80" height="34" rx="0" fill="#fdf0d5" stroke="#9aa7b5" />
+<text x="104" y="106.0">700</text>
+<rect x="174" y="84" width="80" height="34" rx="0" fill="#fdf0d5" stroke="#9aa7b5" />
+<text x="184" y="106.0">715</text>
+<rect x="254" y="84" width="90" height="34" rx="0" fill="#fdf0d5" stroke="#9aa7b5" />
+<text x="264" y="106.0">1</text>
+<rect x="344" y="84" width="90" height="34" rx="0" fill="#fdf0d5" stroke="#9aa7b5" />
+<text x="354" y="106.0">100</text>
+<rect x="24" y="118" width="70" height="34" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="34" y="140.0">(0,2)</text>
+<rect x="94" y="118" width="80" height="34" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="104" y="140.0">715</text>
+<rect x="174" y="118" width="80" height="34" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="184" y="140.0">0</text>
+<rect x="254" y="118" width="90" height="34" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="264" y="140.0">1</text>
+<rect x="344" y="118" width="90" height="34" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="354" y="140.0">80</text>
+<text x="460" y="76">xmin: the transaction that created this version</text>
+<text x="460" y="100">xmax: the transaction that ended it (0 = none)</text>
+<text x="460" y="132" class="note">715 is the transaction of the UPDATE.</text>
+<text x="24" y="188" class="b">Who sees what?</text>
+<rect x="24" y="202" width="260" height="34" rx="3" fill="#e3eefc" stroke="#2563eb" />
+<text x="36" y="224">Snapshot before 715 commits</text>
+<rect x="292" y="202" width="110" height="34" rx="3" fill="#fdf0d5" stroke="#b7791f" />
+<text x="347" y="224" class="b" text-anchor="middle">sees 100</text>
+<text x="416" y="224" class="note">715 does not count yet, so version 1 is still valid</text>
+<rect x="24" y="244" width="260" height="34" rx="3" fill="#e3eefc" stroke="#2563eb" />
+<text x="36" y="266">Snapshot after 715 commits</text>
+<rect x="292" y="244" width="110" height="34" rx="3" fill="#d9f2e3" stroke="#2f855a" />
+<text x="347" y="266" class="b" text-anchor="middle">sees 80</text>
+<text x="416" y="266" class="note">version 1 has ended, version 2 is valid</text>
+<rect x="24" y="286" width="260" height="34" rx="3" fill="#e3eefc" stroke="#2563eb" />
+<text x="36" y="308">If 715 is rolled back</text>
+<rect x="292" y="286" width="110" height="34" rx="3" fill="#fdf0d5" stroke="#b7791f" />
+<text x="347" y="308" class="b" text-anchor="middle">all see 100</text>
+<text x="416" y="308" class="note">version 2 was never valid</text>
+</svg>

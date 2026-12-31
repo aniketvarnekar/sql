@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 364" width="900" height="364" role="img" aria-labelledby="t d">
+<title id="t">How MERGE compares a source with a target</title>
+<desc id="d">Book 2 is updated because it exists in both with a different stock. Book 3 is unchanged. Book 4 is inserted because it exists only in the source. Book 1 is deleted because it exists only in the target.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="363" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="36" class="name">Source: delivery list</text>
+<rect x="24" y="50" width="80" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="34" y="70" class="head">book</text>
+<rect x="104" y="50" width="90" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="114" y="70" class="head">stock</text>
+<rect x="24" y="80" width="80" height="30" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="34" y="100.0">2</text>
+<rect x="104" y="80" width="90" height="30" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="114" y="100.0">20</text>
+<rect x="24" y="110" width="80" height="30" rx="0" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="34" y="130.0">3</text>
+<rect x="104" y="110" width="90" height="30" rx="0" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="114" y="130.0">12</text>
+<rect x="24" y="140" width="80" height="30" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="34" y="160.0">4</text>
+<rect x="104" y="140" width="90" height="30" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="114" y="160.0">40</text>
+<text x="24" y="212" class="name">Target: stock table</text>
+<rect x="24" y="226" width="80" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="34" y="246" class="head">book</text>
+<rect x="104" y="226" width="90" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="114" y="246" class="head">stock</text>
+<rect x="24" y="256" width="80" height="30" rx="0" fill="#fdf0d5" stroke="#9aa7b5" />
+<text x="34" y="276.0">1</text>
+<rect x="104" y="256" width="90" height="30" rx="0" fill="#fdf0d5" stroke="#9aa7b5" />
+<text x="114" y="276.0">5</text>
+<rect x="24" y="286" width="80" height="30" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="34" y="306.0">2</text>
+<rect x="104" y="286" width="90" height="30" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="114" y="306.0">2</text>
+<rect x="24" y="316" width="80" height="30" rx="0" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="34" y="336.0">3</text>
+<rect x="104" y="316" width="90" height="30" rx="0" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="114" y="336.0">12</text>
+<text x="240" y="36" class="name">Each pair falls into one case</text>
+<rect x="240" y="52" width="400" height="50" rx="4" fill="#e3eefc" stroke="#2563eb" />
+<text x="254" y="72" class="b">In both, different (book 2)</text>
+<text x="254" y="92" class="code" style="font-size:12px;">WHEN MATCHED AND ... THEN UPDATE</text>
+<rect x="240" y="112" width="400" height="50" rx="4" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="254" y="132" class="b">In both, equal (book 3)</text>
+<text x="254" y="152" class="code" style="font-size:12px;">WHEN MATCHED THEN DO NOTHING</text>
+<rect x="240" y="172" width="400" height="50" rx="4" fill="#d9f2e3" stroke="#2f855a" />
+<text x="254" y="192" class="b">Only in the source (book 4)</text>
+<text x="254" y="212" class="code" style="font-size:12px;">WHEN NOT MATCHED THEN INSERT</text>
+<rect x="240" y="232" width="400" height="50" rx="4" fill="#fdf0d5" stroke="#b7791f" />
+<text x="254" y="252" class="b">Only in the target (book 1)</text>
+<text x="254" y="272" class="code" style="font-size:12px;">WHEN NOT MATCHED BY SOURCE THEN DELETE</text>
+<text x="690" y="36" class="name">Target afterwards</text>
+<rect x="690" y="50" width="80" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="700" y="70" class="head">book</text>
+<rect x="770" y="50" width="90" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="780" y="70" class="head">stock</text>
+<rect x="690" y="80" width="80" height="30" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="700" y="100.0">2</text>
+<rect x="770" y="80" width="90" height="30" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="780" y="100.0">20</text>
+<rect x="690" y="110" width="80" height="30" rx="0" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="700" y="130.0">3</text>
+<rect x="770" y="110" width="90" height="30" rx="0" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="780" y="130.0">12</text>
+<rect x="690" y="140" width="80" height="30" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="700" y="160.0">4</text>
+<rect x="770" y="140" width="90" height="30" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="780" y="160.0">40</text>
+<path d="M646 120 H675" stroke="#55606d" stroke-width="2"/>
+<path d="M684 120 l-10 -6 v12 z" fill="#55606d"/>
+<path d="M200 120 H225" stroke="#55606d" stroke-width="2"/>
+<path d="M234 120 l-10 -6 v12 z" fill="#55606d"/>
+</svg>

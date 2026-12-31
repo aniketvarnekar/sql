@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 262" width="900" height="262" role="img" aria-labelledby="t d">
+<title id="t">Bookings checked by an exclusion constraint</title>
+<desc id="d">In room 1, bookings from 9 to 11 and 11 to 13 are accepted, and one from 12 to 14 is rejected because it overlaps. In room 2, the booking from 12 to 14 is accepted.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="261" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<line x1="140" y1="40" x2="140" y2="190" stroke="#e1e6ec"/>
+<text x="140" y="28" class="note" text-anchor="middle">9:00</text>
+<line x1="228" y1="40" x2="228" y2="190" stroke="#e1e6ec"/>
+<text x="228" y="28" class="note" text-anchor="middle">10:00</text>
+<line x1="316" y1="40" x2="316" y2="190" stroke="#e1e6ec"/>
+<text x="316" y="28" class="note" text-anchor="middle">11:00</text>
+<line x1="404" y1="40" x2="404" y2="190" stroke="#e1e6ec"/>
+<text x="404" y="28" class="note" text-anchor="middle">12:00</text>
+<line x1="492" y1="40" x2="492" y2="190" stroke="#e1e6ec"/>
+<text x="492" y="28" class="note" text-anchor="middle">13:00</text>
+<line x1="580" y1="40" x2="580" y2="190" stroke="#e1e6ec"/>
+<text x="580" y="28" class="note" text-anchor="middle">14:00</text>
+<line x1="668" y1="40" x2="668" y2="190" stroke="#e1e6ec"/>
+<text x="668" y="28" class="note" text-anchor="middle">15:00</text>
+<line x1="756" y1="40" x2="756" y2="190" stroke="#e1e6ec"/>
+<text x="756" y="28" class="note" text-anchor="middle">16:00</text>
+<line x1="844" y1="40" x2="844" y2="190" stroke="#e1e6ec"/>
+<text x="844" y="28" class="note" text-anchor="middle">17:00</text>
+<text x="24" y="76" class="b">Room 1</text>
+<text x="24" y="166" class="b">Room 2</text>
+<rect x="140" y="54" width="176" height="30" rx="3" fill="#d9f2e3" stroke="#2f855a" />
+<text x="228.0" y="74" text-anchor="middle">accepted</text>
+<rect x="316" y="54" width="176" height="30" rx="3" fill="#d9f2e3" stroke="#2f855a" />
+<text x="404.0" y="74" text-anchor="middle">accepted</text>
+<rect x="404" y="92" width="176" height="30" rx="3" fill="#fdecec" stroke="#c0392b" stroke-dasharray="5 4"/>
+<text x="492.0" y="112" text-anchor="middle">rejected</text>
+<rect x="404" y="146" width="176" height="30" rx="3" fill="#d9f2e3" stroke="#2f855a" />
+<text x="492.0" y="166" text-anchor="middle">accepted</text>
+<text x="24" y="222" class="note">Two bookings conflict only if the room is equal AND the periods overlap. The booking from 11:00 may start when the</text>
+<text x="24" y="241" class="note">first one ends. The same period in room 2 is no problem.</text>
+</svg>

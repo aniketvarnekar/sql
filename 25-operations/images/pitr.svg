@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 238" width="850" height="238" role="img" aria-labelledby="t d">
+<title id="t">Point-in-time recovery</title>
+<desc id="d">Recovery copies the base backup from 02:00 and applies the archived WAL up to 14:31:59, just before the mistake.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="849" height="237" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<line x1="152" y1="110" x2="814.4" y2="110" stroke="#1f3a5f" stroke-width="2"/>
+<rect x="116" y="48" width="96" height="40" rx="4" fill="#e3eefc" stroke="#2563eb" />
+<text x="164" y="66" class="b" text-anchor="middle">Base backup</text>
+<text x="164" y="81" class="note" text-anchor="middle">02:00</text>
+<line x1="152" y1="88" x2="152" y2="110" stroke="#2563eb" stroke-width="2"/>
+<rect x="160" y="100" width="42" height="20" rx="3" fill="#d9f2e3" stroke="#2f855a" />
+<rect x="208" y="100" width="42" height="20" rx="3" fill="#d9f2e3" stroke="#2f855a" />
+<rect x="256" y="100" width="42" height="20" rx="3" fill="#d9f2e3" stroke="#2f855a" />
+<rect x="304" y="100" width="42" height="20" rx="3" fill="#d9f2e3" stroke="#2f855a" />
+<rect x="352" y="100" width="42" height="20" rx="3" fill="#d9f2e3" stroke="#2f855a" />
+<rect x="400" y="100" width="42" height="20" rx="3" fill="#d9f2e3" stroke="#2f855a" />
+<rect x="448" y="100" width="42" height="20" rx="3" fill="#d9f2e3" stroke="#2f855a" />
+<rect x="496" y="100" width="42" height="20" rx="3" fill="#d9f2e3" stroke="#2f855a" />
+<rect x="544" y="100" width="42" height="20" rx="3" fill="#d9f2e3" stroke="#2f855a" />
+<rect x="592" y="100" width="42" height="20" rx="3" fill="#d9f2e3" stroke="#2f855a" />
+<rect x="640" y="100" width="42" height="20" rx="3" fill="#d9f2e3" stroke="#2f855a" />
+<rect x="688" y="100" width="42" height="20" rx="3" fill="#d9f2e3" stroke="#2f855a" />
+<text x="405.0" y="94" class="note" text-anchor="middle">WAL files in the archive: every change since the backup</text>
+<rect x="728.38" y="100" width="82" height="20" rx="3" fill="#fdecec" stroke="#c0392b" />
+<line x1="728.38" y1="60" x2="728.38" y2="126" stroke="#c0392b" stroke-width="2"/>
+<text x="714.38" y="34" class="b" text-anchor="middle">14:32  DELETE FROM reviews</text>
+<text x="714.38" y="51" class="note" text-anchor="middle">the mistake</text>
+<text x="24" y="168" class="b">Recovery</text>
+<rect x="116" y="180" width="96" height="34" rx="4" fill="#e3eefc" stroke="#2563eb" />
+<text x="164" y="202" text-anchor="middle">copy files</text>
+<rect x="216" y="180" width="510.38" height="34" rx="4" fill="#d9f2e3" stroke="#2f855a" />
+<text x="472.19" y="202" text-anchor="middle">apply the WAL up to 14:31:59</text>
+<line x1="728.38" y1="130" x2="728.38" y2="222" stroke="#c0392b" stroke-width="1.5"/>
+<text x="736.38" y="202" class="note">stop here</text>
+</svg>

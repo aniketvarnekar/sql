@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 274" width="860" height="274" role="img" aria-labelledby="t d">
+<title id="t">Sharding by customer</title>
+<desc id="d">Each of three servers holds different customers with their orders and order items. Categories are copied to every server.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="859" height="273" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<rect x="330" y="20" width="200" height="40" rx="4" fill="#ffffff" stroke="#2563eb" />
+<text x="430" y="45" text-anchor="middle">Application: customer 42?</text>
+<rect x="24" y="104" width="252" height="150" rx="6" fill="#ffffff" stroke="#8a94a6" />
+<text x="150" y="126" class="b" text-anchor="middle">Server A</text>
+<rect x="38" y="136" width="150" height="23" rx="3" fill="#e3eefc" stroke="#2563eb" />
+<text x="113" y="152" class="note" text-anchor="middle">customers 7, 42</text>
+<rect x="38" y="163" width="150" height="23" rx="3" fill="#e3eefc" stroke="#2563eb" />
+<text x="113" y="179" class="note" text-anchor="middle">their orders</text>
+<rect x="38" y="190" width="150" height="23" rx="3" fill="#e3eefc" stroke="#2563eb" />
+<text x="113" y="206" class="note" text-anchor="middle">their order items</text>
+<rect x="196" y="136" width="68" height="77" rx="3" fill="#ffffff" stroke="#8a94a6" />
+<text x="230" y="164" class="note" text-anchor="middle">cate-</text>
+<text x="230" y="180" class="note" text-anchor="middle">gories</text>
+<text x="150" y="240" class="note" text-anchor="middle">
+</text>
+<rect x="304" y="104" width="252" height="150" rx="6" fill="#ffffff" stroke="#8a94a6" />
+<text x="430" y="126" class="b" text-anchor="middle">Server B</text>
+<rect x="318" y="136" width="150" height="23" rx="3" fill="#d9f2e3" stroke="#2f855a" />
+<text x="393" y="152" class="note" text-anchor="middle">customers 3, 18</text>
+<rect x="318" y="163" width="150" height="23" rx="3" fill="#d9f2e3" stroke="#2f855a" />
+<text x="393" y="179" class="note" text-anchor="middle">their orders</text>
+<rect x="318" y="190" width="150" height="23" rx="3" fill="#d9f2e3" stroke="#2f855a" />
+<text x="393" y="206" class="note" text-anchor="middle">their order items</text>
+<rect x="476" y="136" width="68" height="77" rx="3" fill="#ffffff" stroke="#8a94a6" />
+<text x="510" y="164" class="note" text-anchor="middle">cate-</text>
+<text x="510" y="180" class="note" text-anchor="middle">gories</text>
+<text x="430" y="240" class="note" text-anchor="middle">different customers, same categories</text>
+<rect x="584" y="104" width="252" height="150" rx="6" fill="#ffffff" stroke="#8a94a6" />
+<text x="710" y="126" class="b" text-anchor="middle">Server C</text>
+<rect x="598" y="136" width="150" height="23" rx="3" fill="#fdf0d5" stroke="#b7791f" />
+<text x="673" y="152" class="note" text-anchor="middle">customers 5, 29</text>
+<rect x="598" y="163" width="150" height="23" rx="3" fill="#fdf0d5" stroke="#b7791f" />
+<text x="673" y="179" class="note" text-anchor="middle">their orders</text>
+<rect x="598" y="190" width="150" height="23" rx="3" fill="#fdf0d5" stroke="#b7791f" />
+<text x="673" y="206" class="note" text-anchor="middle">their order items</text>
+<rect x="756" y="136" width="68" height="77" rx="3" fill="#ffffff" stroke="#8a94a6" />
+<text x="790" y="164" class="note" text-anchor="middle">cate-</text>
+<text x="790" y="180" class="note" text-anchor="middle">gories</text>
+<text x="710" y="240" class="note" text-anchor="middle">
+</text>
+<line x1="380" y1="60" x2="200" y2="96" stroke="#1f3a5f" stroke-width="2"/>
+<path d="M205 88 L192 98 L208 99 Z" fill="#1f3a5f"/>
+<text x="200" y="74" class="note" text-anchor="middle">only this server is asked</text>
+</svg>

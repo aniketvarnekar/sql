@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" width="900" height="330" role="img" aria-labelledby="t d">
+<title id="t">A GIN index on jsonb</title>
+<desc id="d">The index lists each path with its value and the rows in which it occurs. A containment search intersects these lists.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="329" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="36" class="name">A GIN index lists, for each part of a document, the rows that contain it</text>
+<text x="24" y="64" class="b">Table products</text>
+<rect x="24" y="76" width="40" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="34" y="96" class="head">id</text>
+<rect x="64" y="76" width="330" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="74" y="96" class="head">attributes</text>
+<rect x="24" y="106" width="40" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="34" y="126.0">1</text>
+<rect x="64" y="106" width="330" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="74" y="126.0">{&quot;colour&quot;: &quot;black&quot;, &quot;watts&quot;: 7}</text>
+<rect x="24" y="136" width="40" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="34" y="156.0">2</text>
+<rect x="64" y="136" width="330" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="74" y="156.0">{&quot;colour&quot;: &quot;blue&quot;, &quot;ml&quot;: 350}</text>
+<rect x="24" y="166" width="40" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="34" y="186.0">3</text>
+<rect x="64" y="166" width="330" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="74" y="186.0">{&quot;colour&quot;: &quot;black&quot;, &quot;ml&quot;: 500}</text>
+<line x1="406" y1="136" x2="445" y2="136" stroke="#1f3a5f" stroke-width="2"/>
+<path d="M443 131 L452 136 L443 141 Z" fill="#1f3a5f"/>
+<text x="466" y="64" class="b">GIN index (jsonb_path_ops)</text>
+<rect x="466" y="76" width="250" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="476" y="96" class="head">Path and value</text>
+<rect x="716" y="76" width="130" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="726" y="96" class="head">Rows</text>
+<rect x="466" y="106" width="250" height="30" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="476" y="126.0">colour = &quot;black&quot;</text>
+<rect x="716" y="106" width="130" height="30" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="726" y="126.0">1, 3</text>
+<rect x="466" y="136" width="250" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="476" y="156.0">colour = &quot;blue&quot;</text>
+<rect x="716" y="136" width="130" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="726" y="156.0">2</text>
+<rect x="466" y="166" width="250" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="476" y="186.0">ml = 350</text>
+<rect x="716" y="166" width="130" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="726" y="186.0">2</text>
+<rect x="466" y="196" width="250" height="30" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="476" y="216.0">ml = 500</text>
+<rect x="716" y="196" width="130" height="30" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="726" y="216.0">3</text>
+<rect x="466" y="226" width="250" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="476" y="246.0">watts = 7</text>
+<rect x="716" y="226" width="130" height="30" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="726" y="246.0">1</text>
+<rect x="24" y="218" width="370" height="62" rx="4" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="38" y="242" class="code" xml:space="preserve">@&gt; &#x27;{&quot;colour&quot;: &quot;black&quot;, &quot;ml&quot;: 500}&#x27;</text>
+<text x="38" y="266" class="note">{1, 3} and {3} have only row 3 in common</text>
+<text x="24" y="310" class="note">The index stores hash values in place of the readable text shown here.</text>
+</svg>

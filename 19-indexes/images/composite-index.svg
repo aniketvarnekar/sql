@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" role="img" aria-labelledby="t d">
+<title id="t">The order in a composite index</title>
+<desc id="d">The index is sorted by status, and within each status by date. This decides which queries it can help.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="339" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="36" class="name">An index on (status, ordered_at) is sorted like this</text>
+<rect x="24" y="54" width="120" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="34" y="74" class="head">status</text>
+<rect x="144" y="54" width="130" height="30" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="154" y="74" class="head">ordered_at</text>
+<rect x="24" y="84" width="120" height="26" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="34" y="102.0">cancelled</text>
+<rect x="144" y="84" width="130" height="26" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="154" y="102.0">2024-01-03</text>
+<rect x="24" y="110" width="120" height="26" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="34" y="128.0">cancelled</text>
+<rect x="144" y="110" width="130" height="26" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="154" y="128.0">2024-05-20</text>
+<rect x="24" y="136" width="120" height="26" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="34" y="154.0">delivered</text>
+<rect x="144" y="136" width="130" height="26" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="154" y="154.0">2024-01-01</text>
+<rect x="24" y="162" width="120" height="26" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="34" y="180.0">delivered</text>
+<rect x="144" y="162" width="130" height="26" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="154" y="180.0">2024-02-14</text>
+<rect x="24" y="188" width="120" height="26" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="34" y="206.0">delivered</text>
+<rect x="144" y="188" width="130" height="26" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="154" y="206.0">2024-06-03</text>
+<rect x="24" y="214" width="120" height="26" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="34" y="232.0">pending</text>
+<rect x="144" y="214" width="130" height="26" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="154" y="232.0">2024-01-09</text>
+<rect x="24" y="240" width="120" height="26" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="34" y="258.0">pending</text>
+<rect x="144" y="240" width="130" height="26" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="154" y="258.0">2024-06-02</text>
+<rect x="24" y="266" width="120" height="26" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="34" y="284.0">pending</text>
+<rect x="144" y="266" width="130" height="26" rx="0" fill="#d9f2e3" stroke="#9aa7b5" />
+<text x="154" y="284.0">2024-06-05</text>
+<rect x="24" y="292" width="120" height="26" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="34" y="310.0">shipped</text>
+<rect x="144" y="292" width="130" height="26" rx="0" fill="#ffffff" stroke="#9aa7b5" />
+<text x="154" y="310.0">2024-06-04</text>
+<rect x="310" y="54" width="566" height="54" rx="4" fill="#d9f2e3" stroke="#2f855a" />
+<text x="324" y="76" class="code">status = &#x27;pending&#x27; AND ordered_at &gt;= &#x27;2024-06-01&#x27;</text>
+<text x="324" y="96" class="note">One place in the list. Very fast.</text>
+<rect x="310" y="118" width="566" height="54" rx="4" fill="#d9f2e3" stroke="#2f855a" />
+<text x="324" y="140" class="code">status = &#x27;pending&#x27;</text>
+<text x="324" y="160" class="note">All &quot;pending&quot; are next to each other. Fast, and sorted by date.</text>
+<rect x="310" y="182" width="566" height="54" rx="4" fill="#fdf0d5" stroke="#b7791f" />
+<text x="324" y="204" class="code">ordered_at &gt;= &#x27;2024-06-01&#x27;</text>
+<text x="324" y="224" class="note">Spread over every status. Each group must be searched (skip scan).</text>
+<rect x="310" y="246" width="566" height="54" rx="4" fill="#fdecec" stroke="#c0392b" />
+<text x="324" y="268" class="code">ORDER BY ordered_at</text>
+<text x="324" y="288" class="note">Only sorted within a status. The index does not help with sorting.</text>
+</svg>

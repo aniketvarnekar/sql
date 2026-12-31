@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 246" width="900" height="246" role="img" aria-labelledby="t d">
+<title id="t">How PostgreSQL finds a table by name</title>
+<desc id="d">An unqualified table name is looked up among temporary tables, then pg_catalog, then each schema in the search path in order. The first match is used.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="245" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="42" class="name">Looking up the unqualified name  books</text>
+<rect x="24" y="62" width="196" height="72" rx="4" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="38" y="90" class="b">Temporary tables</text>
+<text x="38" y="112" class="note">Always searched first</text>
+<text x="38" y="160" class="note">no match</text>
+<path d="M220 98 H234" stroke="#55606d" stroke-width="2"/>
+<path d="M243 98 l-10 -6 v12 z" fill="#55606d"/>
+<rect x="243" y="62" width="196" height="72" rx="4" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="257" y="90" class="b">pg_catalog</text>
+<text x="257" y="112" class="note">Built-in objects</text>
+<text x="257" y="160" class="note">no match</text>
+<path d="M439 98 H453" stroke="#55606d" stroke-width="2"/>
+<path d="M462 98 l-10 -6 v12 z" fill="#55606d"/>
+<rect x="462" y="62" width="196" height="72" rx="4" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="476" y="90" class="b">&quot;$user&quot;</text>
+<text x="476" y="112" class="note">A schema named after you</text>
+<text x="476" y="160" class="note">does not exist</text>
+<path d="M658 98 H672" stroke="#55606d" stroke-width="2"/>
+<path d="M681 98 l-10 -6 v12 z" fill="#55606d"/>
+<rect x="681" y="62" width="196" height="72" rx="4" fill="#e3eefc" stroke="#2563eb" stroke-width="2"/>
+<text x="695" y="90" class="b">public</text>
+<text x="695" y="112" class="note">The default schema</text>
+<text x="695" y="160" class="b">books found</text>
+<path d="M24 196 v8 H444 v-8" fill="none" stroke="#55606d" stroke-width="2"/>
+<text x="234" y="226" class="note" text-anchor="middle">Searched even though they are not listed</text>
+<path d="M462 196 v8 H876 v-8" fill="none" stroke="#55606d" stroke-width="2"/>
+<text x="669" y="226" class="note" text-anchor="middle">The default search_path</text>
+</svg>

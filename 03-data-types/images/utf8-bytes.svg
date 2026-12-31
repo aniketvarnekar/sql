@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 186" width="900" height="186" role="img" aria-labelledby="t d">
+<title id="t">Characters and bytes in UTF-8</title>
+<desc id="d">The letter A takes one byte, é takes two and 語 takes three. The text made of all three has length 3 and octet length 6.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="185" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="42" class="name">One character can take several bytes</text>
+<rect x="24" y="60" width="52" height="46" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="50.0" y="91" text-anchor="middle" style="fill:#ffffff;font-size:22px">A</text>
+<rect x="24" y="106" width="52" height="38" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="50" y="130" class="code" text-anchor="middle" style="font-size:14px;">41</text>
+<text x="50.0" y="166" class="note" text-anchor="middle">1 byte</text>
+<rect x="98" y="60" width="104" height="46" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="150.0" y="91" text-anchor="middle" style="fill:#ffffff;font-size:22px">é</text>
+<rect x="98" y="106" width="52" height="38" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="124" y="130" class="code" text-anchor="middle" style="font-size:14px;">C3</text>
+<rect x="150" y="106" width="52" height="38" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="176" y="130" class="code" text-anchor="middle" style="font-size:14px;">A9</text>
+<text x="150.0" y="166" class="note" text-anchor="middle">2 bytes</text>
+<rect x="224" y="60" width="156" height="46" rx="0" fill="#1f3a5f" stroke="#1f3a5f" />
+<text x="302.0" y="91" text-anchor="middle" style="fill:#ffffff;font-size:22px">語</text>
+<rect x="224" y="106" width="52" height="38" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="250" y="130" class="code" text-anchor="middle" style="font-size:14px;">E8</text>
+<rect x="276" y="106" width="52" height="38" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="302" y="130" class="code" text-anchor="middle" style="font-size:14px;">AA</text>
+<rect x="328" y="106" width="52" height="38" rx="0" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="354" y="130" class="code" text-anchor="middle" style="font-size:14px;">9E</text>
+<text x="302.0" y="166" class="note" text-anchor="middle">3 bytes</text>
+<rect x="440" y="60" width="436" height="106" rx="4" fill="#f1f3f5" stroke="#d0d7de" />
+<text x="458" y="90" class="code" style="font-size:14px;">length(&#x27;Aé語&#x27;)</text>
+<text x="640" y="90" class="b">= 3</text>
+<text x="690" y="90">characters</text>
+<text x="458" y="120" class="code" style="font-size:14px;">octet_length(&#x27;Aé語&#x27;)</text>
+<text x="640" y="120" class="b">= 6</text>
+<text x="690" y="120">bytes in UTF-8</text>
+<text x="458" y="150" class="note">UTF-8 uses 1 to 4 bytes for each character.</text>
+</svg>

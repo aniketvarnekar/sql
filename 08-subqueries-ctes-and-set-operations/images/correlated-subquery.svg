@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-labelledby="t d">
+<title id="t">How a correlated subquery is evaluated</title>
+<desc id="d">For each book, the subquery calculates the average price of that category. A Winter in Kyoto and The Last Cartographer are above it and kept, The Glass Orchard is below it and removed.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="299" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="42" class="name">Outer row</text>
+<text x="330" y="42" class="name">The subquery for this row</text>
+<text x="690" y="42" class="name">Result</text>
+<rect x="24" y="60" width="240" height="58" rx="4" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="36" y="84" class="b">A Winter in Kyoto</text>
+<text x="36" y="105" class="note">price 18.00, category 6</text>
+<path d="M270 89 H315" stroke="#55606d" stroke-width="2"/>
+<path d="M324 89 l-10 -6 v12 z" fill="#55606d"/>
+<rect x="330" y="60" width="296" height="58" rx="4" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="342" y="84" class="code" style="font-size:13px;">SELECT avg(price) FROM books</text>
+<text x="342" y="105" class="code" style="font-size:13px;">WHERE category_id = 6</text>
+<text x="616" y="105" class="b" text-anchor="end">17.38</text>
+<path d="M632 89 H675" stroke="#55606d" stroke-width="2"/>
+<path d="M684 89 l-10 -6 v12 z" fill="#55606d"/>
+<rect x="690" y="60" width="186" height="58" rx="4" fill="#d9f2e3" stroke="#2f855a" />
+<text x="783" y="84" text-anchor="middle">18.00 &gt; 17.38</text>
+<text x="783" y="105" class="b" text-anchor="middle">kept</text>
+<rect x="24" y="138" width="240" height="58" rx="4" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="36" y="162" class="b">The Last Cartographer</text>
+<text x="36" y="183" class="note">price 14.50, category 4</text>
+<path d="M270 167 H315" stroke="#55606d" stroke-width="2"/>
+<path d="M324 167 l-10 -6 v12 z" fill="#55606d"/>
+<rect x="330" y="138" width="296" height="58" rx="4" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="342" y="162" class="code" style="font-size:13px;">SELECT avg(price) FROM books</text>
+<text x="342" y="183" class="code" style="font-size:13px;">WHERE category_id = 4</text>
+<text x="616" y="183" class="b" text-anchor="end">13.75</text>
+<path d="M632 167 H675" stroke="#55606d" stroke-width="2"/>
+<path d="M684 167 l-10 -6 v12 z" fill="#55606d"/>
+<rect x="690" y="138" width="186" height="58" rx="4" fill="#d9f2e3" stroke="#2f855a" />
+<text x="783" y="162" text-anchor="middle">14.50 &gt; 13.75</text>
+<text x="783" y="183" class="b" text-anchor="middle">kept</text>
+<rect x="24" y="216" width="240" height="58" rx="4" fill="#e3eefc" stroke="#9aa7b5" />
+<text x="36" y="240" class="b">The Glass Orchard</text>
+<text x="36" y="261" class="note">price 12.99, category 4</text>
+<path d="M270 245 H315" stroke="#55606d" stroke-width="2"/>
+<path d="M324 245 l-10 -6 v12 z" fill="#55606d"/>
+<rect x="330" y="216" width="296" height="58" rx="4" fill="#f1f3f5" stroke="#9aa7b5" />
+<text x="342" y="240" class="code" style="font-size:13px;">SELECT avg(price) FROM books</text>
+<text x="342" y="261" class="code" style="font-size:13px;">WHERE category_id = 4</text>
+<text x="616" y="261" class="b" text-anchor="end">13.75</text>
+<path d="M632 245 H675" stroke="#55606d" stroke-width="2"/>
+<path d="M684 245 l-10 -6 v12 z" fill="#55606d"/>
+<rect x="690" y="216" width="186" height="58" rx="4" fill="#ffffff" stroke="#9aa7b5" stroke-dasharray="5 4"/>
+<text x="783" y="240" text-anchor="middle">12.99 &gt; 13.75</text>
+<text x="783" y="261" class="note" text-anchor="middle">removed</text>
+</svg>

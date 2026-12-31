@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 350" width="900" height="350" role="img" aria-labelledby="t d">
+<title id="t">Parallel sequential scan with partial aggregation</title>
+<desc id="d">Several processes share the work. Gather collects their partial results.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="349" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="36" class="name">A parallel plan</text>
+<rect x="330" y="56" width="240" height="46" rx="4" fill="#e3eefc" stroke="#2563eb" />
+<text x="450.0" y="76.0" class="b" text-anchor="middle">Finalize Aggregate</text>
+<text x="450.0" y="94.0" class="note" text-anchor="middle">adds up the partial results</text>
+<rect x="330" y="126" width="240" height="40" rx="4" fill="#fdf0d5" stroke="#b7791f" />
+<text x="450.0" y="151.0" class="b" text-anchor="middle">Gather</text>
+<rect x="60" y="196" width="240" height="112" rx="4" fill="#ffffff" stroke="#9aa7b5" />
+<text x="180" y="216" class="b" text-anchor="middle">Leader process</text>
+<rect x="75" y="226" width="210" height="30" rx="4" fill="#d9f2e3" stroke="#2f855a" />
+<text x="180.0" y="246.0" class="b" text-anchor="middle">Partial Aggregate</text>
+<rect x="75" y="268" width="210" height="30" rx="4" fill="#d9f2e3" stroke="#2f855a" />
+<text x="180.0" y="288.0" class="b" text-anchor="middle">Parallel Seq Scan</text>
+<line x1="180" y1="268" x2="180" y2="265" stroke="#1f3a5f" stroke-width="2"/>
+<path d="M175 266 L180 257 L185 266 Z" fill="#1f3a5f"/>
+<line x1="180" y1="196" x2="390" y2="175" stroke="#1f3a5f" stroke-width="2"/>
+<path d="M385 176 L390 167 L395 176 Z" fill="#1f3a5f"/>
+<rect x="330" y="196" width="240" height="112" rx="4" fill="#ffffff" stroke="#9aa7b5" />
+<text x="450" y="216" class="b" text-anchor="middle">Worker 1</text>
+<rect x="345" y="226" width="210" height="30" rx="4" fill="#d9f2e3" stroke="#2f855a" />
+<text x="450.0" y="246.0" class="b" text-anchor="middle">Partial Aggregate</text>
+<rect x="345" y="268" width="210" height="30" rx="4" fill="#d9f2e3" stroke="#2f855a" />
+<text x="450.0" y="288.0" class="b" text-anchor="middle">Parallel Seq Scan</text>
+<line x1="450" y1="268" x2="450" y2="265" stroke="#1f3a5f" stroke-width="2"/>
+<path d="M445 266 L450 257 L455 266 Z" fill="#1f3a5f"/>
+<line x1="450" y1="196" x2="450" y2="175" stroke="#1f3a5f" stroke-width="2"/>
+<path d="M445 176 L450 167 L455 176 Z" fill="#1f3a5f"/>
+<rect x="600" y="196" width="240" height="112" rx="4" fill="#ffffff" stroke="#9aa7b5" />
+<text x="720" y="216" class="b" text-anchor="middle">Worker 2</text>
+<rect x="615" y="226" width="210" height="30" rx="4" fill="#d9f2e3" stroke="#2f855a" />
+<text x="720.0" y="246.0" class="b" text-anchor="middle">Partial Aggregate</text>
+<rect x="615" y="268" width="210" height="30" rx="4" fill="#d9f2e3" stroke="#2f855a" />
+<text x="720.0" y="288.0" class="b" text-anchor="middle">Parallel Seq Scan</text>
+<line x1="720" y1="268" x2="720" y2="265" stroke="#1f3a5f" stroke-width="2"/>
+<path d="M715 266 L720 257 L725 266 Z" fill="#1f3a5f"/>
+<line x1="720" y1="196" x2="510" y2="175" stroke="#1f3a5f" stroke-width="2"/>
+<path d="M505 176 L510 167 L515 176 Z" fill="#1f3a5f"/>
+<line x1="450" y1="126" x2="450" y2="111" stroke="#1f3a5f" stroke-width="2"/>
+<path d="M445 112 L450 103 L455 112 Z" fill="#1f3a5f"/>
+<text x="24" y="334" class="note">Each process takes the next free block of pages. Each row is read exactly once.</text>
+</svg>

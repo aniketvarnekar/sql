@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 370" width="900" height="370" role="img" aria-labelledby="t d">
+<title id="t">Four ways to make a whole number</title>
+<desc id="d">On a number line, floor moves -2.5 to -3 and 2.5 to 2. Ceil gives -2 and 3. Trunc gives -2 and 2. Round gives -3 and 3 for numeric values.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="369" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="40" class="name">Function</text>
+<text x="195.0" y="40" class="name" text-anchor="middle">-2.5</text>
+<text x="745.0" y="40" class="name" text-anchor="middle">2.5</text>
+<path d="M140 52 V330" stroke="#e5e9ee"/>
+<text x="140" y="350" class="b" text-anchor="middle">-3</text>
+<path d="M250 52 V330" stroke="#e5e9ee"/>
+<text x="250" y="350" class="b" text-anchor="middle">-2</text>
+<path d="M360 52 V330" stroke="#e5e9ee"/>
+<text x="360" y="350" class="b" text-anchor="middle">-1</text>
+<path d="M470 52 V330" stroke="#e5e9ee"/>
+<text x="470" y="350" class="b" text-anchor="middle">0</text>
+<path d="M580 52 V330" stroke="#e5e9ee"/>
+<text x="580" y="350" class="b" text-anchor="middle">1</text>
+<path d="M690 52 V330" stroke="#e5e9ee"/>
+<text x="690" y="350" class="b" text-anchor="middle">2</text>
+<path d="M800 52 V330" stroke="#e5e9ee"/>
+<text x="800" y="350" class="b" text-anchor="middle">3</text>
+<text x="24" y="86" class="code" style="font-size:16px;">floor</text>
+<text x="470" y="86" class="note" text-anchor="middle">down, towards minus infinity</text>
+<circle cx="195.0" cy="81" r="5" fill="#2563eb"/>
+<path d="M195.0 81 H149" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M140 81 l10 -6 v12 z" fill="#2563eb"/>
+<circle cx="745.0" cy="81" r="5" fill="#2563eb"/>
+<path d="M745.0 81 H699" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M690 81 l10 -6 v12 z" fill="#2563eb"/>
+<text x="24" y="152" class="code" style="font-size:16px;">ceil</text>
+<text x="470" y="152" class="note" text-anchor="middle">up, towards plus infinity</text>
+<circle cx="195.0" cy="147" r="5" fill="#2563eb"/>
+<path d="M195.0 147 H241" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M250 147 l-10 -6 v12 z" fill="#2563eb"/>
+<circle cx="745.0" cy="147" r="5" fill="#2563eb"/>
+<path d="M745.0 147 H791" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M800 147 l-10 -6 v12 z" fill="#2563eb"/>
+<text x="24" y="218" class="code" style="font-size:16px;">trunc</text>
+<text x="470" y="218" class="note" text-anchor="middle">towards zero</text>
+<circle cx="195.0" cy="213" r="5" fill="#2563eb"/>
+<path d="M195.0 213 H241" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M250 213 l-10 -6 v12 z" fill="#2563eb"/>
+<circle cx="745.0" cy="213" r="5" fill="#2563eb"/>
+<path d="M745.0 213 H699" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M690 213 l10 -6 v12 z" fill="#2563eb"/>
+<text x="24" y="284" class="code" style="font-size:16px;">round</text>
+<text x="470" y="284" class="note" text-anchor="middle">to the nearest; halves away from zero</text>
+<circle cx="195.0" cy="279" r="5" fill="#2563eb"/>
+<path d="M195.0 279 H149" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M140 279 l10 -6 v12 z" fill="#2563eb"/>
+<circle cx="745.0" cy="279" r="5" fill="#2563eb"/>
+<path d="M745.0 279 H791" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M800 279 l-10 -6 v12 z" fill="#2563eb"/>
+<path d="M140 330 H800" stroke="#9aa7b5" stroke-width="2"/>
+</svg>

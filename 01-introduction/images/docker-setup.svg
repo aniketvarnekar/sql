@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 350" width="900" height="350" role="img" aria-labelledby="t d">
+<title id="t">How the Docker setup fits together</title>
+<desc id="d">psql, graphical clients and your own code connect through port 5432 to a PostgreSQL 18 server in a container. The data is kept in a volume outside the container, and the SQL files in database/init run once on first start.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="349" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<rect x="16" y="16" width="868" height="318" rx="8" fill="#fafbfc" stroke="#c5ced8" />
+<text x="32" y="42" class="name">Your computer</text>
+<rect x="32" y="64" width="176" height="48" rx="4" fill="#ffffff" stroke="#9aa7b5" />
+<text x="46" y="85" class="b">psql</text>
+<text x="46" y="103" class="note">in a terminal</text>
+<path d="M208 88 C260 88 250 150 300 150" fill="none" stroke="#55606d" stroke-width="2"/>
+<rect x="32" y="126" width="176" height="48" rx="4" fill="#ffffff" stroke="#9aa7b5" />
+<text x="46" y="147" class="b">Graphical client</text>
+<text x="46" y="165" class="note">pgAdmin, DBeaver</text>
+<path d="M208 150 C260 150 250 150 300 150" fill="none" stroke="#55606d" stroke-width="2"/>
+<rect x="32" y="188" width="176" height="48" rx="4" fill="#ffffff" stroke="#9aa7b5" />
+<text x="46" y="209" class="b">Your own code</text>
+<text x="46" y="227" class="note">any language</text>
+<path d="M208 212 C260 212 250 150 300 150" fill="none" stroke="#55606d" stroke-width="2"/>
+<path d="M300 150 H391" stroke="#55606d" stroke-width="2"/>
+<path d="M400 150 l-10 -6 v12 z" fill="#55606d"/>
+<text x="346" y="130" class="note" text-anchor="middle">port 5432</text>
+<rect x="400" y="56" width="250" height="190" rx="6" fill="#e3eefc" stroke="#2563eb" stroke-width="2"/>
+<text x="416" y="82" class="name">Container: db</text>
+<rect x="416" y="100" width="218" height="130" rx="4" fill="#ffffff" stroke="#9aa7b5" />
+<text x="430" y="126" class="b">PostgreSQL 18 server</text>
+<text x="430" y="152">database: bookstore</text>
+<text x="430" y="176">user: student</text>
+<text x="430" y="200">password: student</text>
+<rect x="720" y="100" width="148" height="100" rx="4" fill="#ffffff" stroke="#9aa7b5" />
+<text x="734" y="126" class="b">Volume</text>
+<text x="734" y="150" class="note">bookstore-data</text>
+<text x="734" y="174" class="note">survives restarts</text>
+<path d="M650 150 H711" stroke="#55606d" stroke-width="2"/>
+<path d="M720 150 l-10 -6 v12 z" fill="#55606d"/>
+<rect x="400" y="274" width="250" height="46" rx="4" fill="#ffffff" stroke="#9aa7b5" />
+<text x="414" y="293" class="b">database/init/*.sql</text>
+<text x="414" y="311" class="note">run once, on first start</text>
+<path d="M525 274 V255" stroke="#55606d" stroke-width="2"/>
+<path d="M525 246 l-6 10 h12 z" fill="#55606d"/>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-labelledby="t d">
+<title id="t">Four ways to insert 10,000 rows</title>
+<desc id="d">Row by row takes 1.6 seconds, a single statement 32 milliseconds and COPY 22 milliseconds.</desc>
+<style>
+text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2733; }
+.name { font-weight: 600; font-size: 16px; }
+.b { font-weight: 600; }
+.head { font-weight: 600; font-size: 14px; fill: #ffffff; }
+.note { font-size: 14px; fill: #4b5662; }
+.code { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+.kw { fill: #1d4ed8; font-weight: 600; }
+.lit { fill: #9a3412; }
+</style>
+<rect x="0.5" y="0.5" width="899" height="259" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="36" class="name">Inserting 10,000 rows</text>
+<text x="24" y="75">One INSERT per row, each its own transaction</text>
+<rect x="360" y="56" width="434.16" height="28" rx="2" fill="#fdecec" stroke="#c0392b" />
+<text x="804.1600000000001" y="75" class="b">1,608 ms</text>
+<text x="24" y="117">One INSERT per row, one transaction</text>
+<rect x="360" y="98" width="162.0" height="28" rx="2" fill="#fdf0d5" stroke="#b7791f" />
+<text x="532.0" y="117" class="b">600 ms</text>
+<text x="24" y="159">One INSERT with 10,000 rows</text>
+<rect x="360" y="140" width="8.64" height="28" rx="2" fill="#d9f2e3" stroke="#2f855a" />
+<text x="378.64" y="159" class="b">32 ms</text>
+<text x="24" y="201">COPY</text>
+<rect x="360" y="182" width="5.94" height="28" rx="2" fill="#d9f2e3" stroke="#2f855a" />
+<text x="375.94" y="201" class="b">22 ms</text>
+<text x="24" y="242" class="note">Measured without a network. With one, each statement takes one round trip longer.</text>
+</svg>
